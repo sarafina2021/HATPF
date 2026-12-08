@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "1ac9b05a4f6bdda870f8c57505bfeaeab65a1c486b3e20d42c7aaedc6bfc96e7",
+  "criterion": "maximum validation F1",
+  "experiment": "E7",
+  "grid_points": 181,
+  "grid_start": 0.05,
+  "grid_stop": 0.95,
+  "model": "lstm",
+  "seed": 45,
+  "selected_threshold": 0.30499999999999994,
+  "selection_partition": "validation",
+  "stage": "validation_threshold_selection",
+  "test_accessed": false,
+  "test_metrics_computed": false,
+  "tie_rule": "smallest threshold attaining maximum validation F1",
+  "validation_f1_at_selected_threshold": 0.8137254901960784,
+  "validation_indices": [
+    576,
+    700
+  ]
+}

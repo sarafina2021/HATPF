@@ -1,0 +1,34 @@
+E7 HDFS PAIRED EQUIVALENCE ANALYSIS
+==============================================================================
+
+PRIMARY METRIC
+PR-AUC
+
+Difference definition:
+LogBERT-LSTM - homogeneous Transformer
+
+Equivalence bounds:
+[-0.0100000000, +0.0100000000]
+
+DESCRIPTIVE RESULTS
+Transformer mean ± sample SD = 0.9970961269 ± 0.0017161120
+LogBERT-LSTM mean ± sample SD = 0.9970171208 ± 0.0018200134
+Mean paired difference ± sample SD = -0.0000790061 ± 0.0029518425
+Standard error = 0.0013201041
+Maximum absolute observed paired difference = 0.0041590651
+
+TOST
+Lower one-sided test: t=7.5153118571, p=0.0008389457, reject=True
+Upper one-sided test: t=-7.6350086971, p=0.0007902759, reject=True
+
+90% PAIRED t CONFIDENCE INTERVAL
+[-0.0028932658, +0.0027352535]
+Wholly inside equivalence bounds = True
+
+DECISION
+EQUIVALENCE ESTABLISHED WITHIN THE POST HOC ±0.01 PR-AUC MARGIN
+
+IMPORTANT INTERPRETATION
+This is a post hoc equivalence analysis because the historical HDFS results were observed before the equivalence margin was specified.
+The five paired observations are initialization seeds on the same test partition, not independent datasets.
+Any equivalence conclusion is restricted to these two HDFS pipelines under this protocol and margin.

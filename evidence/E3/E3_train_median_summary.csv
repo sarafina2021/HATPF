@@ -1,0 +1,7 @@
+metric,value
+official_daily_files,366
+total_raw_rows_scanned,24471617
+training_drives,56821
+training_raw_rows_used_for_medians,17147304
+feature_count,23
+features_all_null_in_training,0

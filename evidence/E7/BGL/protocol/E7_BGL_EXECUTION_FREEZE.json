@@ -1,0 +1,98 @@
+{
+  "batch_implementation": {
+    "applies_to": [
+      "LSTM",
+      "Transformer"
+    ],
+    "effective_batch_check": "8 * 32 = 256",
+    "frozen_effective_batch_size": 256,
+    "gradient_accumulation_steps": 32,
+    "physical_micro_batch_size": 8,
+    "reason": "The previously frozen effective batch size of 256 is implemented by gradient accumulation because direct Transformer self-attention at physical batch 256 and sequence length 2048 is not memory-feasible. This implementation choice was frozen before any BGL model execution or performance observation."
+  },
+  "experiment": "E7",
+  "gate": "E7-D1",
+  "gradient_accumulation_semantics": {
+    "loss_scaling": "divide each micro-batch loss by 32 before backward",
+    "optimizer_step": "after 32 micro-batches or at the final partial accumulation group",
+    "test_accumulation": false,
+    "validation_accumulation": false,
+    "zero_grad": "after each optimizer step"
+  },
+  "hardware": {
+    "execution_policy": "one model run occupies one GPU; no DataParallel/DDP",
+    "gpu_count_available": 2,
+    "gpu_model": "NVIDIA GeForce RTX 4090",
+    "nominal_memory_mib": 24564
+  },
+  "immutable_input": {
+    "file": "E7_BGL/materialized/E7_BGL_shared_sequences.npz",
+    "sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+    "shape": [
+      824,
+      2048
+    ]
+  },
+  "paired_design": {
+    "models": [
+      "LSTM",
+      "Transformer"
+    ],
+    "same_effective_batch_size": true,
+    "same_input_artifact": true,
+    "same_seed_pairing": true,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "total_runs": 10
+  },
+  "parent_freezes": {
+    "model_protocol_sha256": "ebf78b210e00ba239936fd5dc6cd1bad946f5a1c0e6bf55d6acf4bed5d1d9a90",
+    "representation_protocol_sha256": "ff355144f8f089d320add8e7a70c52c84a19f22b69b96ca90dd84383cc5f9ab7",
+    "split_protocol_sha256": "f635a4ab0c841fc9aae7d91682197ed257eb2571dd4c4a0c91254871674cd107"
+  },
+  "partition_access": {
+    "test": "prohibited until executor and complete run plan are hashed/frozen",
+    "train": "permitted for optimization",
+    "validation": "permitted for early stopping, model selection and threshold selection"
+  },
+  "precision": {
+    "automatic_mixed_precision": false,
+    "tf32": "may follow PyTorch default but must not differ between models",
+    "training_default": "float32"
+  },
+  "prohibited": [
+    "changing effective batch size after observing model results",
+    "changing micro-batch size separately by architecture",
+    "changing gradient accumulation separately by architecture",
+    "architecture-specific dataset artifact",
+    "test-driven hyperparameter modification",
+    "test-driven early-stopping modification",
+    "test-driven representation modification"
+  ],
+  "sequence_handling": {
+    "PAD_id": 0,
+    "UNK_id": 1,
+    "lstm_length_aware": true,
+    "maximum_length": 2048,
+    "padding_mask_required": true,
+    "transformer_padding_aware": true
+  },
+  "state_at_freeze": {
+    "BGL_model_executed": false,
+    "BGL_test_model_performance_observed": false,
+    "BGL_validation_model_performance_observed": false
+  },
+  "status": "FROZEN_PRE_EXECUTION",
+  "test_unlock_requirements": [
+    "executor source file created",
+    "executor SHA-256 frozen",
+    "dry-run configuration audit passes without training",
+    "ten-run execution manifest frozen",
+    "no model-dependent branch in execution plan"
+  ]
+}

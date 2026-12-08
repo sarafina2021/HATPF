@@ -1,0 +1,10 @@
+name: hatpf-reference
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.13.13
+  - pip
+  - pip:
+      - -r requirements.txt

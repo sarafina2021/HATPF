@@ -1,0 +1,79 @@
+{
+  "gate": "E6_Gate_6B",
+  "analysis": "paired_split_bootstrap_pr_auc",
+  "replication_unit": "frozen_drive_level_split",
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "contrast": "RF_minus_XGBoost",
+  "metric": "pr_auc",
+  "rf_pr_auc": [
+    0.06012410858841255,
+    0.08278703196890763,
+    0.07670674736458073,
+    0.06715495503457436,
+    0.06399926798237945,
+    0.0738217746897493,
+    0.07895516245858399,
+    0.08592416873197598,
+    0.09160246585798848,
+    0.0658694561419599
+  ],
+  "xgb_pr_auc": [
+    0.036693233962078034,
+    0.053042991092196026,
+    0.03239135533251179,
+    0.025283370065692923,
+    0.030835162042940383,
+    0.022034390759528812,
+    0.034832803410436805,
+    0.04083723258165519,
+    0.046000107243544676,
+    0.032078026310548735
+  ],
+  "paired_differences": [
+    0.023430874626334516,
+    0.029744040876711605,
+    0.04431539203206894,
+    0.04187158496888144,
+    0.03316410593943907,
+    0.05178738393022049,
+    0.04412235904814718,
+    0.045086936150320785,
+    0.045602358614443804,
+    0.03379142983141116
+  ],
+  "observed_mean_difference": 0.039291646601797896,
+  "observed_median_difference": 0.04299697200851431,
+  "observed_difference_sd_ddof1": 0.008789537992747641,
+  "bootstrap": {
+    "n_replicates": 100000,
+    "rng": "numpy.random.default_rng",
+    "seed": 20260918,
+    "resampling_unit": "paired_split_difference",
+    "pairing_preserved": true,
+    "ci_method": "percentile",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "ci_95": [
+      0.03392129200982621,
+      0.04429997030662366
+    ]
+  },
+  "model_loading": false,
+  "prediction": false,
+  "test_metric_recomputation": false,
+  "scientific_protocol_changed": false
+}

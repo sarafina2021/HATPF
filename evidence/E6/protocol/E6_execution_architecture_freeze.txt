@@ -1,0 +1,95 @@
+E6 EXECUTION ARCHITECTURE FREEZE
+
+STATUS
+------
+FROZEN BEFORE FULL MATERIALIZATION AND MODEL TRAINING
+
+MATERIALIZATION
+---------------
+Chunked disk-backed float32 memmap.
+Chunk size: 16,384 sequences.
+Feature width: 161.
+No StandardScaler.
+No sequence subsampling.
+No class downsampling.
+No positive oversampling.
+
+All eligible sequences are retained.
+
+PARTITIONING
+------------
+Exact E5 drive-level split manifests seeds 100-109.
+
+Each split is represented as:
+training partition
+validation partition
+test partition
+
+Each split uses its own frozen E5 training-only raw SMART medians.
+
+STORAGE
+-------
+Splits are materialized sequentially rather than storing ten
+complete engineered matrices simultaneously.
+
+Implementation/storage optimizations may not alter observations,
+labels, feature values, feature order, model parameters or metrics.
+
+PHASE A — TRAIN / VALIDATION ONLY
+--------------------------------
+Complete RF and XGBoost fitting for ALL split seeds 100-109.
+
+Validation probabilities may be generated.
+Validation-only F1 thresholds may be selected using the frozen grid.
+
+NO test predictions.
+NO test metrics.
+NO model/configuration changes based on test results.
+
+PHASE B — GLOBAL FREEZE
+-----------------------
+Before test unlock there must be:
+
+10 frozen RF models
+10 frozen XGBoost models
+10 frozen RF validation thresholds
+10 frozen XGBoost validation thresholds
+
+All hashes/configurations must be recorded.
+
+PHASE C — HELD-OUT TEST
+-----------------------
+Only after Phase B is frozen may held-out test evaluation begin.
+
+After test unlock:
+
+NO model changes.
+NO threshold changes.
+NO metric-driven reruns.
+NO dropped splits.
+
+TEST-SEQUESTRATION RULE
+-----------------------
+All twenty classical models and all twenty validation thresholds
+must be frozen before any held-out test prediction or metric is
+generated.
+
+SCIENTIFIC PROTOCOL CHANGED
+---------------------------
+NO
+
+RF TRAINING PERFORMED AT THIS FREEZE
+------------------------------------
+NO
+
+XGBOOST TRAINING PERFORMED AT THIS FREEZE
+-----------------------------------------
+NO
+
+VALIDATION PERFORMANCE INSPECTED
+--------------------------------
+NO
+
+TEST INFERENCE PERFORMED
+------------------------
+NO

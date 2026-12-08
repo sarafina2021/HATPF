@@ -1,0 +1,61 @@
+{
+  "analysis_status": "POST_TEST_ANALYSIS_PROTOCOL_FROZEN_BEFORE_STATISTICAL_COMPUTATION",
+  "claim_constraints": [
+    "Do not claim universal Transformer superiority.",
+    "Do not treat five seeds as five independent datasets.",
+    "Do not interpret non-significance as equivalence.",
+    "Do not select or discard seeds after observing test performance.",
+    "Do not retune thresholds or models.",
+    "Report the seed-46 attenuation rather than hiding it.",
+    "Restrict the conclusion to the frozen BGL experimental setting."
+  ],
+  "experiment": "E7",
+  "gate": "E7-D8",
+  "important_design_note": "Held-out test metrics have already been observed. This statistical-analysis specification is therefore not represented as preregistered.",
+  "independence_limitation": "The five seed pairs are repeated model initializations on the same chronological test partition, not five independent datasets.",
+  "number_of_pairs": 5,
+  "paired_bootstrap": {
+    "interpretation": "descriptive sensitivity to the observed initialization seeds; not a population-level confidence interval over unseen datasets",
+    "interval": "95% percentile interval",
+    "random_seed": 20260918,
+    "replicates": 100000,
+    "resampling_unit": "the five matched seed-level PR-AUC differences",
+    "statistic": "mean paired difference",
+    "status": "sensitivity analysis"
+  },
+  "paired_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "paired_test": {
+    "alternative": "two-sided",
+    "interpretation": "seed-level sensitivity only; not independent-dataset inference",
+    "method": "exact two-sided Wilcoxon signed-rank test",
+    "small_n_note": "With five nonzero pairs, the exact two-sided p-value is coarse; the minimum attainable value is 0.0625.",
+    "zero_method": "wilcox"
+  },
+  "pairing_unit": "training initialization seed",
+  "primary_descriptive_summary": {
+    "direction_count": "number of paired seeds with Transformer PR-AUC greater than LSTM",
+    "effect_summary": "mean paired difference and sample standard deviation",
+    "paired_effect": "Transformer PR-AUC minus LSTM PR-AUC for each matched seed",
+    "per_model": "mean and sample standard deviation across five seeds"
+  },
+  "primary_metric": "PR-AUC",
+  "same_test_partition_for_all_runs": true,
+  "secondary_metrics": {
+    "metrics": [
+      "ROC-AUC",
+      "F1",
+      "precision",
+      "recall",
+      "accuracy",
+      "Brier score"
+    ],
+    "multiple_testing": "No separate significance claims will be made from secondary metrics.",
+    "role": "descriptive only"
+  }
+}

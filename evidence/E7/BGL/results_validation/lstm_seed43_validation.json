@@ -1,0 +1,92 @@
+{
+  "best_epoch": 6,
+  "best_validation_pr_auc": 0.8841816334991679,
+  "elapsed_seconds": 20.677528142929077,
+  "epochs_executed": 11,
+  "experiment": "E7",
+  "history": [
+    {
+      "epoch": 1,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.5726884036428399,
+      "validation_pr_auc": 0.8495111273028269
+    },
+    {
+      "epoch": 2,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.5321572592688931,
+      "validation_pr_auc": 0.8566763031951425
+    },
+    {
+      "epoch": 3,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.501753620389435,
+      "validation_pr_auc": 0.8738075103111947
+    },
+    {
+      "epoch": 4,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.4690564347224103,
+      "validation_pr_auc": 0.8717940022035997
+    },
+    {
+      "epoch": 5,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.4680860553764635,
+      "validation_pr_auc": 0.8791663191163481
+    },
+    {
+      "epoch": 6,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.4550875996549924,
+      "validation_pr_auc": 0.8841816334991679
+    },
+    {
+      "epoch": 7,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.4200163065559334,
+      "validation_pr_auc": 0.8798255317153338
+    },
+    {
+      "epoch": 8,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.40107953258686596,
+      "validation_pr_auc": 0.8771995624837727
+    },
+    {
+      "epoch": 9,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.38832464979754555,
+      "validation_pr_auc": 0.8808422497509342
+    },
+    {
+      "epoch": 10,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.3713024670465125,
+      "validation_pr_auc": 0.8811367280500199
+    },
+    {
+      "epoch": 11,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.354742100669278,
+      "validation_pr_auc": 0.8695011243400703
+    }
+  ],
+  "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+  "model": "lstm",
+  "seed": 43,
+  "stage": "validation_training",
+  "test_accessed": false,
+  "test_metrics_computed": false
+}

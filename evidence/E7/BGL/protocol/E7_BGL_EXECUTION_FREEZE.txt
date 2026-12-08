@@ -1,0 +1,68 @@
+E7 BGL EXECUTION IMPLEMENTATION FREEZE
+============================================================================
+
+STATUS
+FROZEN_PRE_EXECUTION
+
+IMMUTABLE INPUT
+E7_BGL_shared_sequences.npz
+
+SHA-256
+27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578
+
+INPUT SHAPE
+824 x 2048
+
+HARDWARE
+2 x NVIDIA GeForce RTX 4090 available.
+One individual model run uses one GPU.
+No DataParallel/DDP.
+
+BATCH IMPLEMENTATION
+Frozen effective batch size: 256
+Physical micro-batch size: 8
+Gradient accumulation steps: 32
+
+8 x 32 = 256 effective batch.
+
+The same implementation applies to BOTH LSTM and Transformer.
+
+GRADIENT ACCUMULATION
+Each micro-batch loss is divided by 32 before backward.
+Optimizer step after 32 micro-batches or the final partial group.
+Gradients are zeroed after optimizer step.
+
+TRAINING PRECISION
+float32
+AMP disabled.
+
+SEQUENCE
+Maximum length: 2048
+PAD = 0
+UNK = 1
+
+LSTM must be length-aware.
+Transformer must use padding-aware attention and pooling.
+
+PAIRED RUNS
+Seeds: 42, 43, 44, 45, 46
+
+Models:
+LSTM
+Transformer
+
+Total planned runs: 10.
+
+TEST STATUS
+SEALED.
+
+TEST MAY NOT BE ACCESSED UNTIL:
+1. executor source is created,
+2. executor SHA-256 is frozen,
+3. dry-run configuration audit passes,
+4. complete ten-run execution manifest is frozen.
+
+STATE AT FREEZE
+BGL model executed: NO
+BGL validation model performance observed: NO
+BGL test model performance observed: NO

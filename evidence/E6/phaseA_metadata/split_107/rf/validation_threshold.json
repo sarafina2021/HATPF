@@ -1,0 +1,16 @@
+{
+  "split_seed": 107,
+  "method": "rf",
+  "selection_partition": "validation only",
+  "selection_metric": "F1",
+  "grid_start": 0.05,
+  "grid_end": 0.95,
+  "grid_points": 181,
+  "grid_step": 0.005,
+  "tie_rule": "smallest threshold among equal maxima",
+  "threshold": 0.20999999999999996,
+  "validation_f1_at_selected_threshold": 0.1542313470205308,
+  "validation_precision_at_selected_threshold": 0.24024960998439937,
+  "validation_recall_at_selected_threshold": 0.11356932153392331,
+  "test_used": false
+}

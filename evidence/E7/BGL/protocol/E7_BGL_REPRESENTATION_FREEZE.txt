@@ -1,0 +1,79 @@
+E7 BGL REPRESENTATION FREEZE
+============================================================================
+
+STATUS
+FROZEN_PRE_MATERIALIZATION
+
+SAMPLE
+One non-empty frozen six-hour BGL window.
+
+EVENT TOKEN
+Normalized message text.
+
+NORMALIZATION
+1. lowercase
+2. hexadecimal -> <HEX>
+3. IPv4 -> <IP>
+4. remaining integers -> <NUM>
+5. collapse whitespace
+6. strip whitespace
+
+STRUCTURED SOURCE/COMPONENT/SEVERITY
+Not appended to the event token.
+
+COMPRESSION
+Within each six-hour window, consecutive identical normalized event
+tokens are collapsed to one token.
+Compression never crosses window boundaries.
+
+TRAINING-ONLY COMPRESSION AUDIT
+Raw events: 3,689,422
+Compressed events: 580,383
+Duplicate fraction removed: 0.8426899931750826
+
+Compressed sequence length:
+median = 152
+q90 = 857
+q95 = 1,914
+q99 = 9,998
+max = 152,873
+
+MAXIMUM SEQUENCE LENGTH
+2,048 tokens.
+
+Training windows fully covered:
+549 / 576 = 0.953125
+
+LONG SEQUENCES
+Retain the most recent 2,048 compressed event tokens.
+This is left truncation / tail retention.
+
+SHORT SEQUENCES
+Right-pad with PAD.
+
+VOCABULARY
+Fit on training partition only.
+PAD = 0
+UNK = 1
+Remaining training normalized-message tokens are assigned IDs
+deterministically by lexicographic ordering.
+
+Validation and test unseen tokens map to UNK.
+Validation and test cannot expand the vocabulary.
+
+MODEL PARITY
+LSTM and Transformer receive exactly the same:
+- samples
+- token IDs
+- vocabulary
+- sequence cap
+- truncation
+- padding
+- sample ordering
+
+NO ARCHITECTURE-SPECIFIC REPRESENTATION IS PERMITTED.
+
+STATE AT FREEZE
+Representation materialized: NO
+BGL model executed: NO
+BGL test model metrics observed: NO

@@ -1,0 +1,51 @@
+E7 BGL MODEL PROTOCOL FREEZE
+========================================================================
+
+STATUS: FROZEN_PRE_MODEL
+
+COMPARISON:
+  Controlled LSTM versus Transformer sequence encoder.
+
+PAIRED SEEDS:
+  42, 43, 44, 45, 46
+
+SHARED TRAINING:
+  epochs max = 20
+  patience = 5
+  batch size = 256
+  optimizer = AdamW
+  learning rate = 1e-3
+  weight decay = 1e-4
+  loss = BCEWithLogitsLoss
+  class weight = train negatives / train positives
+
+TRANSFORMER:
+  d_model = 128
+  heads = 4
+  layers = 2
+  feed-forward = 256
+  dropout = 0.1
+
+LSTM:
+  embedding = 128
+  hidden = 128
+  layers = 2
+  dropout = 0.2
+  unidirectional
+  NO LogBERT/contextual pretraining
+
+MODEL SELECTION:
+  maximum validation PR-AUC
+
+THRESHOLD:
+  validation F1 only
+  grid = 0.05..0.95, 181 points
+  ties -> smallest threshold
+
+PRIMARY TEST METRIC:
+  PR-AUC
+
+TEST:
+  SEALED
+
+NO MODEL EXECUTED BY THIS FREEZE.

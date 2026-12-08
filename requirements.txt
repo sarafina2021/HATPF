@@ -1,0 +1,15 @@
+# Reference dependencies reconstructed from source imports,
+# historical E6 metadata and available server environments.
+# This is not an exact historical environment lockfile.
+#
+# PyTorch installation is handled separately because
+# CPU and CUDA builds require different installation options.
+
+numpy==2.4.4
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+xgboost==3.4.1
+matplotlib==3.11.0
+kagglehub==1.0.2
+openpyxl==3.1.5

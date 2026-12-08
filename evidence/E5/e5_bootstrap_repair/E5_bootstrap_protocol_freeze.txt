@@ -1,0 +1,83 @@
+E5 BOOTSTRAP REPAIR — PROTOCOL FREEZE
+
+Purpose
+-------
+Complete the supervisor-required E5 drive-level bootstrap CI.
+
+This repair does not change the trained models or primary E5 inference.
+
+BEST-SPLIT RULE
+---------------
+The selected split is the split with the highest arithmetic mean of the
+already-frozen split-level mean PR-AUCs of the two architectures:
+
+    (LSTM split-level mean PR-AUC
+     + Transformer split-level mean PR-AUC) / 2
+
+This rule is architecture-symmetric.
+
+It does NOT select:
+- the largest LSTM advantage;
+- the largest LSTM PR-AUC alone;
+- the smallest p-value;
+- the most favorable confidence interval.
+
+Tie tolerance:
+1e-12.
+
+Tie breaker:
+smallest split_seed.
+
+SELECTED SPLIT
+--------------
+split_seed = 106
+
+LSTM split-level mean PR-AUC =
+0.094782561920
+
+Transformer split-level mean PR-AUC =
+0.058379352922
+
+Cross-architecture mean PR-AUC =
+0.076580957421
+
+BOOTSTRAP DESIGN
+----------------
+Resampling unit:
+unique test drive.
+
+Number of replicates:
+2000.
+
+Bootstrap random seed:
+20260914.
+
+Model seeds:
+42, 43, 44, 45, 46.
+
+For each bootstrap replicate:
+
+1. Resample the selected split's test drives with replacement.
+2. Use the same resampled drive identities for both architectures and all
+   five model seeds.
+3. For each architecture and model seed, recompute PR-AUC on all sequences
+   belonging to the resampled drives.
+4. Average the five model-seed PR-AUCs within the architecture.
+5. Record one bootstrap PR-AUC statistic per architecture.
+
+The 95% bootstrap interval is the percentile interval:
+2.5th percentile to 97.5th percentile.
+
+PRIMARY E5 INFERENCE
+--------------------
+UNCHANGED.
+
+The paired Wilcoxon test across the ten split-level means remains the
+primary inferential analysis.
+
+Retraining: NO
+Checkpoint reselection: NO
+Threshold reselection: NO
+Hyperparameter reselection: NO
+Split regeneration: NO
+Metric-based rerun: NO

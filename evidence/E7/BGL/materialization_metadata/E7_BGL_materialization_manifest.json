@@ -1,0 +1,47 @@
+{
+  "artifact_sha256": {
+    "sequences_npz": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+    "vocabulary_json": "a79e337f0364a45d5fd64c9fca17448826e1c93c8dc95e1c15c6f8647812b280"
+  },
+  "experiment": "E7",
+  "gate": "E7-C3",
+  "labels": {
+    "test_negative": 78,
+    "test_positive": 46,
+    "total_negative": 342,
+    "total_positive": 482,
+    "train_negative": 225,
+    "train_positive": 351,
+    "validation_negative": 39,
+    "validation_positive": 85
+  },
+  "model_execution": false,
+  "partition_indices": {
+    "test": [
+      700,
+      824
+    ],
+    "train": [
+      0,
+      576
+    ],
+    "validation": [
+      576,
+      700
+    ]
+  },
+  "performance_metrics_computed": false,
+  "representation_freeze_sha256": "ff355144f8f089d320add8e7a70c52c84a19f22b69b96ca90dd84383cc5f9ab7",
+  "shape": [
+    824,
+    2048
+  ],
+  "source_sha256": "6e1d4bf0f1f1b06f1331c8e70a2ac9c7f9948d4a6cd154ba7f80b8ba6c17fc14",
+  "status": "MATERIALIZED",
+  "unknown_tokens": {
+    "test": 29562,
+    "train": 0,
+    "validation": 43341
+  },
+  "vocabulary_size": 36995
+}

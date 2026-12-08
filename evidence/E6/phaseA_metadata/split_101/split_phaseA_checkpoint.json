@@ -1,0 +1,30 @@
+{
+  "seed": 101,
+  "completed_at_utc": "2026-09-15T11:39:24.395920+00:00",
+  "status": "PHASE_A_COMPLETE",
+  "rf_artifacts": {
+    "model.pkl": "67838115f274bd214c0fc538d85ef119e96c6ce951a02e8e4b2b7fd18e233544",
+    "validation_probabilities.npy": "ea9b91cd5d49cc4bb43f3e2d71cc8f90ed5d0b208447c8a21fa53c65e42fc0a2",
+    "validation_threshold.json": "3b2760850e05773561aa7dac1f76596585a4933b5f54fcbb40c4fb0267758519",
+    "phaseA_run.json": "8bb382b2f4690964e050095fa0c8ff8251d6d1c5643ce850303cdbfeaf5cbeec"
+  },
+  "xgb_artifacts": {
+    "model.pkl": "6f118f9b8b29bf1e29874768abe9cf788c0e81b99d88bc699d22345dd1415612",
+    "validation_probabilities.npy": "75452246be0c08a143c266072aa216b57664161c361ca06950bceb8ed752e982",
+    "validation_threshold.json": "5dcb84e982ceae6a8d211135efe2c4ca9691b1be2fb06e7174d408d8d6d3ef68",
+    "phaseA_run.json": "30b6f42e858e18af1e9fd39d09b1d655dcda06280a64bc35152dce4c6ead2225"
+  },
+  "test_accessed": false,
+  "test_predictions_generated": false,
+  "test_metrics_computed": false,
+  "cleanup": [
+    {
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialized/split_101/train_X.f32",
+      "bytes": 10484980100
+    },
+    {
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialized/split_101/val_X.f32",
+      "bytes": 2236220448
+    }
+  ]
+}

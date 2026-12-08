@@ -1,0 +1,117 @@
+E4 PROSPECTIVE CHECKPOINT-SELECTION RULE FREEZE
+================================================
+
+Purpose
+-------
+This file freezes the checkpoint-selection rule to be used prospectively
+in corrected Backblaze experiments beginning with E5.
+
+Historical diagnosis
+---------------------
+Across historical seeds 42-51, the single-best validation PR-AUC rule did
+not show a reliable positive relationship with test PR-AUC.
+
+LSTM:
+  Pearson r = 0.09246554
+  Pearson p = 0.79945214
+  Spearman rho = 0.34545455
+  Spearman p = 0.32822651
+  n = 10
+
+Transformer:
+  Pearson r = -0.13235791
+  Pearson p = 0.71548619
+  Spearman rho = -0.13939394
+  Spearman p = 0.70093188
+  n = 10
+
+The historical artifacts contain validation histories but no per-epoch
+test metrics and no persisted model checkpoints. Alternative checkpoint
+rules therefore cannot be retrospectively compared on historical test
+performance without rerunning a different experiment.
+
+Replacement rule
+----------------
+Metric:
+  validation PR-AUC
+
+Smoothed checkpoint-selection score:
+  trailing 3-epoch mean validation PR-AUC with partial initial windows.
+
+For epoch e:
+
+  S_e = mean(PR-AUC_val,j)
+        for j = max(1, e-2), ..., e
+
+Therefore:
+
+  epoch 1:
+    S_1 = P_1
+
+  epoch 2:
+    S_2 = (P_1 + P_2) / 2
+
+  epoch e >= 3:
+    S_e = (P_{e-2} + P_{e-1} + P_e) / 3
+
+Checkpoint selection:
+  e* = argmax_e S_e
+
+Checkpoint persistence:
+  The model state corresponding to every improvement in S_e must be
+  persisted or retained so that the exact selected state can be restored.
+
+Early stopping:
+  Improvement and patience are evaluated using S_e, not raw single-epoch
+  validation PR-AUC.
+
+Improvement tolerance:
+  An improvement occurs only when
+
+    S_e > best_S + 1e-6
+
+Tie handling:
+  If scores differ by <= 1e-6, retain the earlier checkpoint.
+
+Threshold selection:
+  Classification threshold selection is separate from checkpoint
+  selection. Threshold optimization must not determine the checkpoint.
+
+Test isolation:
+  Test data and test metrics must not participate in checkpoint selection,
+  early stopping, threshold selection, or any other training decision.
+
+Architecture parity:
+  The identical rule is applied to the specialized LSTM and homogeneous
+  Transformer.
+
+Prospective-use boundary
+------------------------
+This rule was chosen after diagnosing instability in the historical
+single-epoch rule, but historical test PR-AUC was deliberately NOT used
+to rank alternative replacement rules.
+
+The rule is therefore a prospective methodological decision rather than
+a retrospective test-optimized choice.
+
+Validation-only sensitivity evidence
+------------------------------------
+Historical validation histories were used only to examine candidate-rule
+behavior.
+
+Trailing-3 partial-window rule changed the selected epoch relative to the
+historical single-epoch rule in:
+
+  LSTM:        3/10 runs
+  Transformer: 5/10 runs
+
+Unlike complete-window rolling-3, the frozen rule does not arbitrarily
+exclude epochs 1 and 2.
+
+Unlike centered smoothing, it requires no future-epoch information.
+
+Status
+------
+FROZEN BEFORE E5.
+
+Do not modify this file after E5 experimentation begins.

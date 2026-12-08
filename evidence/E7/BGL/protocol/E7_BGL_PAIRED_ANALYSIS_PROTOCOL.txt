@@ -1,0 +1,57 @@
+E7 BGL PAIRED ANALYSIS PROTOCOL
+========================================================================
+
+STATUS
+POST_TEST_ANALYSIS_PROTOCOL_FROZEN_BEFORE_STATISTICAL_COMPUTATION
+
+IMPORTANT:
+Held-out metrics were already observed before this statistical-analysis
+specification was created. It is not represented as preregistered.
+
+PRIMARY METRIC
+PR-AUC
+
+PAIRING
+Seeds: 42, 43, 44, 45, 46
+Pairs: 5
+Effect: Transformer PR-AUC - LSTM PR-AUC
+
+DESCRIPTIVE ANALYSIS
+- Mean and sample SD for each architecture.
+- Per-seed paired differences.
+- Mean and sample SD of paired differences.
+- Direction count.
+
+PAIRED TEST
+Exact two-sided Wilcoxon signed-rank test.
+zero_method = wilcox
+
+IMPORTANT LIMITATION
+The five pairs are initialization replicates evaluated on the same
+chronological test partition. They are not five independent datasets.
+
+With five nonzero pairs, the exact two-sided Wilcoxon p-value is coarse;
+the minimum attainable value is 0.0625.
+
+BOOTSTRAP SENSITIVITY ANALYSIS
+100,000 paired seed-level resamples.
+Random seed = 20260918.
+Statistic = mean Transformer-minus-LSTM PR-AUC difference.
+Interval = 95% percentile interval.
+
+The bootstrap interval describes sensitivity to these observed
+initialization seeds. It is not treated as a population-level confidence
+interval over unseen datasets.
+
+SECONDARY METRICS
+ROC-AUC, F1, precision, recall, accuracy, Brier score.
+Descriptive only. No separate significance claims.
+
+CLAIM CONSTRAINTS
+- No universal Transformer-superiority claim.
+- Seeds are not independent datasets.
+- Non-significance is not equivalence.
+- No post-test seed removal.
+- No model or threshold retuning.
+- Seed 46 attenuation must be reported.
+- Conclusions are restricted to the frozen BGL setting.

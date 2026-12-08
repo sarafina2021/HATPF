@@ -1,0 +1,95 @@
+{
+  "gate": "E6_Gate_1C-B",
+  "status": "FROZEN",
+  "source": "E5 split-specific training-only raw SMART medians",
+  "source_consolidated_file": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/E5_training_raw_medians.csv",
+  "source_consolidated_sha256": "a029665bfd3a84b69821b0af4daaed8951b9e429ed311c8f9d83b574a8917719",
+  "source_hash_manifest": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/E5_median_sha256.csv",
+  "source_hash_manifest_sha256": "0670d408334692eb0ed5edcf37d03c3e6ebde4846c2dc8615908dac9e997ab42",
+  "n_splits": 10,
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "n_raw_features": 23,
+  "npz_feature_order": [
+    "smart_1_raw",
+    "smart_9_raw",
+    "smart_10_raw",
+    "smart_199_raw",
+    "smart_3_raw",
+    "smart_4_raw",
+    "smart_5_raw",
+    "smart_12_raw",
+    "smart_197_raw",
+    "smart_198_raw",
+    "smart_7_raw",
+    "smart_242_raw",
+    "smart_241_raw",
+    "smart_240_raw",
+    "smart_188_raw",
+    "smart_194_raw",
+    "smart_192_raw",
+    "smart_193_raw",
+    "smart_191_raw",
+    "smart_190_raw",
+    "smart_187_raw",
+    "smart_184_raw",
+    "smart_189_raw"
+  ],
+  "recomputation_performed": false,
+  "standard_scaler_reused": false,
+  "validation_used_to_fit_medians": false,
+  "test_used_to_fit_medians": false,
+  "e6_usage": "For each split, apply these 23 frozen E5 training-only raw SMART medians to missing values before computing the seven E6 temporal statistics.",
+  "split_median_files": {
+    "100": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_100.csv",
+      "sha256": "f26e538e836549ccc1a342332b86db41c23b608b17f267dcd87a7c10da6e15ed"
+    },
+    "101": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_101.csv",
+      "sha256": "6c3165da3148179547307606a464221d9ee8f206f6e09d1c7d0a0273cb169b80"
+    },
+    "102": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_102.csv",
+      "sha256": "a247152d9bc115b0919cb2b1b4338768dab0ae1d264793b165820edc1aefc3c7"
+    },
+    "103": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_103.csv",
+      "sha256": "5c227df0b831bcd9fdc5c61775ba680777731288063ff4ab2e0b458bcc763fc6"
+    },
+    "104": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_104.csv",
+      "sha256": "94a18e8ef107fd86d0bff9cacec9a9533e8781de031e2729009492c951ebbdac"
+    },
+    "105": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_105.csv",
+      "sha256": "3ed13aeeea715aeb6d8f95fd4cb64cb3faa14b5b1629bdf090d0eb0640d1f3fd"
+    },
+    "106": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_106.csv",
+      "sha256": "9984297fbe132f53069584723efaabe1565c68efb47d825154a333f84c2d313f"
+    },
+    "107": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_107.csv",
+      "sha256": "bec1e2150bf2af801fbaf8a9e36f3ce4fa20b11f78031d1cceddeaf807d3f9c4"
+    },
+    "108": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_108.csv",
+      "sha256": "f9a50ea99e03b9f5d3f08f1deffdebbdd6c44333512c7df068e73a7863e76b51"
+    },
+    "109": {
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/train_medians_seed_109.csv",
+      "sha256": "7573107c3c5d96d6bb0168f137f45a73595c806f6962c94709357b848f96f38b"
+    }
+  }
+}

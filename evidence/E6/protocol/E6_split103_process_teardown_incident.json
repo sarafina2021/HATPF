@@ -1,0 +1,21 @@
+{
+  "event": "E6_Phase_A_split_103_process_teardown_stall",
+  "recorded_at_utc": "2026-09-16T05:39:46.861458+00:00",
+  "split_seed": 103,
+  "parent_pid": 2035321,
+  "child_pid": 2094598,
+  "parent_state_observed": "S (sleeping)",
+  "child_state_observed": "D (disk sleep)",
+  "child_wait_channel": "do_vmi_align_munmap",
+  "child_rss_kb_observed": 12999152,
+  "disk_free_observed": "713G",
+  "rf_artifact_audit": "PASS",
+  "xgb_artifact_audit": "PASS",
+  "xgb_validation_rows": 3497760,
+  "xgb_validation_probabilities_finite": true,
+  "test_features_accessed": false,
+  "test_predictions_generated": false,
+  "test_metrics_computed": false,
+  "scientific_configuration_changed": false,
+  "interpretation": "RF and XGBoost split-103 Phase-A outputs were completely written and hash-verified before recovery. The XGBoost child subsequently remained blocked during process/memory teardown. Recovery therefore must reuse and verify the existing frozen artifacts rather than retrain split 103."
+}

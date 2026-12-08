@@ -1,0 +1,62 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+db_config.py
+
+# Raw datasets
+data/
+datasets/
+raw_data/
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Materialized arrays
+*.npy
+*.npz
+*.f32
+*.memmap
+*.parquet
+*.h5
+*.hdf5
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+checkpoints/
+
+# Temporary files
+*.tmp
+*.bak
+*.save
+*.swp
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Locally generated statistical reproduction outputs
+/reproduced_results.json

@@ -1,0 +1,153 @@
+{
+  "created_utc": "2026-09-18T06:59:52.530840+00:00",
+  "critical_artifacts": [
+    {
+      "name": "corrected_2016_sequences",
+      "path": "/home/ndennis/hatpf_rebuild_2016/rebuild_outputs/sequences_official_2016.npz",
+      "sha256": "449cf14167128fd53b6941320360cd9ac2a69f1dc7e23e17c2ea46e4a7e18454",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "e6_protocol_freeze",
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_classical_protocol_freeze.json",
+      "sha256": "9f4ec4f6ea2ac3789e80df564ab4746b6273eb3b0897655aa1e9e81bcb5c4ba9",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "phaseB_global_test_unlock",
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_phaseB_global_test_unlock_freeze.json",
+      "sha256": "e68139d21bd7cbc4e84883491165c1bcc305e82c4a78be8078ac7b3cf1d9c494",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "deep_split_level_pr_auc",
+      "path": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/E6_gate6C3_deep_split_level_pr_auc.json",
+      "sha256": "5111602744c7d7cd8dbeddbbf93f54da80144e5b6e65ebf63027c08d95938260",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "four_model_paired_pr_auc",
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_gate6C4_four_model_paired_pr_auc.json",
+      "sha256": "8225cf56293dfbc6f65f74f17a769a0d53b35a105004b55da9c622ac0fdce8b9",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "rf_xgb_paired_bootstrap",
+      "path": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_gate6B_paired_pr_auc_bootstrap.json",
+      "sha256": "cb3e206650313bc77e22219059b6435e138aa821eb96680d494808084cfad405",
+      "status": "VERIFIED"
+    }
+  ],
+  "dataset": {
+    "failed_drives_contributing_positive_sequences": 1307,
+    "n_days": 366,
+    "n_failed_drives": 1428,
+    "n_positive_sequences": 9032,
+    "n_raw_rows": 24471617,
+    "n_sequences": 23249497,
+    "n_smart_features": 23,
+    "n_unique_drives": 81173,
+    "sequence_length_days": 14,
+    "source": "official Backblaze full-year 2016 rebuild"
+  },
+  "evaluation": {
+    "deep_within_split_aggregation": "arithmetic mean across model seeds 42-46",
+    "error_bar": "sample standard deviation across the ten drive-level split observations (ddof=1)",
+    "n_splits": 10,
+    "primary_metric": "PR-AUC / average precision",
+    "replication_unit": "frozen drive-level split",
+    "split_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ]
+  },
+  "freeze_operations": {
+    "hyperparameter_change_performed": false,
+    "metric_recomputation_performed": false,
+    "model_loading_performed": false,
+    "prediction_performed": false,
+    "test_driven_selection_performed": false
+  },
+  "gate": "E6_GATE_7C",
+  "internal_baselines": {
+    "LSTM": {
+      "mean_pr_auc": 0.0763395042,
+      "sd_across_splits": 0.0104642563
+    },
+    "RF": {
+      "mean_pr_auc": 0.0746945139,
+      "sd_across_splits": 0.0103378931
+    },
+    "Transformer": {
+      "mean_pr_auc": 0.0571591854,
+      "sd_across_splits": 0.0105548228
+    },
+    "XGBoost": {
+      "mean_pr_auc": 0.0354028673,
+      "sd_across_splits": 0.0092922064
+    }
+  },
+  "literature_comparability": [
+    {
+      "comparability": "NOT_DIRECTLY_COMPARABLE",
+      "doi": "10.1177/1550147718806480",
+      "model_context": "part-voting Random Forest with study-specific sampling and sliding-window decision procedure",
+      "published_endpoint": "FDR/FAR",
+      "reason": "protocol and endpoint differ from the frozen full-2016 drive-level PR-AUC experiment",
+      "study": "Shen et al. (2018), Random-forest-based failure prediction for hard disk drives"
+    },
+    {
+      "comparability": "PARTIAL_METHOD_COMPARABILITY_NOT_NUMERICAL",
+      "model_context": "sequential LSTM with imbalance-aware loss",
+      "published_endpoint": "study-specific imbalance-sensitive metrics",
+      "reason": "sequential SMART modelling is methodologically relevant, but dataset/task/endpoint are not frozen as equivalent to this study's PR-AUC protocol",
+      "study": "Cost-aware LSTM HDD failure study (2024)"
+    },
+    {
+      "comparability": "METHODOLOGICAL_COMPARATOR",
+      "model_context": "failure-prediction split-strategy and data-leakage analysis",
+      "reason": "supports leakage-aware evaluation and split-design discussion; not treated as a common-protocol PR-AUC benchmark",
+      "study": "Grillmeyer et al. (2025), Quantifying Data Leakage in Failure Prediction Tasks"
+    },
+    {
+      "comparability": "NOT_DIRECTLY_COMPARABLE",
+      "model_context": "engineered temporal features with XGBoost",
+      "published_endpoint": "FDR/FAR",
+      "reason": "dataset period, representation and evaluation endpoint differ from the frozen 2016 protocol",
+      "study": "Explainable time-series HDD failure prediction with XGBoost (2025)"
+    }
+  ],
+  "lstm_vs_rf": {
+    "bootstrap_95_ci": [
+      -0.005592077203690403,
+      0.009809635414072818
+    ],
+    "direction_lstm_higher": 5,
+    "direction_rf_higher": 5,
+    "interpretation": "no supported separation under this protocol",
+    "mean_difference": 0.001644990277612917,
+    "median_difference": 0.0014688278026055088,
+    "ties": 0,
+    "wilcoxon_exact_p_raw": 1.0,
+    "wilcoxon_p_holm": 1.0
+  },
+  "reporting_rules": [
+    "Report internal PR-AUC as mean \u00b1 sample standard deviation across the ten frozen drive-level splits.",
+    "For LSTM and Transformer, each split-level observation is the arithmetic mean across model seeds 42-46.",
+    "Do not claim that LSTM outperforms Random Forest; the paired experiment does not establish separation.",
+    "The numerical ordering of model means must not be presented as evidence of pairwise statistical separation.",
+    "Published FDR, FAR, G-mean, accuracy, precision, recall or F1 must not be numerically compared with this study's PR-AUC as though they were a common metric.",
+    "An external performance number may be described as directly comparable only if dataset construction, target, prediction horizon/window, split protocol and metric are sufficiently aligned.",
+    "Grillmeyer et al. is used as methodological evidence concerning leakage and split design rather than as a common-protocol leaderboard entry.",
+    "The ten repeated drive-level splits are resampling/sensitivity units from one dataset, not ten independent datasets."
+  ],
+  "status": "E6_FINAL_EVIDENCE_PACKAGE_FROZEN"
+}

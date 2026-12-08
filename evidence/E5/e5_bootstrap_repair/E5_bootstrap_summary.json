@@ -1,0 +1,41 @@
+{
+  "selected_split_seed": 106,
+  "best_split_selection_rule": "Select the E5 split with the highest arithmetic mean of the already-frozen LSTM and Transformer split-level mean PR-AUCs. This architecture-symmetric criterion does not use the paired LSTM-minus-Transformer difference.",
+  "assigned_test_drives": 12176,
+  "sequence_contributing_test_drives": 12077,
+  "zero_sequence_assigned_test_drives": 99,
+  "test_sequences": 3477808,
+  "test_positive_sequences": 1339,
+  "bootstrap_resampling_unit": "assigned unique test drive",
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20260914,
+  "model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "lstm_observed_split_mean_pr_auc": 0.09478256192020587,
+  "lstm_bootstrap_ci_95_percentile": [
+    0.06797122207243707,
+    0.12626954882564698
+  ],
+  "transformer_observed_split_mean_pr_auc": 0.05837935292223166,
+  "transformer_bootstrap_ci_95_percentile": [
+    0.04029667875517851,
+    0.08542334101409502
+  ],
+  "bootstrap_intervals_overlap": true,
+  "paired_difference_observed": 0.03640320899797421,
+  "paired_difference_bootstrap_ci_95_percentile": [
+    0.02094782993195202,
+    0.05157711374170664
+  ],
+  "primary_e5_10split_inference_changed": false,
+  "model_retraining": false,
+  "checkpoint_reselection": false,
+  "threshold_reselection": false,
+  "split_regeneration": false,
+  "test_metric_based_rerun": false
+}

@@ -1,0 +1,31 @@
+{
+  "gate": "E5 Gate 3B",
+  "definition": "Training-only sequence-weighted StandardScaler statistics",
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "sequence_memmap_sha256": "158106e1c77479b3251586bd0327c0bba735f4f6661336902482c0bb7956d705",
+  "sequence_shape": [
+    23249497,
+    14,
+    23
+  ],
+  "sequence_dtype": "float32",
+  "known_raw_nan_count": 1220153426,
+  "imputation": "split-local training raw-row medians from Gate 3A",
+  "scaler_weighting": "every timestep of every overlapping training sequence contributes one observation",
+  "variance_definition": "population variance, ddof=0, matching sklearn StandardScaler",
+  "validation_used_for_fit": false,
+  "test_used_for_fit": false,
+  "labels_used_for_fit": false,
+  "model_training_performed": false
+}

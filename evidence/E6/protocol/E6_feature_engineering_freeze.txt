@@ -1,0 +1,72 @@
+E6 FEATURE-ENGINEERING IMPLEMENTATION FREEZE
+
+Status
+------
+PASS / FROZEN
+
+Input
+-----
+14 days x 23 raw SMART variables.
+
+Missing-value handling
+----------------------
+Split-specific E5 training-only raw SMART median.
+
+Statistics per SMART variable
+-----------------------------
+last
+mean
+std
+min
+max
+last_minus_first
+OLS slope
+
+Standard deviation
+------------------
+Population standard deviation, ddof=0, over the 14 imputed daily values.
+
+OLS slope
+---------
+Ordinary least-squares slope against t = 0,...,13 with intercept.
+
+Output width
+------------
+23 x 7 = 161 features.
+
+Feature order
+-------------
+Raw-feature-major, statistic-minor.
+
+Validation
+----------
+Controlled sample size: 4096
+Independent scalar windows checked: 64
+Maximum scalar/vectorized absolute error: 7190235.4375
+
+Chunk sizes checked:
+[1, 7, 31, 257, 1024]
+
+Chunked versus full computation bitwise identical:
+YES
+
+Synthetic slope expectations:
+[0.0, 2.0, -4.0, 1.0]
+
+Synthetic slope observations:
+[0.0, 2.0, -4.0, 1.0]
+
+StandardScaler applied:
+NO
+
+RF training performed:
+NO
+
+XGBoost training performed:
+NO
+
+Validation performance inspected:
+NO
+
+Test inference performed:
+NO

@@ -1,0 +1,24 @@
+E5 PRE-TRAINING PROTOCOL CORRECTION
+===================================
+
+The first Gate 4B protocol freeze used stochastic model seeds
+200-204.
+
+Before any E5 model training or test evaluation began, the
+supervisor's Round-2 E5 specification was rechecked.
+
+The supervisor explicitly requires:
+    model seeds 42-46 nested within each split seed 100-109.
+
+Therefore, the first pre-training manifest is superseded and must
+not be used for E5 training.
+
+No model training had begun.
+No test predictions or test performance had been observed.
+No empirical result motivated this correction.
+
+The corrected Gate 4B manifest uses:
+    split seeds: 100-109
+    model seeds: 42-46
+    architectures: LSTM_03 and TR_12
+    total runs: 100

@@ -1,0 +1,82 @@
+E6 GATE 1D-R — NUMERICAL-PRECISION ADDENDUM
+
+Status
+------
+PASS
+
+Issue investigated
+------------------
+The original Gate 1D validation reported a maximum scalar/vectorized
+absolute discrepancy of 7,190,235.4375.
+
+Location of maximum absolute discrepancy
+----------------------------------------
+SMART feature: smart_240_raw
+Statistic: mean
+Scalar float64: 145621479737636.56
+Production float32: 145621486927872.0
+Absolute error: 7190235.4375
+Relative error: 4.937620089051773e-08
+
+Maximum relative discrepancy anywhere
+-------------------------------------
+5.707392393188734e-08
+
+Independent float64 formula comparison
+--------------------------------------
+Maximum absolute error: 0.015625
+Maximum relative error: 4.128886125966645e-16
+Verdict: PASS
+
+Chunked computation
+-------------------
+Chunk sizes 1, 7, 31, 257, and 1024 were bitwise identical
+to the full computation.
+
+Synthetic OLS slope checks
+--------------------------
+Expected: 0, +2, -4, +1
+Observed: 0, +2, -4, +1
+Verdict: PASS
+
+Interpretation
+--------------
+The apparently large absolute discrepancy is caused by float32
+rounding of very large SMART-derived values. Relative error remains
+very small, while independent scalar and vectorized float64 formulas
+agree to approximately machine precision.
+
+Therefore there is no evidence of a feature-formula, feature-order,
+OLS-slope, imputation, or chunking error.
+
+Protocol change required
+------------------------
+NO
+
+Feature formula change required
+-------------------------------
+NO
+
+dtype change required
+---------------------
+NO
+
+RF training performed
+---------------------
+NO
+
+XGBoost training performed
+--------------------------
+NO
+
+Validation performance inspected
+--------------------------------
+NO
+
+Test inference performed
+------------------------
+NO
+
+FINAL GATE 1D STATUS
+--------------------
+PASS / CLOSED

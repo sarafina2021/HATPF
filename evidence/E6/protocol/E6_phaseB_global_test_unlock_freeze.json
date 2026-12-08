@@ -1,0 +1,611 @@
+{
+  "created_utc": "2026-09-17T14:20:50.758751+00:00",
+  "gate": "E6_PHASE_B_GLOBAL_MODEL_AND_THRESHOLD_FREEZE",
+  "manifest": [
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 618498401,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/rf/model.pkl",
+          "sha256": "89c1c0039f0accab226b102e294bbe9cb2a0dbddb50328287752924618d78d1c"
+        },
+        "validation_probability": {
+          "bytes": 13925948,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/rf/validation_probabilities.npy",
+          "sha256": "c2ab3eb4930834af908fffa8df58f72ef6d822193cbd7efffdeac2aca60ef867"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/rf/validation_threshold.json",
+          "sha256": "82299fcac8afe609aa9aedafb414b281d7d7d567f93d605ca6b29d510e849f21"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/rf/phaseA_run.json",
+      "phaseA_run_sha256": "1833bdf6b54c6d484c5bb9b0d6bfb885c3704e8e2fd7f55300681ddd46ea0c61",
+      "split_seed": 100,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2139802,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/xgb/model.pkl",
+          "sha256": "366139a797770087a260d88edf0979523b59a6093c495c2c920917b0ec86018f"
+        },
+        "validation_probability": {
+          "bytes": 13925948,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/xgb/validation_probabilities.npy",
+          "sha256": "926a5a4ab7951af34851e01dc3bfcf60af770afe7f61c8ed388142c8b87e1a7e"
+        },
+        "validation_threshold": {
+          "bytes": 495,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/xgb/validation_threshold.json",
+          "sha256": "a4874e41bd6f87b805ba76d622fe5ff1310f603379d7252c8340f59717d91314"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_100/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "f38e5bbab569fd57308d2eb72e5a31c2f4550c84c524e559a72e7f3e647abd89",
+      "split_seed": 100,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 634286241,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/rf/model.pkl",
+          "sha256": "67838115f274bd214c0fc538d85ef119e96c6ce951a02e8e4b2b7fd18e233544"
+        },
+        "validation_probability": {
+          "bytes": 13889696,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/rf/validation_probabilities.npy",
+          "sha256": "ea9b91cd5d49cc4bb43f3e2d71cc8f90ed5d0b208447c8a21fa53c65e42fc0a2"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/rf/validation_threshold.json",
+          "sha256": "3b2760850e05773561aa7dac1f76596585a4933b5f54fcbb40c4fb0267758519"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/rf/phaseA_run.json",
+      "phaseA_run_sha256": "8bb382b2f4690964e050095fa0c8ff8251d6d1c5643ce850303cdbfeaf5cbeec",
+      "split_seed": 101,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2181859,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/xgb/model.pkl",
+          "sha256": "6f118f9b8b29bf1e29874768abe9cf788c0e81b99d88bc699d22345dd1415612"
+        },
+        "validation_probability": {
+          "bytes": 13889696,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/xgb/validation_probabilities.npy",
+          "sha256": "75452246be0c08a143c266072aa216b57664161c361ca06950bceb8ed752e982"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/xgb/validation_threshold.json",
+          "sha256": "5dcb84e982ceae6a8d211135efe2c4ca9691b1be2fb06e7174d408d8d6d3ef68"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_101/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "30b6f42e858e18af1e9fd39d09b1d655dcda06280a64bc35152dce4c6ead2225",
+      "split_seed": 101,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 636836961,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/rf/model.pkl",
+          "sha256": "62c455ef8d20102bd8cc88407ab23ce9039e0775544cf004e048ae7bb06b61ab"
+        },
+        "validation_probability": {
+          "bytes": 13841048,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/rf/validation_probabilities.npy",
+          "sha256": "18ffd42c15c2277ef3dad69ebb409975ee32fe29c69fe25b50e824388e8897e5"
+        },
+        "validation_threshold": {
+          "bytes": 493,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/rf/validation_threshold.json",
+          "sha256": "6071d2ff9c8fc04803f76da6e38584d25e426f59d000a2d0993f5cad8c883c18"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/rf/phaseA_run.json",
+      "phaseA_run_sha256": "3477d90031cfd22c793981220ec439a73cae197bfb58a6de76502de3588f8dbe",
+      "split_seed": 102,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2141295,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/xgb/model.pkl",
+          "sha256": "761e2b2ca9c6ba5dad7ea5cf4bf27523a587f8b6491e516eec3757739b9c8b5a"
+        },
+        "validation_probability": {
+          "bytes": 13841048,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/xgb/validation_probabilities.npy",
+          "sha256": "86ae646f1c9d9e5d1c605b21a4d75e1af0772c08cf7b367ade9590270b76c3af"
+        },
+        "validation_threshold": {
+          "bytes": 494,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/xgb/validation_threshold.json",
+          "sha256": "3dc1cf8a0efebaf1ae38ef054840a4cdf441bc90b3797f6d59e6def17f5589b7"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_102/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "74747815cd42e17e91452a77b37db7a837bdb1e699e358844f5474a126d53ab9",
+      "split_seed": 102,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 627325281,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/rf/model.pkl",
+          "sha256": "242df5f85fc864090e987498c928a41a05c4f49ac6b95899048f2c4a90ece92d"
+        },
+        "validation_probability": {
+          "bytes": 13991168,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/rf/validation_probabilities.npy",
+          "sha256": "ff0c642ec3b6ebed7e9b2b113558feb893e7e37c732548804b4d8ac48f2f080a"
+        },
+        "validation_threshold": {
+          "bytes": 493,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/rf/validation_threshold.json",
+          "sha256": "e43b9a897d104dcd53bb4bde7ff84732033d9e6017947049458c04518518e1c0"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/rf/phaseA_run.json",
+      "phaseA_run_sha256": "a8867213a8636d4b337dc978fa635f7d9d65129a9794fcec95b06c9b4bdfce51",
+      "split_seed": 103,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2187849,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/xgb/model.pkl",
+          "sha256": "7752ce83a6d8c9a990edba52be4b0f31ca51dba1ae19ad4d4547a88ca2e120ad"
+        },
+        "validation_probability": {
+          "bytes": 13991168,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/xgb/validation_probabilities.npy",
+          "sha256": "af6b47eb70f2eb144371a92f770ae10dedeb8b8e3da10845b3b148d547415c02"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/xgb/validation_threshold.json",
+          "sha256": "9bce001d97775c976b4a690d2e176c637b14bb8623ed685d5ef55b12e81a7b5e"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_103/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "442dd9c6e0692baaa542b29937714486054db9c24b2222fb6177ffb41568d27f",
+      "split_seed": 103,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 623054561,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/rf/model.pkl",
+          "sha256": "748dc29efa1886429270f39f040b611620f254451eaccdde09e8303a1d0e6681"
+        },
+        "validation_probability": {
+          "bytes": 13893492,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/rf/validation_probabilities.npy",
+          "sha256": "ec6098e820eaef4cd392af488133093bf66e25f714a3d7e24443a3784fed784f"
+        },
+        "validation_threshold": {
+          "bytes": 508,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/rf/validation_threshold.json",
+          "sha256": "4a9394136ca70ecbe0e3087aedbdfefba56d98c4645391fc6d675f75e97f7bde"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/rf/phaseA_run.json",
+      "phaseA_run_sha256": "88573e1706f314139b5e228ff6f3a19fcdd345c619c403896c32f59b632d1d80",
+      "split_seed": 104,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2178585,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/xgb/model.pkl",
+          "sha256": "83214b4bfbd024620dbaceceb01647a61362deaa3a77186a5b5f76c8ab0c1758"
+        },
+        "validation_probability": {
+          "bytes": 13893492,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/xgb/validation_probabilities.npy",
+          "sha256": "a44d2d6ca029f87112375400deabb1ccaf6aa17a720dd67ec379442686c5bb1a"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/xgb/validation_threshold.json",
+          "sha256": "e6f88a9439713fcd4aa5ec68fe874a15a54f7669c905a9498dee54c3e5a31e59"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_104/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "58985c5900b4c7ecf55e9c2b17fc42baff525237ac415c0c5bcdb7be77ec1f1d",
+      "split_seed": 104,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 640064641,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/rf/model.pkl",
+          "sha256": "234034abb8c0198a2820ca567eaa0bfbddfa25ca1d0a71de4d7ecb359e22df49"
+        },
+        "validation_probability": {
+          "bytes": 13970572,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/rf/validation_probabilities.npy",
+          "sha256": "a474ea32d57e3fe32c189408147debb587d6e61b3d6015f948e8eb1defe93224"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/rf/validation_threshold.json",
+          "sha256": "636ec75a67f5ca0c3cac86f18b61dfef4f4f58c37b68d8523625ea8a44cd5d92"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/rf/phaseA_run.json",
+      "phaseA_run_sha256": "fefe4bbd8ac4db770a29b4348a8abcf053e3fbd9d741e78857c8478ff5ec6b02",
+      "split_seed": 105,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2143272,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/xgb/model.pkl",
+          "sha256": "e9128720ba47fdae63e7f4db4915420024cc42c9805de8393db9c4048a935680"
+        },
+        "validation_probability": {
+          "bytes": 13970572,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/xgb/validation_probabilities.npy",
+          "sha256": "5d1ca7f7ebc01c1107fa321c6b08c351515e17bbe2fc18b49d73705e3caf5343"
+        },
+        "validation_threshold": {
+          "bytes": 496,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/xgb/validation_threshold.json",
+          "sha256": "456778162a6f85023e47e6e51171db0128e49f8454fa9299f93d2964a668d71a"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_105/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "ae99a7c0c71893181c79155a5a7bf699992709ebceac61f14775e47582de5a55",
+      "split_seed": 105,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 651780641,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/rf/model.pkl",
+          "sha256": "4a231bbf3cf0fb62fb27147facc8291a39778512defe481877b8217f8febbf00"
+        },
+        "validation_probability": {
+          "bytes": 13960776,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/rf/validation_probabilities.npy",
+          "sha256": "3132a2a8641077e2f7edd0f35c2f552a8b5931891beeb86aabb1f0715a466da0"
+        },
+        "validation_threshold": {
+          "bytes": 508,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/rf/validation_threshold.json",
+          "sha256": "5494ae55363962483bd6f6fff846c00d8daef9ac07eb045bcd34274c47d95b3a"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/rf/phaseA_run.json",
+      "phaseA_run_sha256": "674c1da9699a4b57677572a17809655be146913d143c6c4d8a259c9b0c3b3868",
+      "split_seed": 106,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2155311,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/xgb/model.pkl",
+          "sha256": "47b185fcfce82fe993ea538e60979e07617a471478e9d6d777e436addf019ee1"
+        },
+        "validation_probability": {
+          "bytes": 13960776,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/xgb/validation_probabilities.npy",
+          "sha256": "88c5690382f4b581d3a5d92c49d2c64ec8f743f77fa1746ad770b869ed454061"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/xgb/validation_threshold.json",
+          "sha256": "e6bf953b97565a3bfbb0411736df47abd1767f8c466ae69f5d9f8d2bb5976790"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_106/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "2759828af6bd7a901f48a5f6620eb2a246a79c6d4a3587808553cab49268cf5f",
+      "split_seed": 106,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 624434561,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/rf/model.pkl",
+          "sha256": "41b061696a9cd22d16e9238df44a08fd4f80fafa90ee15033c0d10388c33910b"
+        },
+        "validation_probability": {
+          "bytes": 13981048,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/rf/validation_probabilities.npy",
+          "sha256": "a853cb0579c7ad3fa7881b496cc6be4fbdb7e17676c5d0963f4e5e4e65f22bb7"
+        },
+        "validation_threshold": {
+          "bytes": 508,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/rf/validation_threshold.json",
+          "sha256": "09077733aacf9e48c131132ae043e8ea8ef8eca53346baa848ee0a15a6df819d"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/rf/phaseA_run.json",
+      "phaseA_run_sha256": "4a9b987d22f22967ff3e6b15a9a184f049df37154f0c278d3b9423fe294ca9aa",
+      "split_seed": 107,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2146467,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/xgb/model.pkl",
+          "sha256": "1c50e563c2a33559abcfdc06ffc33c3d29c75fa38f08eebd577d59de605b9def"
+        },
+        "validation_probability": {
+          "bytes": 13981048,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/xgb/validation_probabilities.npy",
+          "sha256": "242eb433df720dc3b00c893433acd806d334b7ab620e62701603f4dccfe636e8"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/xgb/validation_threshold.json",
+          "sha256": "4ea75c7e7ab1e218fd0aeda16e173e65368cdb1b0bfc5768b16157f249e4bfa0"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_107/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "a95220036a5f134ce437e2d984654ef9dd6509b2f441112adeec8505da7a891a",
+      "split_seed": 107,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 636535521,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/rf/model.pkl",
+          "sha256": "b67989f09247a225aec91d754c8d5d04096f50746b808fff9cb232f5cc53fbcb"
+        },
+        "validation_probability": {
+          "bytes": 13992588,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/rf/validation_probabilities.npy",
+          "sha256": "216110e1b55f9025ad15c1e8b3d01a8602f6c5c0edb0e9aa87d4b0ccef51b0b4"
+        },
+        "validation_threshold": {
+          "bytes": 508,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/rf/validation_threshold.json",
+          "sha256": "b5193aaec4483a463718169408fa95d677fbebf488a4494e0acac1a306b3f248"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/rf/phaseA_run.json",
+      "phaseA_run_sha256": "70efb14f441274485eea53a3279ace1433db5ee844f6a097750e2474b541b466",
+      "split_seed": 108,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2154567,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/xgb/model.pkl",
+          "sha256": "d9f48e9f3a34405e418a0675713a006fb77f00935e7445ae496bb0532180ca56"
+        },
+        "validation_probability": {
+          "bytes": 13992588,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/xgb/validation_probabilities.npy",
+          "sha256": "b9383fcf97b18e198763c1a3733f78cab209f090495bbfea7f772dc2a920a860"
+        },
+        "validation_threshold": {
+          "bytes": 495,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/xgb/validation_threshold.json",
+          "sha256": "40e9814c185f960971dd680b340e36178ba6cde953bec86f58974f7eeedddb07"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_108/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "073f2d7f19f442a4fce330f4fee71da985d7d573e444df9898c88492f1e1b52c",
+      "split_seed": 108,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 630969601,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/rf/model.pkl",
+          "sha256": "e1549ac4c1aa1be6fa01e3532046f1434d02744280a22a0a98a7e2ca196b4767"
+        },
+        "validation_probability": {
+          "bytes": 13996316,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/rf/validation_probabilities.npy",
+          "sha256": "e545d35c344e37f83dfa9c1186bbb6f59ec1a153031fe5662bc58ca653c85b1e"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/rf/validation_threshold.json",
+          "sha256": "ef1b27c87565c781d92280fb1dae7fa4dbdca1dafddbca39b16e2b8458965e7f"
+        }
+      },
+      "model": "rf",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/rf/phaseA_run.json",
+      "phaseA_run_sha256": "0cc1d9e98f9039a34ef1e067134c7a88bb219766492cda585f43257fc457142b",
+      "split_seed": 109,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    },
+    {
+      "artifacts": {
+        "model": {
+          "bytes": 2144218,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/xgb/model.pkl",
+          "sha256": "f9ad0652d9eb3003c7ed64a1af7c150ece04e8365c62b693d00bc70f48684caf"
+        },
+        "validation_probability": {
+          "bytes": 13996316,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/xgb/validation_probabilities.npy",
+          "sha256": "fd517412a3701356206cac5c2a9e1570dbabc6c34b8f4581018f1839a1b901f4"
+        },
+        "validation_threshold": {
+          "bytes": 509,
+          "file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/xgb/validation_threshold.json",
+          "sha256": "4def70880275903fcff3206c8582d494b2975468709ff573b537fc2dacfb2cba"
+        }
+      },
+      "model": "xgb",
+      "phaseA_run_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/phaseA/split_109/xgb/phaseA_run.json",
+      "phaseA_run_sha256": "fc481b75950f3670f92fb61ca3e28c513796aa60e1d603d9727c38f84c788368",
+      "split_seed": 109,
+      "status": "TRAINED_VALIDATION_THRESHOLD_FROZEN",
+      "test_features_accessed": false,
+      "test_metrics_computed": false,
+      "test_predictions_generated": false
+    }
+  ],
+  "phase_B_requirements": {
+    "all_recorded_artifact_hashes_reverified": true,
+    "all_twenty_model_fits_complete": true,
+    "no_test_metric_computed_before_unlock": true,
+    "no_test_prediction_generated_before_unlock": true,
+    "rf_model_exists_every_split": true,
+    "rf_validation_threshold_exists_every_split": true,
+    "xgboost_model_exists_every_split": true,
+    "xgboost_validation_threshold_exists_every_split": true
+  },
+  "phase_C_constraints_after_unlock": {
+    "dropping_split_seeds_allowed": false,
+    "metric_driven_reruns_allowed": false,
+    "model_changes_allowed": false,
+    "required_metrics": [
+      "PR-AUC",
+      "ROC-AUC",
+      "precision",
+      "recall",
+      "F1",
+      "accuracy"
+    ],
+    "required_split_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "threshold_changes_allowed": false
+  },
+  "scientific_protocol_changed": false,
+  "scope": {
+    "random_forest_models": 10,
+    "split_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "total_models": 20,
+    "validation_thresholds": 20,
+    "xgboost_models": 10
+  },
+  "status": "FROZEN_TEST_UNLOCK_AUTHORIZED",
+  "test_sequestration_at_freeze": {
+    "test_metrics_computed_during_phase_A": false,
+    "test_predictions_generated_during_phase_A": false,
+    "test_used_for_feature_selection": false,
+    "test_used_for_hyperparameter_selection": false,
+    "test_used_for_imputation": false,
+    "test_used_for_threshold_selection": false,
+    "test_used_for_training": false
+  }
+}

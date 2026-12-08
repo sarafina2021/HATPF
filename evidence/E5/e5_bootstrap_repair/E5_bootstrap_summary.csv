@@ -1,0 +1,3 @@
+architecture,split_seed,observed_pr_auc,bootstrap_ci_lower,bootstrap_ci_upper,n_bootstrap,assigned_test_drives,sequence_contributing_test_drives,n_test_positive_sequences
+lstm,106,0.09478256192020587,0.06797122207243707,0.12626954882564698,2000,12176,12077,1339
+transformer,106,0.05837935292223166,0.04029667875517851,0.08542334101409502,2000,12176,12077,1339

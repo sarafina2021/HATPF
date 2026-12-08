@@ -1,0 +1,71 @@
+{
+  "experiment": "E7",
+  "purpose": "Non-saturated software-log benchmark for architecture comparison within the Route-B HATPF validation strategy.",
+  "dataset": {
+    "name": "Blue Gene/L (BGL)",
+    "provenance": "Original CFDR-distributed BGL corpus",
+    "compressed_file": "bgl2.gz",
+    "compressed_bytes": 62936464,
+    "md5": "479057cc2c8935a896e65479a4fcb850",
+    "sha256": "6e1d4bf0f1f1b06f1331c8e70a2ac9c7f9948d4a6cd154ba7f80b8ba6c17fc14",
+    "records": 4747963,
+    "raw_alert_records": 348698,
+    "raw_nonalert_records": 4399265,
+    "raw_alert_prevalence": 0.07344160011356449,
+    "blank_lines": 0,
+    "decode_replacement_lines": 0
+  },
+  "schema": {
+    "label_field": 0,
+    "timestamp_field": 1,
+    "date_field": 2,
+    "primary_location_field": 3,
+    "precise_timestamp_field": 4,
+    "secondary_location_field": 5,
+    "source_field": 6,
+    "component_field": 7,
+    "severity_field": 8,
+    "message_start_field": 9,
+    "nonalert_label": "-",
+    "alert_definition": "field_0 != '-'"
+  },
+  "chronology": {
+    "minimum_epoch": 1117838570,
+    "maximum_epoch": 1136390405,
+    "minimum_utc": "2005-06-03T22:42:50+00:00",
+    "maximum_utc": "2006-01-04T16:00:05+00:00",
+    "observed_span_days": 214.7203125,
+    "chronology_violations": 0
+  },
+  "windowing": {
+    "type": "fixed chronological tumbling windows",
+    "duration_seconds": 21600,
+    "duration_hours": 6,
+    "alignment": "Unix-epoch-aligned UTC boundaries: 00:00, 06:00, 12:00, 18:00 UTC",
+    "assignment_rule": "window_id = floor(unix_timestamp / 21600)",
+    "overlap": false,
+    "label_rule": "window label = 1 iff at least one constituent record has field_0 != '-'; otherwise 0",
+    "empty_windows": "Do not synthesize empty windows; only windows containing at least one observed log record are retained.",
+    "selection_basis": "Chosen before model execution. E7-B1 found 824 non-empty six-hour windows: 482 positive and 342 negative (58.4951% positive), demonstrating non-saturated labels.",
+    "rejected_alternative": {
+      "method": "100-message sliding windows with stride 20 grouped by node",
+      "reason": "Not required to avoid saturation and would introduce overlapping samples plus substantial node-frequency weighting under the observed highly heterogeneous node event-count distribution."
+    }
+  },
+  "split_policy": {
+    "type": "chronological",
+    "shuffle": false,
+    "test_tuning": false,
+    "status": "SPLIT BOUNDARIES TO BE FROZEN BEFORE FEATURE/MODEL EXECUTION"
+  },
+  "model_policy": {
+    "status": "NOT YET FROZEN",
+    "test_metrics_observed": false
+  },
+  "evidence_status": {
+    "E7_A": "PASS",
+    "E7_B1": "PASS",
+    "windowing_decision": "FROZEN",
+    "models_executed": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "additional_training": false,
+  "checkpoint_path": "checkpoints_validation/transformer_seed44_best.pt",
+  "checkpoint_sha256": "5dc0c1a4d0912a907944c8383487dadc032092364ec7ab87559d1ebdba25f756",
+  "confusion_counts": {
+    "FN": 22,
+    "FP": 0,
+    "TN": 78,
+    "TP": 24
+  },
+  "experiment": "E7",
+  "metrics": {
+    "Brier_score": 0.19851702451705933,
+    "F1": 0.6857142857142857,
+    "PR-AUC": 0.8643854238569486,
+    "ROC-AUC": 0.8575808249721293,
+    "accuracy": 0.8225806451612904,
+    "precision": 1.0,
+    "recall": 0.5217391304347826
+  },
+  "model": "transformer",
+  "seed": 44,
+  "selected_threshold": 0.05,
+  "stage": "held_out_test",
+  "test_driven_tuning": false,
+  "test_indices": [
+    700,
+    824
+  ],
+  "test_negative": 78,
+  "test_positive": 46,
+  "test_windows": 124,
+  "threshold_reselected_on_test": false,
+  "threshold_source": "frozen validation-only selection"
+}

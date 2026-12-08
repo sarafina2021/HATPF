@@ -1,0 +1,56 @@
+E6 GATE 1E-B — EXACT MATERIALIZATION BENCHMARK
+
+Status
+------
+PASS
+
+Sample rows: 250000
+Split used: 100
+Feature width: 161
+Output dtype: float32
+
+Chunk benchmarks
+----------------
+chunk=4096 | seconds=18.281396 | rows/s=13675.105 | bitwise=True | maxdiff=0.0
+chunk=16384 | seconds=18.106121 | rows/s=13807.486 | bitwise=True | maxdiff=0.0
+chunk=65536 | seconds=18.270149 | rows/s=13683.523 | bitwise=True | maxdiff=0.0
+
+Selected implementation chunk size
+----------------------------------
+16384
+
+Selection rule
+--------------
+Highest measured throughput among configurations bitwise identical to the validated reference.
+
+Projected full matrix size
+--------------------------
+13.944391 GiB
+
+Projected full materialization time
+------------------------------------
+28.064 minutes
+
+Scientific protocol changed
+---------------------------
+NO
+
+Final-training sequence subsampling
+-----------------------------------
+NO
+
+RF training performed
+---------------------
+NO
+
+XGBoost training performed
+--------------------------
+NO
+
+Validation performance inspected
+--------------------------------
+NO
+
+Test inference performed
+------------------------
+NO

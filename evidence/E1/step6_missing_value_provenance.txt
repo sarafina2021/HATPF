@@ -1,0 +1,39 @@
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/rq3_backblaze_lstm_results_10seeds/specialized_lstm_backblaze.json:11:    "feature_cols": [
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:79:    from sklearn.preprocessing import StandardScaler
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:189:    feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:227:    # Global imputation is done before the split only to construct sequences.
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:229:    for c in feature_cols:
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:237:        if pd.isna(med):
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:240:        df[c] = df[c].fillna(med)
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:245:    ).fillna(0).astype(int)
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:273:        feats = g[feature_cols].to_numpy(
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:520:            .fillna(0)
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:529:    feature_cols = select_backblaze_features(
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:535:        f"\nSelected {len(feature_cols)} SMART features:"
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:538:    for c in feature_cols:
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:549:        feature_cols=feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:591:    # StandardScaler is fitted ONLY on training samples.
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:592:    scaler = StandardScaler()
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:596:    scaler.fit(
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:603:        return scaler.transform(
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:652:        "feature_cols": feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_backblaze_specialized_lstm/backblaze_specialized_lstm_10seeds.py:1209:                np.nanmean(values)
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:78:    from sklearn.preprocessing import StandardScaler
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:359:    feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:393:    for c in feature_cols:
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:396:        if pd.isna(med):
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:398:        df[c] = df[c].fillna(med)
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:402:    ).fillna(0).astype(int)
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:428:        feats = g[feature_cols].to_numpy(dtype=np.float32)
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:610:    feature_cols = select_backblaze_features(
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:616:        f"Selected {len(feature_cols)} SMART features:"
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:618:    for c in feature_cols:
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:623:        feature_cols=feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:643:    # Fit scaler only on training samples.
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:644:    scaler = StandardScaler()
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:647:    scaler.fit(
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:653:        return scaler.transform(
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:671:        "feature_cols": feature_cols,
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:748:    if value is None or (isinstance(value, float) and np.isnan(value)):
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/backblaze_homogeneous_10seeds.py:1346:            "mean": float(np.nanmean(values)),
+/home/ndennis/FLCODES/anchor-1/10runs_homogeneous_backblaze/rq3_results_10seeds/homogeneous_transformer_backblaze.json:10:    "feature_cols": [

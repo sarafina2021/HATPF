@@ -1,0 +1,69 @@
+{
+  "analysis_type": "post hoc paired parametric TOST",
+  "component": "HDFS equivalence analysis",
+  "confidence_interval": {
+    "level": 0.9,
+    "lower": -0.002893265787325494,
+    "method": "paired t interval",
+    "upper": 0.00273525350027668,
+    "wholly_inside_equivalence_bounds": true
+  },
+  "decision_scope": "The two evaluated HDFS pipelines under the documented ordered-split protocol and the post hoc \u00b10.01 absolute PR-AUC margin.",
+  "descriptive_results": {
+    "logbert_lstm_mean": 0.9970171207731408,
+    "logbert_lstm_sample_sd": 0.0018200133788523819,
+    "lstm_higher_count": 2,
+    "max_absolute_observed_paired_difference": 0.004159065145593499,
+    "mean_paired_difference": -7.900614352440716e-05,
+    "paired_difference_sample_sd": 0.0029518424636494293,
+    "standard_error": 0.001320104081518115,
+    "ties": 0,
+    "transformer_higher_count": 3,
+    "transformer_mean": 0.9970961269166653,
+    "transformer_sample_sd": 0.0017161119673610205
+  },
+  "difference_definition": "LogBERT-LSTM minus homogeneous Transformer",
+  "equivalence_decision": true,
+  "equivalence_margin": {
+    "delta": 0.01,
+    "lower": -0.01,
+    "upper": 0.01
+  },
+  "experiment": "E7",
+  "interpretation_constraints": [
+    "The equivalence margin and analysis were specified after the historical HDFS results had already been observed.",
+    "The analysis contains five paired initialization seeds only.",
+    "All pairs use the same HDFS held-out test partition.",
+    "The seeds are not independent dataset replications.",
+    "The result must not be generalized to universal equivalence between LSTM and Transformer architectures.",
+    "The equivalence conclusion, if obtained, applies only to the documented HDFS comparison and the specified \u00b10.01 PR-AUC margin."
+  ],
+  "number_of_pairs": 5,
+  "paired_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "primary_metric": "PR-AUC",
+  "tost": {
+    "alpha": 0.05,
+    "both_one_sided_nulls_rejected": true,
+    "degrees_of_freedom": 4,
+    "lower_test": {
+      "alternative": "mu_D > -0.01",
+      "null": "mu_D <= -0.01",
+      "p_value": 0.0008389456885539939,
+      "rejected": true,
+      "t_statistic": 7.515311857127572
+    },
+    "upper_test": {
+      "alternative": "mu_D < +0.01",
+      "null": "mu_D >= +0.01",
+      "p_value": 0.0007902758626664283,
+      "rejected": true,
+      "t_statistic": -7.635008697142718
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "analysis_stage": "paired statistical analysis of frozen held-out results",
+  "dataset": "BGL",
+  "experiment": "E7",
+  "important_limitations": [
+    "Only five paired initialization seeds were evaluated.",
+    "All seeds were evaluated on the same chronological held-out test partition.",
+    "The seed-level Wilcoxon test is therefore a sensitivity analysis over initialization, not independent-dataset inference.",
+    "The paired bootstrap interval describes sensitivity to the five observed seed-level differences and is not a population-level interval over unseen datasets.",
+    "The BGL representation exhibits substantial chronological vocabulary drift, including high validation/test UNK rates.",
+    "Transformer CUDA memory-efficient attention emitted a nondeterminism warning under the frozen warn-only deterministic setting."
+  ],
+  "interpretation_constraints": {
+    "equivalence_claim": false,
+    "independent_dataset_replications": false,
+    "secondary_metric_significance_testing": false,
+    "seed_level_sensitivity_only": true,
+    "universal_architecture_superiority_claim": false
+  },
+  "number_of_paired_seeds": 5,
+  "pairing_unit": "training initialization seed",
+  "primary_metric": "PR-AUC",
+  "primary_results": {
+    "exact_two_sided_wilcoxon": {
+      "method": "exact",
+      "p_value": 0.0625,
+      "statistic": 0.0,
+      "zero_method": "wilcox"
+    },
+    "lstm_higher_count": 0,
+    "lstm_mean": 0.5111542211381914,
+    "lstm_sample_sd": 0.02684995297893879,
+    "mean_paired_difference": 0.27219196137690604,
+    "paired_bootstrap_sensitivity": {
+      "interval": "95% percentile",
+      "lower": 0.15482626807575822,
+      "random_seed": 20260918,
+      "replicates": 100000,
+      "statistic": "mean paired difference",
+      "upper": 0.35099836788734434
+    },
+    "paired_difference_sample_sd": 0.13250404078328348,
+    "per_seed": [
+      {
+        "lstm_pr_auc": 0.5394577287627955,
+        "seed": 42,
+        "transformer_minus_lstm": 0.32272386551259724,
+        "transformer_pr_auc": 0.8621815942753928
+      },
+      {
+        "lstm_pr_auc": 0.5094272486645663,
+        "seed": 43,
+        "transformer_minus_lstm": 0.3458146064965788,
+        "transformer_pr_auc": 0.8552418551611451
+      },
+      {
+        "lstm_pr_auc": 0.4940660433914652,
+        "seed": 44,
+        "transformer_minus_lstm": 0.3703193804654834,
+        "transformer_pr_auc": 0.8643854238569486
+      },
+      {
+        "lstm_pr_auc": 0.5359277374704428,
+        "seed": 45,
+        "transformer_minus_lstm": 0.27920741795867177,
+        "transformer_pr_auc": 0.8151351554291145
+      },
+      {
+        "lstm_pr_auc": 0.47689234740168684,
+        "seed": 46,
+        "transformer_minus_lstm": 0.042894536451198895,
+        "transformer_pr_auc": 0.5197868838528857
+      }
+    ],
+    "ties": 0,
+    "transformer_higher_count": 5,
+    "transformer_mean": 0.7833461825150974,
+    "transformer_sample_sd": 0.14868205275028218
+  },
+  "same_test_partition_for_all_runs": true,
+  "secondary_descriptive_results": {
+    "Brier_score": {
+      "lstm_higher_count": 3,
+      "lstm_mean": 0.33953591883182527,
+      "lstm_sample_sd": 0.08510393346832625,
+      "ties": 0,
+      "transformer_higher_count": 2,
+      "transformer_mean": 0.2921386152505875,
+      "transformer_minus_lstm_mean": -0.047397303581237796,
+      "transformer_minus_lstm_sample_sd": 0.18720450190598906,
+      "transformer_sample_sd": 0.14356227153214876
+    },
+    "F1": {
+      "lstm_higher_count": 0,
+      "lstm_mean": 0.5426921129897742,
+      "lstm_sample_sd": 0.006862972296703653,
+      "ties": 0,
+      "transformer_higher_count": 5,
+      "transformer_mean": 0.6130815544608648,
+      "transformer_minus_lstm_mean": 0.07038944147109061,
+      "transformer_minus_lstm_sample_sd": 0.04200517543227756,
+      "transformer_sample_sd": 0.047187298395587794
+    },
+    "ROC-AUC": {
+      "lstm_higher_count": 0,
+      "lstm_mean": 0.5454292084726868,
+      "lstm_sample_sd": 0.06440094930116966,
+      "ties": 0,
+      "transformer_higher_count": 5,
+      "transformer_mean": 0.8000557413600891,
+      "transformer_minus_lstm_mean": 0.2546265328874025,
+      "transformer_minus_lstm_sample_sd": 0.10485977152610827,
+      "transformer_sample_sd": 0.1045107022506986
+    },
+    "accuracy": {
+      "lstm_higher_count": 0,
+      "lstm_mean": 0.3774193548387097,
+      "lstm_sample_sd": 0.014426245016127662,
+      "ties": 0,
+      "transformer_higher_count": 5,
+      "transformer_mean": 0.5887096774193548,
+      "transformer_minus_lstm_mean": 0.21129032258064515,
+      "transformer_minus_lstm_sample_sd": 0.13879404785913493,
+      "transformer_sample_sd": 0.1510886612515742
+    },
+    "precision": {
+      "lstm_higher_count": 0,
+      "lstm_mean": 0.3730178036312357,
+      "lstm_sample_sd": 0.005838846368599297,
+      "ties": 0,
+      "transformer_higher_count": 5,
+      "transformer_mean": 0.5550337593441041,
+      "transformer_minus_lstm_mean": 0.1820159557128685,
+      "transformer_minus_lstm_sample_sd": 0.24628569505088196,
+      "transformer_sample_sd": 0.2519981750135539
+    },
+    "recall": {
+      "lstm_higher_count": 4,
+      "lstm_mean": 0.9956521739130434,
+      "lstm_sample_sd": 0.009722034684781689,
+      "ties": 1,
+      "transformer_higher_count": 0,
+      "transformer_mean": 0.8434782608695652,
+      "transformer_minus_lstm_mean": -0.15217391304347824,
+      "transformer_minus_lstm_sample_sd": 0.20680758250478748,
+      "transformer_sample_sd": 0.20300204399876093
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
+}

@@ -1,0 +1,85 @@
+E3 CONFIGURATION-SELECTION RULE
+===============================
+
+Purpose
+-------
+Select one tuned configuration independently for each architecture
+without access to the held-out test partition.
+
+Architectures
+-------------
+1. Specialized hardware LSTM
+2. Homogeneous Transformer
+
+Candidate budget
+----------------
+12 prospectively frozen configurations per architecture.
+
+Training seeds
+--------------
+42, 43, 44 for every configuration.
+
+Per-run checkpoint selection
+----------------------------
+Within each training run, select the checkpoint with the highest
+natural-prevalence validation PR-AUC.
+
+A new checkpoint is accepted only when validation PR-AUC exceeds the
+previous best value by more than 1e-6.
+
+Configuration-level score
+-------------------------
+For each configuration, compute the arithmetic mean of its three
+best-checkpoint validation PR-AUC values from seeds 42, 43, and 44.
+
+Primary configuration-selection criterion
+-----------------------------------------
+Select the configuration with the highest mean validation PR-AUC.
+
+Report for every configuration
+------------------------------
+- mean validation PR-AUC across seeds 42-44
+- standard deviation of validation PR-AUC across seeds 42-44
+- individual seed validation PR-AUC values
+- mean selected epoch
+- parameter count
+- mean wall-clock training time
+
+Prospective tie-breaking
+------------------------
+If two configurations differ in mean validation PR-AUC by no more
+than 1e-6:
+
+1. Prefer the configuration with lower validation PR-AUC standard
+   deviation across seeds 42-44.
+
+2. If still tied, prefer the configuration with fewer trainable
+   parameters.
+
+3. If still tied, prefer the lexicographically smaller config_id.
+
+Operating threshold
+-------------------
+The validation-F1 threshold is an operating-point quantity only.
+It does not participate in configuration or checkpoint selection.
+
+Test-set isolation
+------------------
+No test indices, test Dataset, test DataLoader, test predictions,
+test metrics, or test-derived quantities may be used during E3
+configuration tuning.
+
+The held-out test partition remains sealed until one configuration
+has been selected independently for each architecture.
+
+Proxy-data role
+---------------
+The 1:50 training proxy is used only for computational optimization.
+Configuration ranking is performed on the complete natural-prevalence
+validation population.
+
+Class weighting
+---------------
+BCE positive-class weight is fixed at 50.0, equal to the negative-to-
+positive ratio in the frozen optimization proxy. It is not a tuned
+hyperparameter.

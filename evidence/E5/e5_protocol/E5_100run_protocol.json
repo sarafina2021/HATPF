@@ -1,0 +1,136 @@
+{
+  "experiment": "E5 corrected Backblaze robustness evaluation",
+  "purpose": "Evaluate E3-selected specialized LSTM and homogeneous Transformer across independent corrected drive-level splits and stochastic training seeds.",
+  "run_count": 100,
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "training_seed_choice": "Supervisor-specified model seeds 42-46, nested within each split; the overlap with E3 tuning seeds 42-44 is required by the E5 specification.",
+  "architectures": {
+    "lstm": "LSTM_03",
+    "transformer": "TR_12"
+  },
+  "configs": {
+    "LSTM_03": {
+      "architecture": "lstm",
+      "learning_rate": 0.0003,
+      "weight_decay": 1e-05,
+      "dropout": 0.1,
+      "batch_size": 256,
+      "hidden_size": 128,
+      "num_layers": 1,
+      "bidirectional": false
+    },
+    "TR_12": {
+      "architecture": "transformer",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0.2,
+      "batch_size": 128,
+      "d_model": 64,
+      "num_layers": 2,
+      "nhead": 2,
+      "ffn_ratio": 2,
+      "dim_feedforward": 128
+    }
+  },
+  "training": {
+    "max_epochs": 20,
+    "optimizer": "AdamW",
+    "loss": "BCEWithLogitsLoss",
+    "class_weight": "For each drive split, pos_weight = N_negative_training_sequences / N_positive_training_sequences. Same value used by both architectures within that split.",
+    "gradient_clip_norm": 1.0,
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "mode": "max",
+      "factor": 0.5,
+      "patience": 2,
+      "monitor": "raw validation PR-AUC",
+      "note": "Preserves E3 scheduler semantics. E4 altered checkpoint/early-stop selection, not scheduler semantics."
+    }
+  },
+  "checkpoint_rule": {
+    "source": "E4_checkpoint_rule_freeze.txt",
+    "score": "At epoch e, S_e is the arithmetic mean of validation PR-AUC over epochs max(1,e-2) through e.",
+    "epoch_1": "S_1 = PR-AUC_1",
+    "epoch_2": "S_2 = mean(PR-AUC_1, PR-AUC_2)",
+    "epoch_ge_3": "S_e = mean(PR-AUC_{e-2}, PR-AUC_{e-1}, PR-AUC_e)",
+    "improvement": "S_e > best_S + 1e-6",
+    "tie_rule": "Within 1e-6 retain earlier checkpoint.",
+    "early_stopping_monitor": "same trailing-3 partial score",
+    "early_stopping_patience": 5,
+    "checkpoint_persistence": "Exact selected state_dict must be written to disk."
+  },
+  "threshold_rule": {
+    "when": "Only after restoring the selected checkpoint.",
+    "data": "validation predictions only",
+    "objective": "maximum validation F1",
+    "grid": {
+      "start": 0.05,
+      "end": 0.95,
+      "points": 181,
+      "step": 0.005
+    },
+    "test_threshold": "The validation-selected threshold is frozen and then applied unchanged to test predictions."
+  },
+  "preprocessing": {
+    "median_fit": "training-drive raw daily rows only",
+    "scaler_fit": "flattened overlapping training-sequence timesteps only",
+    "validation_or_test_fit": false,
+    "per_split": true
+  },
+  "test_policy": {
+    "during_training": false,
+    "checkpoint_selection": false,
+    "threshold_selection": false,
+    "hyperparameter_selection": false,
+    "permitted_time": "Only after the run's selected checkpoint is restored and its operating threshold is frozen from validation.",
+    "permitted_metrics": [
+      "PR-AUC",
+      "ROC-AUC",
+      "accuracy",
+      "precision",
+      "recall",
+      "F1",
+      "Brier score"
+    ],
+    "no_feedback_rule": "No test result may change configuration, optimizer, epochs, checkpoint rule, threshold rule, preprocessing, or rerun eligibility."
+  },
+  "primary_E5_comparison_metric": "test PR-AUC",
+  "secondary_metrics": [
+    "ROC-AUC",
+    "precision",
+    "recall",
+    "F1",
+    "accuracy",
+    "Brier score"
+  ],
+  "upstream_sha256": {
+    "E3_selected_configs.csv": "7e602e92ef64c9103bf9545db667c6dce8fcded252dcb7c621ce687d0b5c59df",
+    "E3_pretest_selection_freeze.txt": "151857b2f3715e1b2bb3af77506947da212f0f1e770bc0d0378e5834bd90161c",
+    "E3_selection_rule.txt": "060e8d3899440c0a15aee58525210628f108eabb141a6a9752a9af4beeedfaed",
+    "E4_checkpoint_rule_freeze.txt": "85169bd31c7346ac04972871dbb27589f44c1b29d11ae126a90b307f3e2e169d",
+    "drive_split_summary.csv": "a2855a75a9d1f35070c62b064e615e2a4a9702604f3055bf2efd451d28f8a1a0",
+    "drive_split_sha256.csv": "45272b7b216cfd73b8f3e695f09d3dfc04eebab112eade7df4f359ab1df0c898",
+    "E5_sequence_accounting.csv": "f1575b145642e6e86bc7ac25d0dbe20e74af150d816b56a9187d489869c6dc53",
+    "E5_training_raw_medians.csv": "a029665bfd3a84b69821b0af4daaed8951b9e429ed311c8f9d83b574a8917719",
+    "E5_scaler_summary.csv": "3792d7924b4a570c3fa1451ed003716cf5f875942c92096e564a18dcb29441f1",
+    "E5_preprocessing_application_audit.csv": "5c8f466689e905cf69227d79d4acaa105423dacda2ed998d14ce633a59f1393f"
+  }
+}

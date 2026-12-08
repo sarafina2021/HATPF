@@ -1,0 +1,100 @@
+E7 FINAL EVIDENCE FREEZE
+============================================================================
+
+STATUS
+FINAL_EVIDENCE_FROZEN
+
+PURPOSE
+Contrast a non-saturated software-log benchmark (BGL) with the historical
+near-ceiling HDFS benchmark.
+
+BGL — NON-SATURATED BENCHMARK
+Primary metric: PR-AUC
+
+LSTM:
+0.5111542211 ± 0.0268499530
+
+Transformer:
+0.7833461825 ± 0.1486820528
+
+Transformer - LSTM:
++0.2721919614 ± 0.1325040408
+
+Direction:
+Transformer higher in 5/5 paired seeds.
+
+Exact two-sided Wilcoxon:
+p = 0.0625000000
+
+Paired seed-level bootstrap sensitivity interval:
+[+0.1548262681,
+ +0.3509983679]
+
+Interpretation:
+Consistent and substantial held-out architecture separation under the frozen
+BGL protocol. Five seeds are initialization replicates on one common
+chronological test partition, not independent datasets.
+
+----------------------------------------------------------------------------
+
+HDFS — HISTORICAL NEAR-CEILING BENCHMARK
+Primary metric: PR-AUC
+
+Transformer:
+0.9970961269 ± 0.0017161120
+
+LogBERT-LSTM:
+0.9970171208 ± 0.0018200134
+
+LogBERT-LSTM - Transformer:
+-0.0000790061 ± 0.0029518425
+
+Equivalence margin:
+±0.0100000000 absolute PR-AUC.
+
+IMPORTANT:
+The HDFS equivalence margin was specified after the historical HDFS results
+had already been observed. The equivalence analysis is explicitly post hoc.
+
+TOST:
+lower p = 0.0008389457
+upper p = 0.0007902759
+
+90% paired t confidence interval:
+[-0.0028932658, +0.0027352535]
+
+Equivalence decision:
+True
+
+Interpretation:
+The evaluated HDFS pipelines satisfy the post hoc ±0.01 absolute PR-AUC
+equivalence criterion under the documented HDFS protocol.
+
+----------------------------------------------------------------------------
+
+COMBINED THESIS-SAFE CONCLUSION
+
+Software-log architecture conclusions are benchmark-dependent. On the
+non-saturated BGL benchmark, the Transformer and LSTM separated substantially
+in held-out PR-AUC under the frozen protocol, whereas the historical HDFS
+comparison operated near the performance ceiling and satisfied a post hoc
+±0.01 PR-AUC equivalence criterion. Thus, the absence of a meaningful
+architecture difference on HDFS should not be interpreted as evidence that
+architecture choice is generally irrelevant for software-log anomaly
+prediction.
+
+THIS EVIDENCE DOES NOT ESTABLISH
+- Universal Transformer superiority.
+- Universal LSTM-Transformer equivalence.
+- Independent-dataset population inference from five seeds.
+- Same-server multimodal fusion validation.
+- Validated P(Y|H,S).
+
+LIMITATIONS TO PRESERVE
+- BGL and HDFS are different datasets; the cross-dataset contrast is
+  explanatory rather than a controlled within-dataset causal comparison.
+- Five initialization seeds are not five independent datasets.
+- BGL has substantial chronological vocabulary drift/high validation-test UNK.
+- BGL Transformer deterministic execution has the frozen CUDA attention warning.
+- HDFS equivalence is post hoc with respect to margin selection.
+- Near-ceiling HDFS performance limits architecture discrimination.

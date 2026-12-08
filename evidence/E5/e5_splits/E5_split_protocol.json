@@ -1,0 +1,27 @@
+{
+  "purpose": "E5 corrected Backblaze multi-split robustness evaluation",
+  "official_drive_count": 81173,
+  "official_failed_drive_count": 1428,
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "split_unit": "unique serial_number",
+  "stratification_label": "official drive-level failure",
+  "train_fraction": 0.7,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15,
+  "failure_label_source": "official 2016 Backblaze daily CSVs",
+  "sequence_y_used_to_define_failure": false,
+  "preprocessing_fitted_before_split": false,
+  "model_training_performed": false,
+  "test_used_for_selection": false
+}

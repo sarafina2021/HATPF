@@ -1,0 +1,237 @@
+{
+  "bootstrap": {
+    "ci": "95% percentile",
+    "n_replicates_per_contrast": 100000,
+    "resampling_unit": "paired frozen drive-level split"
+  },
+  "deep_within_split_aggregation": "arithmetic mean across model seeds 42-46",
+  "descriptive_summary": {
+    "LSTM": {
+      "max": 0.09478256192020587,
+      "mean": 0.07633950415952415,
+      "min": 0.05955659080242213,
+      "sd_ddof1": 0.010464256258259582
+    },
+    "RF": {
+      "max": 0.09160246585798848,
+      "mean": 0.07469451388191124,
+      "min": 0.06012410858841255,
+      "sd_ddof1": 0.010337893121046864
+    },
+    "Transformer": {
+      "max": 0.07192295349624193,
+      "mean": 0.05715918544317341,
+      "min": 0.03810060705605332,
+      "sd_ddof1": 0.01055482284451747
+    },
+    "XGBoost": {
+      "max": 0.053042991092196026,
+      "mean": 0.03540286728011334,
+      "min": 0.022034390759528812,
+      "sd_ddof1": 0.009292206407877588
+    }
+  },
+  "gate": "E6_GATE_6C4",
+  "metric": "pr_auc",
+  "metric_recomputation": false,
+  "model_loading": false,
+  "models": [
+    "LSTM",
+    "Transformer",
+    "RF",
+    "XGBoost"
+  ],
+  "multiplicity": {
+    "family": "all six pairwise model comparisons",
+    "method": "Holm",
+    "n_tests": 6
+  },
+  "n_splits": 10,
+  "pairwise_results": [
+    {
+      "a_higher": 9,
+      "b_higher": 1,
+      "bootstrap_95_ci": [
+        0.011945626997894171,
+        0.02611108954316844
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260918,
+      "contrast": "LSTM_minus_Transformer",
+      "mean_difference": 0.01918031871635075,
+      "median_difference": 0.01965626747274999,
+      "model_a": "LSTM",
+      "model_b": "Transformer",
+      "sd_difference_ddof1": 0.01199453630828655,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 0.00390625,
+      "wilcoxon_p_holm": 0.015625,
+      "wilcoxon_statistic": 1.0
+    },
+    {
+      "a_higher": 5,
+      "b_higher": 5,
+      "bootstrap_95_ci": [
+        -0.005592077203690403,
+        0.009809635414072818
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260919,
+      "contrast": "LSTM_minus_RF",
+      "mean_difference": 0.001644990277612917,
+      "median_difference": 0.0014688278026055088,
+      "model_a": "LSTM",
+      "model_b": "RF",
+      "sd_difference_ddof1": 0.013090455095513895,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 1.0,
+      "wilcoxon_p_holm": 1.0,
+      "wilcoxon_statistic": 27.0
+    },
+    {
+      "a_higher": 10,
+      "b_higher": 0,
+      "bootstrap_95_ci": [
+        0.03296677342519745,
+        0.04872811563277331
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260920,
+      "contrast": "LSTM_minus_XGBoost",
+      "mean_difference": 0.04093663687941082,
+      "median_difference": 0.04015836428546711,
+      "model_a": "LSTM",
+      "model_b": "XGBoost",
+      "sd_difference_ddof1": 0.01344813095401378,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 0.001953125,
+      "wilcoxon_p_holm": 0.01171875,
+      "wilcoxon_statistic": 0.0
+    },
+    {
+      "a_higher": 1,
+      "b_higher": 9,
+      "bootstrap_95_ci": [
+        -0.02480607630965336,
+        -0.009935018718482654
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260921,
+      "contrast": "Transformer_minus_RF",
+      "mean_difference": -0.017535328438737834,
+      "median_difference": -0.0181561406850968,
+      "model_a": "Transformer",
+      "model_b": "RF",
+      "sd_difference_ddof1": 0.012662947405042061,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 0.00390625,
+      "wilcoxon_p_holm": 0.015625,
+      "wilcoxon_statistic": 1.0
+    },
+    {
+      "a_higher": 9,
+      "b_higher": 1,
+      "bootstrap_95_ci": [
+        0.012313058930111073,
+        0.031351724270485506
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260922,
+      "contrast": "Transformer_minus_XGBoost",
+      "mean_difference": 0.02175631816306007,
+      "median_difference": 0.020487091808696324,
+      "model_a": "Transformer",
+      "model_b": "XGBoost",
+      "sd_difference_ddof1": 0.016275684224012342,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 0.00390625,
+      "wilcoxon_p_holm": 0.015625,
+      "wilcoxon_statistic": 1.0
+    },
+    {
+      "a_higher": 10,
+      "b_higher": 0,
+      "bootstrap_95_ci": [
+        0.034025537424563115,
+        0.04422538139427349
+      ],
+      "bootstrap_n": 100000,
+      "bootstrap_seed": 20260923,
+      "contrast": "RF_minus_XGBoost",
+      "mean_difference": 0.039291646601797896,
+      "median_difference": 0.04299697200851431,
+      "model_a": "RF",
+      "model_b": "XGBoost",
+      "sd_difference_ddof1": 0.008789537992747641,
+      "ties": 0,
+      "wilcoxon_exact_p_raw": 0.001953125,
+      "wilcoxon_p_holm": 0.01171875,
+      "wilcoxon_statistic": 0.0
+    }
+  ],
+  "prediction": false,
+  "replication_unit": "frozen drive-level split",
+  "series": {
+    "LSTM": [
+      0.08851873280876174,
+      0.07053509154458444,
+      0.0799426785224294,
+      0.06685667948193671,
+      0.06842517516995647,
+      0.07870529266160013,
+      0.09478256192020587,
+      0.07958065173634563,
+      0.07649158694699902,
+      0.05955659080242213
+    ],
+    "RF": [
+      0.06012410858841255,
+      0.08278703196890763,
+      0.07670674736458073,
+      0.06715495503457436,
+      0.06399926798237945,
+      0.0738217746897493,
+      0.07895516245858399,
+      0.08592416873197598,
+      0.09160246585798848,
+      0.0658694561419599
+    ],
+    "Transformer": [
+      0.052160980374168664,
+      0.04799681722080283,
+      0.06802194422775058,
+      0.07192295349624193,
+      0.04826279614853818,
+      0.0645624755354514,
+      0.05837935292223166,
+      0.06484249642757814,
+      0.05734143102291733,
+      0.03810060705605332
+    ],
+    "XGBoost": [
+      0.036693233962078034,
+      0.053042991092196026,
+      0.03239135533251179,
+      0.025283370065692923,
+      0.030835162042940383,
+      0.022034390759528812,
+      0.034832803410436805,
+      0.04083723258165519,
+      0.046000107243544676,
+      0.032078026310548735
+    ]
+  },
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "status": "FOUR_MODEL_PAIRED_COMPARISON_COMPLETE"
+}

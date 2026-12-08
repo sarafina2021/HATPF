@@ -1,0 +1,85 @@
+{
+  "best_epoch": 5,
+  "best_validation_pr_auc": 0.8792569350327397,
+  "elapsed_seconds": 19.17569851875305,
+  "epochs_executed": 10,
+  "experiment": "E7",
+  "history": [
+    {
+      "epoch": 1,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.5974714019232326,
+      "validation_pr_auc": 0.8256596894712315
+    },
+    {
+      "epoch": 2,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.541402073784007,
+      "validation_pr_auc": 0.8263248059028362
+    },
+    {
+      "epoch": 3,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.49881163032518494,
+      "validation_pr_auc": 0.8727240065772369
+    },
+    {
+      "epoch": 4,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.4959729011687968,
+      "validation_pr_auc": 0.8763450544123751
+    },
+    {
+      "epoch": 5,
+      "improved": true,
+      "optimizer_steps": 3,
+      "train_loss": 0.48428036520878476,
+      "validation_pr_auc": 0.8792569350327397
+    },
+    {
+      "epoch": 6,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.46621938173969585,
+      "validation_pr_auc": 0.8420409659119348
+    },
+    {
+      "epoch": 7,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.4651379655632708,
+      "validation_pr_auc": 0.860341030126313
+    },
+    {
+      "epoch": 8,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.4448029403057363,
+      "validation_pr_auc": 0.8694864654279253
+    },
+    {
+      "epoch": 9,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.43250535759660935,
+      "validation_pr_auc": 0.8306762603580649
+    },
+    {
+      "epoch": 10,
+      "improved": false,
+      "optimizer_steps": 3,
+      "train_loss": 0.403938058970703,
+      "validation_pr_auc": 0.8206545467038374
+    }
+  ],
+  "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+  "model": "lstm",
+  "seed": 42,
+  "stage": "validation_training",
+  "test_accessed": false,
+  "test_metrics_computed": false
+}

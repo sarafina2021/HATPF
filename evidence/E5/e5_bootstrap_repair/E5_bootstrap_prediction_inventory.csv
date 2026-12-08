@@ -1,0 +1,11 @@
+run_id,architecture,split_seed,model_seed,train_run_dir_exists,test_run_dir_exists,checkpoint_count,checkpoint_paths,test_result_json_exists,prediction_artifact_count,prediction_artifact_paths
+E5_S106_T42_LSTM_03,lstm,106,42,True,True,1,e5_training/runs/E5_S106_T42_LSTM_03/selected_checkpoint.pt,True,0,
+E5_S106_T43_LSTM_03,lstm,106,43,True,True,1,e5_training/runs/E5_S106_T43_LSTM_03/selected_checkpoint.pt,True,0,
+E5_S106_T44_LSTM_03,lstm,106,44,True,True,1,e5_training/runs/E5_S106_T44_LSTM_03/selected_checkpoint.pt,True,0,
+E5_S106_T45_LSTM_03,lstm,106,45,True,True,1,e5_training/runs/E5_S106_T45_LSTM_03/selected_checkpoint.pt,True,0,
+E5_S106_T46_LSTM_03,lstm,106,46,True,True,1,e5_training/runs/E5_S106_T46_LSTM_03/selected_checkpoint.pt,True,0,
+E5_S106_T42_TR_12,transformer,106,42,True,True,1,e5_training/runs/E5_S106_T42_TR_12/selected_checkpoint.pt,True,0,
+E5_S106_T43_TR_12,transformer,106,43,True,True,1,e5_training/runs/E5_S106_T43_TR_12/selected_checkpoint.pt,True,0,
+E5_S106_T44_TR_12,transformer,106,44,True,True,1,e5_training/runs/E5_S106_T44_TR_12/selected_checkpoint.pt,True,0,
+E5_S106_T45_TR_12,transformer,106,45,True,True,1,e5_training/runs/E5_S106_T45_TR_12/selected_checkpoint.pt,True,0,
+E5_S106_T46_TR_12,transformer,106,46,True,True,1,e5_training/runs/E5_S106_T46_TR_12/selected_checkpoint.pt,True,0,

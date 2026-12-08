@@ -1,0 +1,45 @@
+E7 BGL PAIRED STATISTICAL ANALYSIS
+==============================================================================
+
+PRIMARY METRIC: PR-AUC
+Difference definition: Transformer - LSTM
+
+seed         LSTM  Transformer          T-L
+----------------------------------------------
+  42 0.5394577288 0.8621815943 +0.3227238655
+  43 0.5094272487 0.8552418552 +0.3458146065
+  44 0.4940660434 0.8643854239 +0.3703193805
+  45 0.5359277375 0.8151351554 +0.2792074180
+  46 0.4768923474 0.5197868839 +0.0428945365
+
+LSTM mean ± sample SD = 0.5111542211 ± 0.0268499530
+Transformer mean ± sample SD = 0.7833461825 ± 0.1486820528
+Mean paired difference ± sample SD = +0.2721919614 ± 0.1325040408
+Direction count = Transformer higher 5/5; LSTM higher 0/5; ties 0
+
+EXACT TWO-SIDED WILCOXON SIGNED-RANK TEST
+W = 0.0
+p = 0.0625000000
+
+PAIRED BOOTSTRAP SENSITIVITY
+Replicates = 100000
+Random seed = 20260918
+95% percentile interval for mean T-L difference = [+0.1548262681, +0.3509983679]
+
+SECONDARY METRICS — DESCRIPTIVE ONLY
+------------------------------------------------------------------------------
+ROC-AUC: LSTM 0.5454292085 ± 0.0644009493; Transformer 0.8000557414 ± 0.1045107023; T-L mean +0.2546265329; Transformer higher 5/5
+F1: LSTM 0.5426921130 ± 0.0068629723; Transformer 0.6130815545 ± 0.0471872984; T-L mean +0.0703894415; Transformer higher 5/5
+precision: LSTM 0.3730178036 ± 0.0058388464; Transformer 0.5550337593 ± 0.2519981750; T-L mean +0.1820159557; Transformer higher 5/5
+recall: LSTM 0.9956521739 ± 0.0097220347; Transformer 0.8434782609 ± 0.2030020440; T-L mean -0.1521739130; Transformer higher 0/5
+accuracy: LSTM 0.3774193548 ± 0.0144262450; Transformer 0.5887096774 ± 0.1510886613; T-L mean +0.2112903226; Transformer higher 5/5
+Brier_score: LSTM 0.3395359188 ± 0.0851039335; Transformer 0.2921386153 ± 0.1435622715; T-L mean -0.0473973036; Transformer higher 2/5
+
+INTERPRETATION LIMITATIONS
+- Five paired initialization seeds only.
+- Same held-out chronological test partition for every run.
+- Seeds are not independent dataset replications.
+- Wilcoxon and bootstrap are seed-level sensitivity analyses.
+- No universal architecture-superiority claim.
+- No equivalence claim.
+- Secondary metrics are descriptive only.

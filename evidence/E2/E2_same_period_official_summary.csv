@@ -1,0 +1,4 @@
+dataset_scope,total_sequences,positive_sequences,negative_sequences,positive_rate
+historical_mirror,1470042,511,1469531,0.00034760911593002103
+official_jan1_apr29_closed,6460407,2671,6457736,0.0004134414441690748
+official_jan1_apr29_horizon_aware,6460407,2794,6457613,0.0004324804923281149

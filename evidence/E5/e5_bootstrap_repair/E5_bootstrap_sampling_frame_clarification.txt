@@ -1,0 +1,32 @@
+E5 BOOTSTRAP SAMPLING-FRAME CLARIFICATION
+
+Supervisor instruction:
+Resample the selected split's test drives with replacement.
+
+Selected split:
+106
+
+Assigned test drives:
+12176
+
+Test drives contributing at least one eligible 14-day sequence:
+12077
+
+Assigned test drives contributing zero eligible sequences:
+99
+
+Bootstrap population:
+ALL 12176 assigned test drives.
+
+The 99 zero-sequence drives remain in the sampling frame.
+When sampled, they contribute no sequence observations, exactly as implied
+by the frozen sequence-construction protocol.
+
+This clarification was recorded before calculation of any bootstrap
+confidence interval.
+
+No model retraining.
+No checkpoint reselection.
+No threshold reselection.
+No split regeneration.
+Primary 10-split E5 inference unchanged.

@@ -1,0 +1,6 @@
+chunk_size,shape_rows,shape_cols,bitwise_equal,max_abs_difference,sample_n,nan_before_imputation,nan_after_imputation,scalar_check_windows,max_scalar_abs_error,synthetic_slopes_pass
+1,4096,161,True,0.0,4096,210560,0,64,7190235.4375,True
+7,4096,161,True,0.0,4096,210560,0,64,7190235.4375,True
+31,4096,161,True,0.0,4096,210560,0,64,7190235.4375,True
+257,4096,161,True,0.0,4096,210560,0,64,7190235.4375,True
+1024,4096,161,True,0.0,4096,210560,0,64,7190235.4375,True

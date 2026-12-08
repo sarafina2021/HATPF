@@ -1,0 +1,35 @@
+E6 FINAL EVIDENCE PACKAGE
+============================================================================
+
+DATASET
+Official Backblaze full-year 2016 rebuild
+81,173 drives; 1,428 failed drives
+23,249,497 14-day sequences; 9,032 positive sequences
+
+INTERNAL PR-AUC
+(mean ± sample SD across 10 frozen drive-level splits)
+
+LSTM        : 0.0763395042 ± 0.0104642563
+RF          : 0.0746945139 ± 0.0103378931
+Transformer : 0.0571591854 ± 0.0105548228
+XGBoost     : 0.0354028673 ± 0.0092922064
+
+LSTM vs Random Forest
+Mean difference       : +0.0016449903
+Direction             : LSTM 5/10 | RF 5/10
+95% bootstrap CI      : [-0.0055920772, +0.0098096354]
+Exact Wilcoxon p      : 1.0000000000
+Holm-adjusted p       : 1.0000000000
+Interpretation          : no supported separation under this protocol
+
+LITERATURE COMPARABILITY
+No external published headline number in this freeze is
+treated as a directly comparable PR-AUC benchmark.
+
+REPORTING CONSTRAINTS
+- Common internal error bar: sample SD across 10 splits.
+- Do not claim LSTM superiority over Random Forest.
+- Do not equate FDR/FAR/G-mean/etc. with PR-AUC.
+- Repeated splits are not independent datasets.
+
+JSON SHA256: 7d55eaec0638d953040bfe10bc5473dcc987da54f9dce0353c857533cf55050c

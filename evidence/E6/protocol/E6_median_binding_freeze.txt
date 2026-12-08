@@ -1,0 +1,61 @@
+E6 MEDIAN BINDING FREEZE
+
+Status
+------
+FROZEN
+
+Source
+------
+E5 split-specific training-only raw SMART medians.
+
+Splits
+------
+100-109
+
+Features per split
+------------------
+23
+
+Consolidated source
+-------------------
+/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_preprocessing/E5_training_raw_medians.csv
+
+Consolidated SHA256
+-------------------
+a029665bfd3a84b69821b0af4daaed8951b9e429ed311c8f9d83b574a8917719
+
+Recomputation performed
+-----------------------
+NO
+
+E5 StandardScaler reused in E6
+------------------------------
+NO
+
+Validation used to fit medians
+------------------------------
+NO
+
+Test used to fit medians
+------------------------
+NO
+
+E6 transformation order
+-----------------------
+1. Load corrected raw 14-day SMART sequence.
+2. Apply split-specific E5 training-only raw median per SMART feature.
+3. Compute seven frozen temporal statistics per SMART feature.
+4. Concatenate to 161 float32 classical features.
+5. Apply NO StandardScaler.
+
+Feature order
+-------------
+Exact frozen NPZ feature order.
+
+All ten split-specific median files
+-----------------------------------
+Hash-verified against the E5 median hash manifest.
+
+All individual files agree with consolidated artifact
+-----------------------------------------------------
+YES

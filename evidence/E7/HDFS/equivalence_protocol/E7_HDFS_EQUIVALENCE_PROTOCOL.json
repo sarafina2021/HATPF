@@ -1,0 +1,87 @@
+{
+  "analysis_status": "POST_HOC_EQUIVALENCE_PROTOCOL_FROZEN_BEFORE_TOST_COMPUTATION",
+  "component": "HDFS equivalence analysis",
+  "dataset": "HDFS_v1",
+  "difference_definition": "LogBERT-LSTM PR-AUC minus homogeneous Transformer PR-AUC",
+  "equivalence_margin": {
+    "delta_absolute_pr_auc": 0.01,
+    "interpretation": "An absolute expected held-out PR-AUC difference smaller than 0.01 in either direction is treated as practically equivalent for this HDFS architecture comparison.",
+    "justification": "The margin is a study-defined practical tolerance of one absolute percentage point on the bounded PR-AUC scale. It is not claimed to be a universal standard, clinical threshold, or externally established minimum important difference.",
+    "lower_bound": -0.01,
+    "margin_selected_after_results_observed": true,
+    "upper_bound": 0.01
+  },
+  "experiment": "E7",
+  "experimental_unit": "one labeled HDFS BlockId",
+  "frozen_input_hashes": {
+    "/home/ndennis/FLCODES/anchor-1/hdfs_homogeneous_transformer/rq3_hdfs_results/homogeneous_transformer_hdfs.json": "397f91ac8bb77a71b83a8b386816fd6e4eea1d20abd9a52d63f79c8141b08723",
+    "/home/ndennis/FLCODES/anchor-1/hdfs_homogeneous_transformer/rq3_hdfs_results/homogeneous_transformer_hdfs_runs.csv": "a1fcfce1cf588c90d38b47d9e300ed35783d21d01c4e80856b76057544d95ed7",
+    "/home/ndennis/FLCODES/anchor-1/hdfs_specialized_logbert_lstm/rq3_hdfs_logbert_lstm_results/specialized_logbert_lstm_hdfs.json": "b25e8b7ab76668893746ba240d7a4d611756ad41d00828b7ba4f70713d8a5b45",
+    "/home/ndennis/FLCODES/anchor-1/hdfs_specialized_logbert_lstm/rq3_hdfs_logbert_lstm_results/specialized_logbert_lstm_hdfs_runs.csv": "91265dbedb08beb509190b39e1d30589b4bb5ee1b2229d023e805cc28525acf1"
+  },
+  "frozen_paired_values": [
+    {
+      "difference_logbert_lstm_minus_transformer": -0.0008164522279193731,
+      "logbert_lstm_pr_auc": 0.9953468334414647,
+      "seed": 42,
+      "transformer_pr_auc": 0.9961632856693841
+    },
+    {
+      "difference_logbert_lstm_minus_transformer": 0.00384639949359622,
+      "logbert_lstm_pr_auc": 0.9986651971764868,
+      "seed": 43,
+      "transformer_pr_auc": 0.9948187976828906
+    },
+    {
+      "difference_logbert_lstm_minus_transformer": -0.0005962988821966997,
+      "logbert_lstm_pr_auc": 0.99804597276284,
+      "seed": 44,
+      "transformer_pr_auc": 0.9986422716450367
+    },
+    {
+      "difference_logbert_lstm_minus_transformer": 0.0013303860444913163,
+      "logbert_lstm_pr_auc": 0.9982714378139224,
+      "seed": 45,
+      "transformer_pr_auc": 0.996941051769431
+    },
+    {
+      "difference_logbert_lstm_minus_transformer": -0.004159065145593499,
+      "logbert_lstm_pr_auc": 0.9947561626709903,
+      "seed": 46,
+      "transformer_pr_auc": 0.9989152278165838
+    }
+  ],
+  "hypotheses": {
+    "alternative": "-0.01 < mu_D < +0.01",
+    "null": "mu_D <= -0.01 OR mu_D >= +0.01"
+  },
+  "important_timing_disclosure": "The underlying HDFS test results had already been observed before this equivalence margin and analysis protocol were specified. The equivalence analysis is therefore explicitly post hoc and must not be described as preregistered.",
+  "interpretation_constraints": {
+    "do_not_infer_equivalence_from_nonsignificance": true,
+    "equivalence_scope": "these two HDFS pipelines under the documented HDFS protocol",
+    "five_initialization_seeds_only": true,
+    "independent_dataset_replications": false,
+    "population_generalization_claim": false,
+    "post_hoc_analysis": true,
+    "same_test_partition": true,
+    "universal_architecture_equivalence_claim": false
+  },
+  "number_of_pairs": 5,
+  "paired_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "primary_metric": "PR-AUC",
+  "primary_test": {
+    "alpha_per_one_sided_test": 0.05,
+    "degrees_of_freedom": 4,
+    "equivalence_decision_rule": "Declare statistical equivalence under the specified post hoc margin only if BOTH one-sided null hypotheses are rejected at alpha=0.05. Equivalently, the 90% t confidence interval for the mean paired difference must lie wholly inside [-0.01,+0.01].",
+    "equivalent_confidence_interval": "90% two-sided t confidence interval for mean paired difference",
+    "method": "paired parametric two one-sided tests (TOST) on seed-level PR-AUC differences"
+  },
+  "sequence_length_k": 20,
+  "split": "ordered 70/15/15"
+}

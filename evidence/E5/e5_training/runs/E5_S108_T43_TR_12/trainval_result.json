@@ -1,0 +1,128 @@
+{
+  "run_id": "E5_S108_T43_TR_12",
+  "mode": "production",
+  "reportable": true,
+  "architecture": "transformer",
+  "config_id": "TR_12",
+  "split_seed": 108,
+  "model_seed": 43,
+  "train_sequences_used": 16272638,
+  "validation_sequences_used": 3498115,
+  "epochs_requested": 20,
+  "epochs_completed": 10,
+  "selected_epoch": 5,
+  "best_trailing3_score": 0.08516287911951814,
+  "raw_val_pr_auc_at_selected_epoch": 0.07976656208382425,
+  "restored_val_pr_auc": 0.07976656208382425,
+  "validation_threshold": 0.5249999999999999,
+  "validation_metrics": {
+    "pr_auc": 0.07976656208382425,
+    "roc_auc": 0.8367374548946604,
+    "accuracy": 0.999499730569178,
+    "precision": 0.24401913875598086,
+    "recall": 0.15431164901664146,
+    "f1": 0.18906394810009267,
+    "brier": 0.0005501671112142503
+  },
+  "pos_weight": 2572.969946219551,
+  "parameter_count": 68673,
+  "trainval_seconds": 3185.903648853302,
+  "peak_gpu_memory_gib": 0.04579019546508789,
+  "checkpoint_file": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_training/runs/E5_S108_T43_TR_12/selected_checkpoint.pt",
+  "checkpoint_sha256": "e0fc0d93c5217c5afc15d06b7ad992ffe4c007b64255493279ce12ed7e60aeab",
+  "test_loader_constructed": false,
+  "test_predictions_computed": false,
+  "test_metrics_computed": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.628868314336021,
+      "raw_val_pr_auc": 0.0452861659888782,
+      "trailing3_score": 0.0452861659888782,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 318.2458550930023
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.3705288345871915,
+      "raw_val_pr_auc": 0.06105670544960494,
+      "trailing3_score": 0.05317143571924157,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 337.9298439025879
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.3325681329873738,
+      "raw_val_pr_auc": 0.08668706735950152,
+      "trailing3_score": 0.06434331293266156,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 347.74336409568787
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.4294748372449906,
+      "raw_val_pr_auc": 0.08903500791522864,
+      "trailing3_score": 0.07892626024144503,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 308.05385732650757
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.4671641624978142,
+      "raw_val_pr_auc": 0.07976656208382425,
+      "trailing3_score": 0.08516287911951814,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 302.86208844184875
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.520630618997078,
+      "raw_val_pr_auc": 0.08588711749691591,
+      "trailing3_score": 0.08489622916532293,
+      "checkpoint_improved": false,
+      "learning_rate": 0.001,
+      "epoch_seconds": 298.74975061416626
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.5868032251134663,
+      "raw_val_pr_auc": 0.05797156549407379,
+      "trailing3_score": 0.07454174835827132,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 301.43577313423157
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.557071756554788,
+      "raw_val_pr_auc": 0.07927607797062221,
+      "trailing3_score": 0.07437825365387063,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 303.14622163772583
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.617400321581472,
+      "raw_val_pr_auc": 0.05862430297771052,
+      "trailing3_score": 0.0652906488141355,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 303.39744424819946
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.6723806428119703,
+      "raw_val_pr_auc": 0.0794222623052482,
+      "trailing3_score": 0.07244088108452697,
+      "checkpoint_improved": false,
+      "learning_rate": 0.00025,
+      "epoch_seconds": 322.3805260658264
+    }
+  ]
+}

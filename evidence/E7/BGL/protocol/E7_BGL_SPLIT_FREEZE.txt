@@ -1,0 +1,76 @@
+E7 BGL CHRONOLOGICAL SPLIT FREEZE
+=================================
+
+PARENT WINDOW PROTOCOL
+E7_BGL_PROTOCOL_FREEZE.json
+SHA-256:
+bfd780bbb4364965e5d2a78b04a7d09112e6937f2fa45249ee8f81ceb632a15b
+
+WINDOW POPULATION
+824 non-empty six-hour windows
+482 positive
+342 negative
+Ordered strictly by ascending frozen window_id.
+
+SELECTED SPLIT
+70% train / 15% validation / 15% test
+Chronological.
+No shuffle.
+No stratification.
+
+TRAIN
+Indices: [0, 576)
+Windows: 576
+Positive: 351
+Negative: 225
+Positive prevalence: 0.609375
+Raw records: 3,689,422
+Alert records: 302,323
+UTC: 2005-06-03 18:00 to 2005-11-02 06:00
+
+VALIDATION
+Indices: [576, 700)
+Windows: 124
+Positive: 85
+Negative: 39
+Positive prevalence: 0.6854838709677419
+Raw records: 912,972
+Alert records: 31,335
+UTC: 2005-11-02 06:00 to 2005-12-03 18:00
+
+TEST
+Indices: [700, 824)
+Windows: 124
+Positive: 46
+Negative: 78
+Positive prevalence: 0.3709677419354839
+Raw records: 145,569
+Alert records: 15,040
+UTC: 2005-12-03 18:00 to 2006-01-04 18:00
+
+PRE-MODEL SELECTION AUDIT
+Candidate chronological ratios:
+70/15/15
+70/10/20
+60/20/20
+
+All candidates contained both classes.
+
+The predeclared default 70/15/15 was retained because it provides
+usable positive and negative support in all partitions while preserving
+the largest training period among the audited candidates.
+
+The lower positive prevalence in the later test period is a naturally
+occurring temporal distribution shift and is intentionally preserved.
+
+LOCKED RESTRICTIONS
+No reshuffling.
+No stratified repartitioning.
+No test-driven tuning.
+No test-driven feature selection.
+No split change in response to model results.
+
+STATE AT FREEZE
+Features created: NO
+Models executed: NO
+Performance metrics observed: NO

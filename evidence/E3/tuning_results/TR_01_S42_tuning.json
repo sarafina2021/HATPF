@@ -1,0 +1,134 @@
+{
+  "architecture": "transformer",
+  "config_id": "TR_01",
+  "seed": 42,
+  "epochs_requested": 20,
+  "epochs_completed": 12,
+  "best_epoch": 7,
+  "best_val_pr_auc": 0.023792317435542606,
+  "restored_val_pr_auc": 0.023792317435542606,
+  "selected_val_threshold": 0.95,
+  "selected_val_f1": 0.04699715707178394,
+  "parameter_count": 1061121,
+  "training_proxy_sequences": 323493,
+  "training_proxy_positives": 6343,
+  "training_proxy_negatives": 317150,
+  "validation_sequences": 3481480,
+  "validation_positives": 1375,
+  "validation_negatives": 3480105,
+  "pos_weight": 50.0,
+  "test_access_during_tuning": false,
+  "test_loader_constructed": false,
+  "elapsed_seconds": 1119.4822642803192,
+  "max_gpu_memory_gib": 0.1429433822631836,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0371187565569484,
+      "val_pr_auc": 0.014048743490978795,
+      "learning_rate": 0.001,
+      "validation_seconds": 65.24919748306274,
+      "epoch_seconds": 85.74176287651062,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9745852251507637,
+      "val_pr_auc": 0.01838380804055196,
+      "learning_rate": 0.001,
+      "validation_seconds": 67.9678783416748,
+      "epoch_seconds": 82.79684638977051,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9704967382821709,
+      "val_pr_auc": 0.022048544358484183,
+      "learning_rate": 0.001,
+      "validation_seconds": 68.24241304397583,
+      "epoch_seconds": 84.9832055568695,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.970584606540559,
+      "val_pr_auc": 0.019273028059435284,
+      "learning_rate": 0.001,
+      "validation_seconds": 66.49195599555969,
+      "epoch_seconds": 83.19669651985168,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.964050258341295,
+      "val_pr_auc": 0.01849287030474857,
+      "learning_rate": 0.001,
+      "validation_seconds": 68.03371715545654,
+      "epoch_seconds": 84.98265480995178,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9617843503533853,
+      "val_pr_auc": 0.020774114286841075,
+      "learning_rate": 0.0005,
+      "validation_seconds": 67.00845885276794,
+      "epoch_seconds": 87.19254183769226,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9401171689106576,
+      "val_pr_auc": 0.023792317435542606,
+      "learning_rate": 0.0005,
+      "validation_seconds": 65.4542248249054,
+      "epoch_seconds": 85.39059734344482,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9406477133724881,
+      "val_pr_auc": 0.022604733166662554,
+      "learning_rate": 0.0005,
+      "validation_seconds": 66.28347492218018,
+      "epoch_seconds": 85.89710307121277,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9423361158173673,
+      "val_pr_auc": 0.021117506539192955,
+      "learning_rate": 0.0005,
+      "validation_seconds": 67.96877455711365,
+      "epoch_seconds": 84.03304314613342,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9419685799594306,
+      "val_pr_auc": 0.023413708950045214,
+      "learning_rate": 0.00025,
+      "validation_seconds": 66.38735151290894,
+      "epoch_seconds": 82.3802900314331,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.9338345130030358,
+      "val_pr_auc": 0.02172015803379785,
+      "learning_rate": 0.00025,
+      "validation_seconds": 67.02783155441284,
+      "epoch_seconds": 83.55606412887573,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.9321957116590699,
+      "val_pr_auc": 0.0210577148075285,
+      "learning_rate": 0.00025,
+      "validation_seconds": 67.31416058540344,
+      "epoch_seconds": 83.85630130767822,
+      "checkpoint_improved": false
+    }
+  ]
+}

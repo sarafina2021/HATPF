@@ -1,0 +1,35 @@
+{
+  "additional_training": false,
+  "checkpoint_path": "checkpoints_validation/lstm_seed44_best.pt",
+  "checkpoint_sha256": "ba225f5dad8bb63037483a77b4327fcad1f85fed434481fbce57a066e73efddc",
+  "confusion_counts": {
+    "FN": 0,
+    "FP": 74,
+    "TN": 4,
+    "TP": 46
+  },
+  "experiment": "E7",
+  "metrics": {
+    "Brier_score": 0.3302792012691498,
+    "F1": 0.5542168674698795,
+    "PR-AUC": 0.4940660433914652,
+    "ROC-AUC": 0.500278706800446,
+    "accuracy": 0.4032258064516129,
+    "precision": 0.38333333333333336,
+    "recall": 1.0
+  },
+  "model": "lstm",
+  "seed": 44,
+  "selected_threshold": 0.39499999999999996,
+  "stage": "held_out_test",
+  "test_driven_tuning": false,
+  "test_indices": [
+    700,
+    824
+  ],
+  "test_negative": 78,
+  "test_positive": 46,
+  "test_windows": 124,
+  "threshold_reselected_on_test": false,
+  "threshold_source": "frozen validation-only selection"
+}

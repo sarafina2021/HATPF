@@ -1,0 +1,217 @@
+
+======================================================================
+E5: Backblaze neural model comparison
+======================================================================
+[PASS] E5 LSTM mean
+[PASS] E5 Transformer mean
+[PASS] E5 mean_difference
+[PASS] E5 median_difference
+[PASS] E5 sd_difference
+[PASS] E5 cohen_dz
+[PASS] E5 paired_t_statistic
+[PASS] E5 paired_t_p_value
+[PASS] E5 a_higher
+[PASS] E5 b_higher
+[PASS] E5 ties
+[PASS] E5 Wilcoxon statistic
+[PASS] E5 Wilcoxon p-value
+[PASS] E5 paired t confidence interval
+
+======================================================================
+E5: Supplementary bootstrap analysis
+======================================================================
+[PASS] E5 bootstrap replicate differences
+[PASS] E5 bootstrap lstm seed aggregation
+[PASS] E5 bootstrap transformer seed aggregation
+[PASS] E5 bootstrap selected_split
+[PASS] E5 bootstrap replicates
+[PASS] E5 bootstrap lstm_observed
+[PASS] E5 bootstrap transformer_observed
+[PASS] E5 bootstrap observed_difference
+[PASS] E5 bootstrap lstm_95ci
+[PASS] E5 bootstrap transformer_95ci
+[PASS] E5 bootstrap difference_95ci
+
+======================================================================
+E6: Four-model paired comparison
+======================================================================
+[PASS] E6 LSTM split-level series
+[PASS] E6 LSTM mean
+[PASS] E6 LSTM sd
+[PASS] E6 LSTM min
+[PASS] E6 LSTM max
+[PASS] E6 Transformer split-level series
+[PASS] E6 Transformer mean
+[PASS] E6 Transformer sd
+[PASS] E6 Transformer min
+[PASS] E6 Transformer max
+[PASS] E6 RF split-level series
+[PASS] E6 RF mean
+[PASS] E6 RF sd
+[PASS] E6 RF min
+[PASS] E6 RF max
+[PASS] E6 XGBoost split-level series
+[PASS] E6 XGBoost mean
+[PASS] E6 XGBoost sd
+[PASS] E6 XGBoost min
+[PASS] E6 XGBoost max
+[PASS] E6 LSTM minus Transformer mean_difference
+[PASS] E6 LSTM minus Transformer median_difference
+[PASS] E6 LSTM minus Transformer sd_difference
+[PASS] E6 LSTM minus Transformer a_higher
+[PASS] E6 LSTM minus Transformer b_higher
+[PASS] E6 LSTM minus Transformer ties
+[PASS] E6 LSTM minus Transformer Wilcoxon statistic
+[PASS] E6 LSTM minus Transformer raw p-value
+[PASS] E6 LSTM minus Transformer bootstrap interval
+[PASS] E6 LSTM minus RF mean_difference
+[PASS] E6 LSTM minus RF median_difference
+[PASS] E6 LSTM minus RF sd_difference
+[PASS] E6 LSTM minus RF a_higher
+[PASS] E6 LSTM minus RF b_higher
+[PASS] E6 LSTM minus RF ties
+[PASS] E6 LSTM minus RF Wilcoxon statistic
+[PASS] E6 LSTM minus RF raw p-value
+[PASS] E6 LSTM minus RF bootstrap interval
+[PASS] E6 LSTM minus XGBoost mean_difference
+[PASS] E6 LSTM minus XGBoost median_difference
+[PASS] E6 LSTM minus XGBoost sd_difference
+[PASS] E6 LSTM minus XGBoost a_higher
+[PASS] E6 LSTM minus XGBoost b_higher
+[PASS] E6 LSTM minus XGBoost ties
+[PASS] E6 LSTM minus XGBoost Wilcoxon statistic
+[PASS] E6 LSTM minus XGBoost raw p-value
+[PASS] E6 LSTM minus XGBoost bootstrap interval
+[PASS] E6 Transformer minus RF mean_difference
+[PASS] E6 Transformer minus RF median_difference
+[PASS] E6 Transformer minus RF sd_difference
+[PASS] E6 Transformer minus RF a_higher
+[PASS] E6 Transformer minus RF b_higher
+[PASS] E6 Transformer minus RF ties
+[PASS] E6 Transformer minus RF Wilcoxon statistic
+[PASS] E6 Transformer minus RF raw p-value
+[PASS] E6 Transformer minus RF bootstrap interval
+[PASS] E6 Transformer minus XGBoost mean_difference
+[PASS] E6 Transformer minus XGBoost median_difference
+[PASS] E6 Transformer minus XGBoost sd_difference
+[PASS] E6 Transformer minus XGBoost a_higher
+[PASS] E6 Transformer minus XGBoost b_higher
+[PASS] E6 Transformer minus XGBoost ties
+[PASS] E6 Transformer minus XGBoost Wilcoxon statistic
+[PASS] E6 Transformer minus XGBoost raw p-value
+[PASS] E6 Transformer minus XGBoost bootstrap interval
+[PASS] E6 RF minus XGBoost mean_difference
+[PASS] E6 RF minus XGBoost median_difference
+[PASS] E6 RF minus XGBoost sd_difference
+[PASS] E6 RF minus XGBoost a_higher
+[PASS] E6 RF minus XGBoost b_higher
+[PASS] E6 RF minus XGBoost ties
+[PASS] E6 RF minus XGBoost Wilcoxon statistic
+[PASS] E6 RF minus XGBoost raw p-value
+[PASS] E6 RF minus XGBoost bootstrap interval
+[PASS] E6 LSTM minus Transformer Holm p-value
+[PASS] E6 LSTM minus RF Holm p-value
+[PASS] E6 LSTM minus XGBoost Holm p-value
+[PASS] E6 Transformer minus RF Holm p-value
+[PASS] E6 Transformer minus XGBoost Holm p-value
+[PASS] E6 RF minus XGBoost Holm p-value
+
+======================================================================
+E7: BGL paired seed-level analysis
+======================================================================
+[PASS] BGL transformer mean
+[PASS] BGL transformer SD
+[PASS] BGL lstm mean
+[PASS] BGL lstm SD
+[PASS] BGL mean_difference
+[PASS] BGL sd_difference
+[PASS] BGL a_higher
+[PASS] BGL b_higher
+[PASS] BGL ties
+[PASS] BGL Wilcoxon statistic
+[PASS] BGL Wilcoxon p-value
+[PASS] BGL paired bootstrap interval
+[PASS] BGL Brier_score transformer_mean
+[PASS] BGL Brier_score transformer_sample_sd
+[PASS] BGL Brier_score lstm_mean
+[PASS] BGL Brier_score lstm_sample_sd
+[PASS] BGL Brier_score transformer_minus_lstm_mean
+[PASS] BGL Brier_score transformer_minus_lstm_sample_sd
+[PASS] BGL Brier_score transformer_higher_count
+[PASS] BGL Brier_score lstm_higher_count
+[PASS] BGL Brier_score ties
+[PASS] BGL F1 transformer_mean
+[PASS] BGL F1 transformer_sample_sd
+[PASS] BGL F1 lstm_mean
+[PASS] BGL F1 lstm_sample_sd
+[PASS] BGL F1 transformer_minus_lstm_mean
+[PASS] BGL F1 transformer_minus_lstm_sample_sd
+[PASS] BGL F1 transformer_higher_count
+[PASS] BGL F1 lstm_higher_count
+[PASS] BGL F1 ties
+[PASS] BGL ROC-AUC transformer_mean
+[PASS] BGL ROC-AUC transformer_sample_sd
+[PASS] BGL ROC-AUC lstm_mean
+[PASS] BGL ROC-AUC lstm_sample_sd
+[PASS] BGL ROC-AUC transformer_minus_lstm_mean
+[PASS] BGL ROC-AUC transformer_minus_lstm_sample_sd
+[PASS] BGL ROC-AUC transformer_higher_count
+[PASS] BGL ROC-AUC lstm_higher_count
+[PASS] BGL ROC-AUC ties
+[PASS] BGL accuracy transformer_mean
+[PASS] BGL accuracy transformer_sample_sd
+[PASS] BGL accuracy lstm_mean
+[PASS] BGL accuracy lstm_sample_sd
+[PASS] BGL accuracy transformer_minus_lstm_mean
+[PASS] BGL accuracy transformer_minus_lstm_sample_sd
+[PASS] BGL accuracy transformer_higher_count
+[PASS] BGL accuracy lstm_higher_count
+[PASS] BGL accuracy ties
+[PASS] BGL precision transformer_mean
+[PASS] BGL precision transformer_sample_sd
+[PASS] BGL precision lstm_mean
+[PASS] BGL precision lstm_sample_sd
+[PASS] BGL precision transformer_minus_lstm_mean
+[PASS] BGL precision transformer_minus_lstm_sample_sd
+[PASS] BGL precision transformer_higher_count
+[PASS] BGL precision lstm_higher_count
+[PASS] BGL precision ties
+[PASS] BGL recall transformer_mean
+[PASS] BGL recall transformer_sample_sd
+[PASS] BGL recall lstm_mean
+[PASS] BGL recall lstm_sample_sd
+[PASS] BGL recall transformer_minus_lstm_mean
+[PASS] BGL recall transformer_minus_lstm_sample_sd
+[PASS] BGL recall transformer_higher_count
+[PASS] BGL recall lstm_higher_count
+[PASS] BGL recall ties
+
+======================================================================
+E7: HDFS post hoc equivalence analysis
+======================================================================
+[PASS] HDFS logbert_lstm_mean
+[PASS] HDFS logbert_lstm_sample_sd
+[PASS] HDFS lstm_higher_count
+[PASS] HDFS max_absolute_observed_paired_difference
+[PASS] HDFS mean_paired_difference
+[PASS] HDFS paired_difference_sample_sd
+[PASS] HDFS standard_error
+[PASS] HDFS ties
+[PASS] HDFS transformer_higher_count
+[PASS] HDFS transformer_mean
+[PASS] HDFS transformer_sample_sd
+[PASS] HDFS 90% confidence interval
+[PASS] HDFS lower TOST statistic
+[PASS] HDFS upper TOST statistic
+[PASS] HDFS lower TOST p-value
+[PASS] HDFS upper TOST p-value
+[PASS] HDFS equivalence decision
+
+======================================================================
+FINAL VERIFICATION SUMMARY
+======================================================================
+Total numerical checks: 188
+Passed: 188
+Failed: 0
+Overall status: PASS
+Results written to: statistical_analysis/reproduced_chapter5_results.json

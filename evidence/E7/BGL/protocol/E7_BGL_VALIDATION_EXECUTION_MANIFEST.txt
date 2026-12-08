@@ -1,0 +1,42 @@
+E7 BGL VALIDATION EXECUTION MANIFEST
+========================================================================
+
+STATUS: FROZEN_PRE_VALIDATION_TRAINING
+
+executor_sha256=30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb
+input_sha256=27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578
+
+paired_seeds=42,43,44,45,46
+runs_per_model=5
+total_runs=10
+
+device_assignment:
+  lstm=cuda:0
+  transformer=cuda:1
+
+TEST ACCESS: PROHIBITED
+METRIC-BASED BRANCHING: PROHIBITED
+RESULT OVERWRITE: PROHIBITED
+
+FROZEN COMMAND ORDER
+------------------------------------------------------------------------
+01 | seed=42 | model=lstm | device=cuda:0
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 42 --device cuda:0
+02 | seed=42 | model=transformer | device=cuda:1
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 42 --device cuda:1
+03 | seed=43 | model=lstm | device=cuda:0
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 43 --device cuda:0
+04 | seed=43 | model=transformer | device=cuda:1
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 43 --device cuda:1
+05 | seed=44 | model=lstm | device=cuda:0
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 44 --device cuda:0
+06 | seed=44 | model=transformer | device=cuda:1
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 44 --device cuda:1
+07 | seed=45 | model=lstm | device=cuda:0
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 45 --device cuda:0
+08 | seed=45 | model=transformer | device=cuda:1
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 45 --device cuda:1
+09 | seed=46 | model=lstm | device=cuda:0
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 46 --device cuda:0
+10 | seed=46 | model=transformer | device=cuda:1
+     python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 46 --device cuda:1

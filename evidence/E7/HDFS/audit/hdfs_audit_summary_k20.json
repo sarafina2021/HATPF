@@ -1,0 +1,77 @@
+{
+  "dataset_path": "/home/ndennis/.cache/kagglehub/datasets/ayenuryrr/loghub-hdfs-hadoop-distributed-file-system-data/versions/3",
+  "k": 20,
+  "top_level_contents": [
+    "HDFS_2k",
+    "HDFS_v1",
+    "HDFS_v2",
+    "HDFS_v3_TraceBench"
+  ],
+  "labels": {
+    "total_blocks": 575061,
+    "normal": 558223,
+    "anomaly": 16838,
+    "anomaly_rate": 0.029280371995318757,
+    "anomaly_to_normal_ratio": 33.152571564318805
+  },
+  "merged": {
+    "rows": 575061,
+    "unique_blocks": 575061
+  },
+  "sequence_lengths": {
+    "min": 2,
+    "max": 298,
+    "mean": 19.433814847468355,
+    "median": 19.0,
+    "std": 5.1777345514267346,
+    "lt_k": 408820,
+    "eq_k": 25071,
+    "gt_k": 141170,
+    "ge_k": 166241
+  },
+  "event_vocabulary": {
+    "unique_tokens": 29
+  },
+  "candidate_constructions": {
+    "one_sample_per_block": {
+      "total": 575061,
+      "anomaly": 16838,
+      "normal": 558223
+    },
+    "sliding_k_stride1": {
+      "total": 954918,
+      "anomaly": 68127,
+      "normal": 886791,
+      "anomaly_rate": 0.07134329858689437
+    }
+  },
+  "ordered_split": [
+    {
+      "split": "train",
+      "start_index": 0,
+      "end_index_exclusive": 402542,
+      "samples": 402542,
+      "normal": 389427,
+      "anomaly": 13115,
+      "anomaly_rate": 0.032580451232417984
+    },
+    {
+      "split": "validation",
+      "start_index": 402542,
+      "end_index_exclusive": 488801,
+      "samples": 86259,
+      "normal": 83652,
+      "anomaly": 2607,
+      "anomaly_rate": 0.030222933259138177
+    },
+    {
+      "split": "test",
+      "start_index": 488801,
+      "end_index_exclusive": 575061,
+      "samples": 86260,
+      "normal": 85144,
+      "anomaly": 1116,
+      "anomaly_rate": 0.012937630419661488
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+E7 BGL PROTOCOL FREEZE
+======================
+
+PURPOSE
+Non-saturated software-log benchmark for architecture comparison within the Route-B HATPF validation strategy.
+
+DATASET
+Name: Blue Gene/L (BGL)
+Provenance: Original CFDR-distributed BGL corpus
+Compressed artifact: bgl2.gz
+Compressed bytes: 62936464
+MD5: 479057cc2c8935a896e65479a4fcb850
+SHA-256: 6e1d4bf0f1f1b06f1331c8e70a2ac9c7f9948d4a6cd154ba7f80b8ba6c17fc14
+Records: 4,747,963
+Alert records: 348,698
+Non-alert records: 4,399,265
+Raw alert prevalence: 0.07344160011356449
+
+LABEL
+Non-alert: field 0 == "-"
+Alert: field 0 != "-"
+
+TIME
+Timestamp: field 1, Unix epoch seconds
+Observed start: 2005-06-03T22:42:50+00:00
+Observed end: 2006-01-04T16:00:05+00:00
+Observed span: 214.7203125 days
+Chronology violations: 0
+
+WINDOWING — FROZEN
+Fixed non-overlapping six-hour chronological windows.
+Window ID = floor(unix_timestamp / 21600).
+UTC boundaries are aligned at 00:00, 06:00, 12:00, and 18:00.
+Only non-empty observed windows are retained.
+A window is positive iff it contains at least one alert-labelled record.
+
+PRE-MODEL WINDOW AUDIT
+Non-empty six-hour windows: 824
+Positive windows: 482
+Negative windows: 342
+Positive prevalence: 0.5849514563106796
+
+RATIONALE
+Six-hour windows retain substantial positive and negative support and
+therefore provide the required non-saturated software-side benchmark.
+The alternative 100-message/stride-20 node-grouped construction was not
+selected because it introduces overlapping observations and substantial
+node-frequency weighting that is unnecessary for avoiding saturation.
+
+SPLITTING
+Chronological only.
+No shuffle.
+Exact boundaries must be frozen before feature/model execution.
+No test-driven tuning.
+
+STATUS
+E7-A: PASS
+E7-B1: PASS
+WINDOWING: FROZEN
+MODEL EXECUTION: NONE

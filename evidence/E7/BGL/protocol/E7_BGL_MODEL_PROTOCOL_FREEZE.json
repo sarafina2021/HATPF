@@ -1,0 +1,143 @@
+{
+  "experiment": "E7",
+  "fairness_constraints": [
+    "identical frozen BGL windows",
+    "identical chronological split",
+    "identical train-only vocabulary",
+    "identical token-ID sequences",
+    "identical padding masks",
+    "identical paired seeds",
+    "identical optimizer family",
+    "identical learning rate",
+    "identical weight decay",
+    "identical batch size",
+    "identical maximum epochs",
+    "identical early-stopping patience",
+    "identical training-label class weighting",
+    "identical validation threshold procedure",
+    "no test-driven tuning"
+  ],
+  "gate": "E7-C1-B",
+  "interpretation_scope": "E7 tests whether LSTM and Transformer sequence encoders separate under a common non-saturated BGL protocol. It does not by itself establish universal superiority of either architecture.",
+  "lstm": {
+    "bidirectional": false,
+    "classifier": "final valid hidden state -> LayerNorm -> dropout -> linear logit",
+    "dropout": 0.2,
+    "embedding_dim": 128,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "pretrained_contextual_encoder": false
+  },
+  "metrics": {
+    "primary": "PR-AUC",
+    "secondary": [
+      "ROC-AUC",
+      "F1",
+      "precision",
+      "recall",
+      "accuracy",
+      "Brier score"
+    ],
+    "threshold_free_primary": true
+  },
+  "objective": "Controlled software-log architecture comparison on BGL. The principal experimental factor is sequence encoder architecture: LSTM versus Transformer.",
+  "paired_runs": {
+    "additional_runs": "not permitted after observing test results unless justified as a separately declared sensitivity analysis",
+    "pairing": "same seed used for LSTM and Transformer",
+    "runs_per_model": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "prohibited_before_test_unlock": [
+    "test-set metric inspection",
+    "test-driven architecture changes",
+    "test-driven hyperparameter changes",
+    "architecture-specific BGL preprocessing",
+    "LogBERT pretraining for only one BGL model",
+    "changing the frozen chronological split"
+  ],
+  "representation": {
+    "architecture_specific_pretraining": false,
+    "logbert_pretraining": false,
+    "note": "Both models must receive exactly the same token-ID sequences and padding masks. No architecture-specific feature extraction.",
+    "padding": "shared PAD token",
+    "shared_representation_required": true,
+    "test_unknown_policy": "map unseen tokens to UNK",
+    "token_source": "message/event content from records belonging to the window",
+    "unit": "one frozen 6-hour BGL window",
+    "validation_unknown_policy": "map unseen tokens to UNK",
+    "vocabulary_policy": "fit on training partition only"
+  },
+  "source": {
+    "artifact": "E7_BGL/raw/bgl2.gz",
+    "compressed_bytes": 62936464,
+    "md5": "479057cc2c8935a896e65479a4fcb850",
+    "sha256": "6e1d4bf0f1f1b06f1331c8e70a2ac9c7f9948d4a6cd154ba7f80b8ba6c17fc14"
+  },
+  "split": {
+    "ratio": "70/15/15",
+    "test_indices": [
+      700,
+      824
+    ],
+    "test_policy": "sealed until implementation, preprocessing, model protocol, and execution plan are frozen",
+    "test_windows": 124,
+    "train_indices": [
+      0,
+      576
+    ],
+    "train_windows": 576,
+    "type": "chronological",
+    "validation_indices": [
+      576,
+      700
+    ],
+    "validation_windows": 124
+  },
+  "status": "FROZEN_PRE_MODEL",
+  "threshold": {
+    "criterion": "maximum validation F1",
+    "grid_points": 181,
+    "grid_start": 0.05,
+    "grid_stop": 0.95,
+    "selection_partition": "validation only",
+    "tie_rule": "smallest threshold attaining maximum validation F1"
+  },
+  "training": {
+    "batch_size": 256,
+    "early_stopping_patience": 5,
+    "learning_rate": 0.001,
+    "loss": "BCEWithLogitsLoss",
+    "maximum_epochs": 20,
+    "model_selection": "maximum validation PR-AUC",
+    "optimizer": "AdamW",
+    "positive_class_weight": "computed from training-window labels only as negatives/positives",
+    "test_used_for_model_selection": false,
+    "weight_decay": 0.0001
+  },
+  "transformer": {
+    "activation": "gelu",
+    "classifier": "linear scalar logit",
+    "d_model": 128,
+    "dim_feedforward": 256,
+    "dropout": 0.1,
+    "nhead": 4,
+    "num_layers": 2,
+    "pooling": "padding-aware mean pooling",
+    "positional_encoding": "sinusoidal"
+  },
+  "windowing": {
+    "empty_windows": "excluded",
+    "expected_negative_windows": 342,
+    "expected_nonempty_windows": 824,
+    "expected_positive_windows": 482,
+    "label_rule": "positive iff at least one record in the window has first field != '-'",
+    "rule": "6-hour epoch-aligned non-overlapping windows",
+    "window_seconds": 21600
+  }
+}

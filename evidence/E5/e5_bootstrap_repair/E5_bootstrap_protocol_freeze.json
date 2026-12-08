@@ -1,0 +1,30 @@
+{
+  "purpose": "Complete supervisor-required E5 bootstrap confidence interval without changing trained models, splits, checkpoints, thresholds, or the primary E5 inference.",
+  "supervisor_requirement": "For the best split, resample test drives with replacement 2000 times, recompute PR-AUC for each resample for both architectures, and report percentile 95% intervals and whether they overlap.",
+  "best_split_definition": "Select the E5 split with the highest arithmetic mean of the already-frozen LSTM and Transformer split-level mean PR-AUCs. This architecture-symmetric criterion does not use the paired LSTM-minus-Transformer difference.",
+  "tie_rule": "If cross-architecture mean PR-AUC is tied within 1e-12, select the smallest split_seed.",
+  "selected_split_seed": 106,
+  "selected_split_lstm_mean_pr_auc": 0.0947825619202058,
+  "selected_split_transformer_mean_pr_auc": 0.0583793529222316,
+  "selected_split_cross_arch_mean_pr_auc": 0.0765809574212187,
+  "bootstrap_resamples": 2000,
+  "resampling_unit": "unique test drive",
+  "bootstrap_seed": 20260914,
+  "model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "architecture_statistic_per_bootstrap_replicate": "For each architecture, compute PR-AUC separately for each of the five frozen model-seed predictions on the same resampled drive set, then take the arithmetic mean of those five PR-AUCs.",
+  "confidence_interval": "2.5th and 97.5th percentiles of the 2000 architecture-level bootstrap statistics.",
+  "interval_overlap_rule": "Intervals overlap unless max(lower_LSTM, lower_Transformer) <= min(upper_LSTM, upper_Transformer).",
+  "model_retraining": false,
+  "checkpoint_reselection": false,
+  "threshold_reselection": false,
+  "hyperparameter_reselection": false,
+  "split_regeneration": false,
+  "test_metric_based_rerun": false,
+  "important_note": "Bootstrap completion is a supervisor-required uncertainty analysis. It does not replace or alter the already-frozen 10-split paired Wilcoxon primary inference."
+}

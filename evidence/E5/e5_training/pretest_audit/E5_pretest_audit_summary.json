@@ -1,0 +1,36 @@
+{
+  "planned_runs": 100,
+  "audited_runs": 100,
+  "passed_runs": 100,
+  "failed_runs": 0,
+  "lstm_runs": 50,
+  "transformer_runs": 50,
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "test_loader_constructed_runs": 0,
+  "test_prediction_runs": 0,
+  "test_metric_runs": 0,
+  "manifest_sha256": "596ecb4bfb0f839957eece208b657b0d20ab973f60bc49a962c9d2a771e3ad00",
+  "harness_sha256": "8f32478fcb94ede913fb761329572e7e308fe1cc26c0949570f327cb8ad1eec2",
+  "launcher_sha256": "1ca0a61a19378f74013419b4f8d838003134b680a5f304e30c5b458630b4ee30",
+  "audit_csv_sha256": "54a53339dfd006a096757449dbdbe828ae33f156b5343f2a23227a13a61fc946",
+  "inventory_csv_sha256": "3c17a4b9207d6d16e5d479460e8f2bd54fdbbd752ba40d3b8883f9321a4f60cf",
+  "test_set_status": "LOCKED"
+}

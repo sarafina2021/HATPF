@@ -1,0 +1,128 @@
+{
+  "run_id": "E5_S102_T46_TR_12",
+  "mode": "production",
+  "reportable": true,
+  "architecture": "transformer",
+  "config_id": "TR_12",
+  "split_seed": 102,
+  "model_seed": 46,
+  "train_sequences_used": 16306076,
+  "validation_sequences_used": 3460230,
+  "epochs_requested": 20,
+  "epochs_completed": 10,
+  "selected_epoch": 5,
+  "best_trailing3_score": 0.06454247441218136,
+  "raw_val_pr_auc_at_selected_epoch": 0.05439304064489886,
+  "restored_val_pr_auc": 0.05439304064489886,
+  "validation_threshold": 0.7799999999999999,
+  "validation_metrics": {
+    "pr_auc": 0.05439304064489886,
+    "roc_auc": 0.8211511701840125,
+    "accuracy": 0.999450903552654,
+    "precision": 0.19426048565121412,
+    "recall": 0.13075780089153047,
+    "f1": 0.15630550621669628,
+    "brier": 0.0008269351092167199
+  },
+  "pos_weight": 2583.573783483912,
+  "parameter_count": 68673,
+  "trainval_seconds": 3188.092082977295,
+  "peak_gpu_memory_gib": 0.04567289352416992,
+  "checkpoint_file": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_training/runs/E5_S102_T46_TR_12/selected_checkpoint.pt",
+  "checkpoint_sha256": "6dca2803c338714a9130f207c3bcd64302a2152c61fdf8e7e749ec1f0c76e4d3",
+  "test_loader_constructed": false,
+  "test_predictions_computed": false,
+  "test_metrics_computed": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.67560345186461,
+      "raw_val_pr_auc": 0.046287059816988094,
+      "trailing3_score": 0.046287059816988094,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 301.7310276031494
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.5121303753878084,
+      "raw_val_pr_auc": 0.05435549694402612,
+      "trailing3_score": 0.05032127838050711,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 304.4316420555115
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.429857977840808,
+      "raw_val_pr_auc": 0.07312275544314643,
+      "trailing3_score": 0.05792177073472021,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 350.27582025527954
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.403269332846142,
+      "raw_val_pr_auc": 0.06611162714849877,
+      "trailing3_score": 0.06452995984522378,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 344.274032831192
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.4449190078803484,
+      "raw_val_pr_auc": 0.05439304064489886,
+      "trailing3_score": 0.06454247441218136,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 334.80223298072815
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.525698082356182,
+      "raw_val_pr_auc": 0.02698130630414958,
+      "trailing3_score": 0.04916199136584907,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 303.46616554260254
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.5466866212026567,
+      "raw_val_pr_auc": 0.02313398031123962,
+      "trailing3_score": 0.034836109086762684,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 301.3754780292511
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.736624492195892,
+      "raw_val_pr_auc": 0.03270597789447921,
+      "trailing3_score": 0.027607088169956134,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 303.40181946754456
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.7446592936394927,
+      "raw_val_pr_auc": 0.051423691254439116,
+      "trailing3_score": 0.03575454982005265,
+      "checkpoint_improved": false,
+      "learning_rate": 0.00025,
+      "epoch_seconds": 303.2754817008972
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.645162165267116,
+      "raw_val_pr_auc": 0.04171184040479365,
+      "trailing3_score": 0.04194716985123733,
+      "checkpoint_improved": false,
+      "learning_rate": 0.00025,
+      "epoch_seconds": 302.5405504703522
+    }
+  ]
+}

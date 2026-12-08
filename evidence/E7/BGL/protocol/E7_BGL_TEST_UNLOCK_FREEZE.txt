@@ -1,0 +1,50 @@
+E7 BGL TEST-UNLOCK FREEZE
+========================================================================
+
+STATUS: FROZEN_TEST_UNLOCK_AUTHORIZED
+
+Test partition: indices 700:824
+Test windows: 124
+Positive windows: 46
+Negative windows: 78
+
+Primary metric: PR-AUC
+
+NO ADDITIONAL TRAINING
+NO CHECKPOINT CHANGES
+NO THRESHOLD CHANGES
+NO TEST-DRIVEN TUNING
+NO SEED DISCARDING
+
+AUTHORIZED CHECKPOINT / THRESHOLD PAIRS
+------------------------------------------------------------------------
+seed=42 model=lstm        threshold=0.405
+  checkpoint_sha256=43f7bcd21431168b15e014759a44a3901ae69a8de4b87e699a22242b80f84a34
+  threshold_sha256=a95e8f0c0ed5df79d7a3abfcee95bdf9532d0a22fd248a18b2a06eddfaf807c6
+seed=42 model=transformer threshold=0.180
+  checkpoint_sha256=20c14ee02871cec9ced4cfee6971075bacc40a6976d7817f1bca5c877244b5b9
+  threshold_sha256=72b3e3e710bda37d4ee69f9d3d7e2e9aa161c7a918dee98c221cecb0010afe4a
+seed=43 model=lstm        threshold=0.405
+  checkpoint_sha256=e655a808824374f61a88e8650d033f1fe6990818326221e5ce994846821b5831
+  threshold_sha256=6aa766b5b5aa0e7585bd2f338ad19cf54001e5cef69f1600f27b50752dae4fc8
+seed=43 model=transformer threshold=0.115
+  checkpoint_sha256=aa48fdb9f04490aec38d77105997c142f70d3d1ec559d9928b3ec74f857fd21a
+  threshold_sha256=cda57a1de5b41a75882c3f749f51bdfb42786838b642bf78bfffc1e82e01dd49
+seed=44 model=lstm        threshold=0.395
+  checkpoint_sha256=ba225f5dad8bb63037483a77b4327fcad1f85fed434481fbce57a066e73efddc
+  threshold_sha256=6ba0b6c278178148df5bdd122ac1b6691d4412fc8e1decdc7384abe2f9783ede
+seed=44 model=transformer threshold=0.050
+  checkpoint_sha256=5dc0c1a4d0912a907944c8383487dadc032092364ec7ab87559d1ebdba25f756
+  threshold_sha256=bb1ffec8677c9219de9d0b768525cb223def99cf81cce11ae47fb89fc96e1665
+seed=45 model=lstm        threshold=0.305
+  checkpoint_sha256=1ac9b05a4f6bdda870f8c57505bfeaeab65a1c486b3e20d42c7aaedc6bfc96e7
+  threshold_sha256=25c52bde06d0700a19b07f8ecc990c0ae0fb2af4206d4790313f9019aa0534d9
+seed=45 model=transformer threshold=0.930
+  checkpoint_sha256=cdbea9b1657b8b30673141fdc7c6be6eb35af8c88e16fae1ac2b3936128fbeb4
+  threshold_sha256=902892d9ca8df4d53c997890970d2e7dfa58e7665cd2f5ab6ef7ee9f4c6cc826
+seed=46 model=lstm        threshold=0.050
+  checkpoint_sha256=2dd1160b4eef1da1b5ac41021d0fd0226269e08a8c9508d8dae9aeafea1e30e5
+  threshold_sha256=d3b885107434225b64aa12d21cf5f71605d2721ed8d1df354a5ab31c99918326
+seed=46 model=transformer threshold=0.435
+  checkpoint_sha256=d9c52b7dc9769289e30c1b728e998a73bf7e4f1ddf2860e500358f652b7d660f
+  threshold_sha256=e43887bb1b068d1c0cddf27f00653a0e79ddf9b19342dc65d1ac6d4c7be72f23

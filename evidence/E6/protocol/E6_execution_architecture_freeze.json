@@ -1,0 +1,122 @@
+{
+  "gate": "E6_Gate_1E-C",
+  "status": "FROZEN_BEFORE_FULL_MATERIALIZATION_AND_TRAINING",
+  "materialization": {
+    "implementation": "chunked disk-backed float32 memmap",
+    "chunk_size": 16384,
+    "chunk_size_selection_basis": "highest measured throughput among tested configurations that were bitwise identical to the validated reference",
+    "feature_width": 161,
+    "dtype": "float32",
+    "standard_scaler": false,
+    "sequence_subsampling": false,
+    "class_downsampling": false,
+    "positive_oversampling": false,
+    "all_eligible_sequences_used": true,
+    "split_specific_training_only_medians": true,
+    "partition_outputs": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "partition_membership_source": "frozen E5 drive-level split manifests seeds 100-109"
+  },
+  "storage_strategy": {
+    "store_all_ten_full_matrices_simultaneously": false,
+    "sequential_split_materialization": true,
+    "retain_train_matrix_until_corresponding_models_are_fitted": true,
+    "retain_validation_matrix_until_thresholds_are frozen": true,
+    "test_partition_policy": "test features may be materialized as part of deterministic feature construction, but test labels/predictions/metrics must not be used or inspected before global test unlock",
+    "delete_large_feature_files_after_integrity-safe use": true,
+    "retain_small_artifacts": [
+      "metadata",
+      "hashes",
+      "model files",
+      "validation thresholds",
+      "validation-only audit records",
+      "final test predictions/metrics after unlock"
+    ]
+  },
+  "execution_phases": {
+    "phase_A": {
+      "name": "TRAIN_VALIDATION_ONLY",
+      "scope": "all ten split seeds 100-109",
+      "actions": [
+        "materialize exact split-specific classical features",
+        "fit Random Forest on training partition",
+        "fit XGBoost on training partition",
+        "generate validation probabilities",
+        "select validation-only F1 threshold on frozen grid",
+        "save model artifacts",
+        "save validation threshold artifacts",
+        "record training/resource metadata"
+      ],
+      "prohibited": [
+        "test prediction",
+        "test PR-AUC",
+        "test ROC-AUC",
+        "test precision",
+        "test recall",
+        "test F1",
+        "test accuracy",
+        "changing model configuration from validation results",
+        "changing feature definition",
+        "dropping split seeds"
+      ]
+    },
+    "phase_B": {
+      "name": "GLOBAL_MODEL_AND_THRESHOLD_FREEZE",
+      "requirements": [
+        "RF model exists for every split 100-109",
+        "XGBoost model exists for every split 100-109",
+        "validation-selected RF threshold exists for every split",
+        "validation-selected XGBoost threshold exists for every split",
+        "all model/configuration hashes recorded",
+        "all twenty model fits complete before test unlock",
+        "no test metric has been computed"
+      ],
+      "output": "global test-unlock freeze artifact"
+    },
+    "phase_C": {
+      "name": "HELD_OUT_TEST_EVALUATION",
+      "allowed_only_after_phase_B": true,
+      "scope": "all ten split seeds 100-109",
+      "model_changes_after_unlock": false,
+      "threshold_changes_after_unlock": false,
+      "metric_based_reruns": false,
+      "metrics": [
+        "PR-AUC",
+        "ROC-AUC",
+        "precision",
+        "recall",
+        "F1",
+        "accuracy"
+      ]
+    }
+  },
+  "classical_methods": {
+    "random_forest": {
+      "n_models": 10,
+      "one_model_per_split": true
+    },
+    "xgboost": {
+      "n_models": 10,
+      "one_model_per_split": true
+    },
+    "total_fitted_models_before_test_unlock": 20
+  },
+  "test_sequestration": {
+    "test_used_for_training": false,
+    "test_used_for_imputation": false,
+    "test_used_for_feature_selection": false,
+    "test_used_for_hyperparameter_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_metrics_visible_during_phase_A": false,
+    "test_predictions_generated_during_phase_A": false,
+    "test_unlock_occurs_only_after_all_20_models_and_thresholds_frozen": true
+  },
+  "scientific_protocol_changed": false,
+  "rf_training_performed_at_freeze": false,
+  "xgboost_training_performed_at_freeze": false,
+  "validation_performance_inspected_at_freeze": false,
+  "test_inference_performed_at_freeze": false
+}

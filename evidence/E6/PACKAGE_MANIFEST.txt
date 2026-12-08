@@ -1,0 +1,35 @@
+E6 FINAL EVIDENCE PACKAGE
+============================================================================
+
+PURPOSE
+Compact archival evidence package for E6 classical hardware baselines and
+the frozen four-model comparison.
+
+INCLUDED
+- Frozen E6 protocols and audit records.
+- Feature-engineering and materialization metadata.
+- Phase-A run metadata and validation-selected thresholds.
+- Phase-C held-out test result JSONs.
+- RF-vs-XGB paired bootstrap evidence.
+- Four-model paired PR-AUC comparison.
+- Deep-model split-level PR-AUC evidence required by that comparison.
+- Reproducibility Python scripts.
+- Frozen execution log.
+- E6 final evidence freeze.
+- E6 thesis-ready content.
+
+INTENTIONALLY EXCLUDED
+- Multi-GB .f32 materialized feature matrices.
+- .npy feature/label/index/probability arrays.
+- RF/XGBoost serialized model .pkl files.
+- phaseC_cache/X.npy.
+- Python __pycache__ files.
+- Superseded implementation copies.
+
+RATIONALE
+The excluded binary payloads are extremely large intermediate/reconstructable
+artifacts. Their provenance and experiment identity are preserved by the
+included frozen manifests, metadata, protocols, execution records and hashes.
+
+AUTHORITATIVE FINAL E6 JSON SHA-256
+7d55eaec0638d953040bfe10bc5473dcc987da54f9dce0353c857533cf55050c

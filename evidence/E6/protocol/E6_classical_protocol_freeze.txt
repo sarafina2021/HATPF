@@ -1,0 +1,157 @@
+E6 CLASSICAL BASELINE PROTOCOL FREEZE
+
+Status
+------
+FROZEN BEFORE RF/XGBOOST TRAINING
+
+Corrected Backblaze NPZ
+-----------------------
+/home/ndennis/hatpf_rebuild_2016/rebuild_outputs/sequences_official_2016.npz
+
+SHA256
+------
+449cf14167128fd53b6941320360cd9ac2a69f1dc7e23e17c2ea46e4a7e18454
+
+Window
+------
+14 days
+
+Prediction horizon
+------------------
+7 days
+
+Raw SMART variables
+-------------------
+23
+
+Temporal statistics per variable
+--------------------------------
+7
+
+Statistics
+----------
+1. last
+2. mean
+3. population standard deviation (ddof=0)
+4. minimum
+5. maximum
+6. last minus first
+7. OLS slope over t=0,...,13 with intercept
+
+Total engineered features
+-------------------------
+161
+
+Missing values
+--------------
+Training-partition-only median imputation.
+One median per raw SMART variable.
+Imputation occurs before temporal-statistic construction.
+Validation/test data do not fit imputation values.
+
+Feature scaling
+---------------
+NONE
+
+Random Forest
+-------------
+n_estimators = 500
+class_weight = balanced_subsample
+criterion = gini
+max_depth = None
+min_samples_split = 2
+min_samples_leaf = 1
+max_features = sqrt
+bootstrap = True
+max_samples = None
+random_state = 42
+n_jobs = -1
+
+RF hyperparameter tuning
+------------------------
+NO
+
+XGBoost
+-------
+objective = binary:logistic
+n_estimators = 500
+learning_rate = 0.3
+max_depth = 6
+min_child_weight = 1
+gamma = 0
+subsample = 1
+colsample_bytree = 1
+reg_alpha = 0
+reg_lambda = 1
+scale_pos_weight = train negatives / train positives
+tree_method = hist
+device = cuda
+eval_metric = aucpr
+random_state = 42
+
+XGBoost early stopping
+----------------------
+NO
+
+XGBoost hyperparameter tuning
+-----------------------------
+NO
+
+Splits
+------
+Exact E5 drive-level split seeds 100-109.
+No split regeneration.
+
+Training population
+-------------------
+ALL eligible training sequences.
+
+Resource-driven sequence subsampling
+------------------------------------
+PROHIBITED
+
+Validation threshold
+--------------------
+Max validation F1 over thresholds 0.05 to 0.95,
+181 equally spaced values, step 0.005.
+
+Primary metric
+--------------
+PR-AUC
+
+Aggregation
+-----------
+One classical model result per method per split.
+Report mean +/- sample SD across the ten splits.
+
+Deep comparator
+---------------
+For each split, the E5 specialized-LSTM mean across
+model seeds 42-46.
+
+Temporal-modelling claim rule
+-----------------------------
+A strong LSTM temporal-modelling superiority claim is retained only if:
+
+1. LSTM mean PR-AUC > RF mean PR-AUC;
+2. LSTM mean PR-AUC > XGBoost mean PR-AUC;
+3. paired LSTM-RF difference is positive with Holm-adjusted
+   exact Wilcoxon p < 0.05;
+4. paired LSTM-XGBoost difference is positive with Holm-adjusted
+   exact Wilcoxon p < 0.05.
+
+Otherwise the claim is narrowed to model-family /
+representation-specific performance rather than a general
+temporal-modelling advantage.
+
+No RF training performed at freeze
+----------------------------------
+YES
+
+No XGBoost training performed at freeze
+---------------------------------------
+YES
+
+No test inference performed at freeze
+-------------------------------------
+YES

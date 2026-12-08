@@ -1,0 +1,134 @@
+{
+  "architecture": "transformer",
+  "config_id": "TR_10",
+  "seed": 43,
+  "epochs_requested": 20,
+  "epochs_completed": 12,
+  "best_epoch": 7,
+  "best_val_pr_auc": 0.05283344833617703,
+  "restored_val_pr_auc": 0.05283344833617703,
+  "selected_val_threshold": 0.95,
+  "selected_val_f1": 0.05081196780047462,
+  "parameter_count": 51713,
+  "training_proxy_sequences": 323493,
+  "training_proxy_positives": 6343,
+  "training_proxy_negatives": 317150,
+  "validation_sequences": 3481480,
+  "validation_positives": 1375,
+  "validation_negatives": 3480105,
+  "pos_weight": 50.0,
+  "test_access_during_tuning": false,
+  "test_loader_constructed": false,
+  "elapsed_seconds": 935.3517985343933,
+  "max_gpu_memory_gib": 0.045578956604003906,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9760076423187399,
+      "val_pr_auc": 0.016137359392458764,
+      "learning_rate": 0.0005,
+      "validation_seconds": 61.328567028045654,
+      "epoch_seconds": 72.62851691246033,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9370083434324915,
+      "val_pr_auc": 0.024386728191949328,
+      "learning_rate": 0.0005,
+      "validation_seconds": 61.26778221130371,
+      "epoch_seconds": 72.36301946640015,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.92324513228821,
+      "val_pr_auc": 0.03466033295081398,
+      "learning_rate": 0.0005,
+      "validation_seconds": 57.13433909416199,
+      "epoch_seconds": 67.06694388389587,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9124053517286447,
+      "val_pr_auc": 0.04727995268109301,
+      "learning_rate": 0.0005,
+      "validation_seconds": 45.00473618507385,
+      "epoch_seconds": 55.726829290390015,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9078501414348813,
+      "val_pr_auc": 0.04275872387229885,
+      "learning_rate": 0.0005,
+      "validation_seconds": 50.05929255485535,
+      "epoch_seconds": 55.82191824913025,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9056866177657844,
+      "val_pr_auc": 0.04858825702241269,
+      "learning_rate": 0.0005,
+      "validation_seconds": 63.067578077316284,
+      "epoch_seconds": 73.97002410888672,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.8937401878603933,
+      "val_pr_auc": 0.05283344833617703,
+      "learning_rate": 0.0005,
+      "validation_seconds": 63.23627209663391,
+      "epoch_seconds": 74.49428200721741,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8860123875473588,
+      "val_pr_auc": 0.046242754134395485,
+      "learning_rate": 0.0005,
+      "validation_seconds": 61.96519422531128,
+      "epoch_seconds": 73.14875745773315,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.8803760023267165,
+      "val_pr_auc": 0.04229477342361014,
+      "learning_rate": 0.0005,
+      "validation_seconds": 60.483755111694336,
+      "epoch_seconds": 71.78510189056396,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.8733720758122951,
+      "val_pr_auc": 0.04480413617789843,
+      "learning_rate": 0.00025,
+      "validation_seconds": 60.71430563926697,
+      "epoch_seconds": 71.4678430557251,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8530085172824569,
+      "val_pr_auc": 0.05039788285833003,
+      "learning_rate": 0.00025,
+      "validation_seconds": 62.560330390930176,
+      "epoch_seconds": 73.48721981048584,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.8432695866546842,
+      "val_pr_auc": 0.04939525300429853,
+      "learning_rate": 0.00025,
+      "validation_seconds": 62.763723611831665,
+      "epoch_seconds": 73.19101762771606,
+      "checkpoint_improved": false
+    }
+  ]
+}

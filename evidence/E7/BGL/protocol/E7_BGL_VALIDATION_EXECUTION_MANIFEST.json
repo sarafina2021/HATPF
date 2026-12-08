@@ -1,0 +1,138 @@
+{
+  "device_assignment": {
+    "hardware": "two NVIDIA GeForce RTX 4090 GPUs; device assignment fixed before performance observation",
+    "lstm": "cuda:0",
+    "transformer": "cuda:1"
+  },
+  "execution_policy": {
+    "architecture_specific_preprocessing": false,
+    "checkpoint_overwrite_permitted": false,
+    "metric_based_branching": false,
+    "rerun_after_observing_validation_metric": false,
+    "result_overwrite_permitted": false,
+    "run_order_fixed": true,
+    "test_access_permitted": false,
+    "test_metric_computation_permitted": false
+  },
+  "executor": {
+    "path": "E7_BGL/code/e7_bgl_train_executor.py",
+    "permissions": "0444",
+    "sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb"
+  },
+  "experiment": "E7",
+  "gate": "E7-D2-C",
+  "paired_design": {
+    "models": [
+      "lstm",
+      "transformer"
+    ],
+    "runs_per_model": 5,
+    "same_seed_pairing": true,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "total_runs": 10
+  },
+  "purpose": "Precommit the complete five-seed paired LSTM/Transformer validation-training execution before observing any validation performance.",
+  "runs": [
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 42 --device cuda:0",
+      "device": "cuda:0",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "lstm",
+      "order": 1,
+      "seed": 42
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 42 --device cuda:1",
+      "device": "cuda:1",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "transformer",
+      "order": 2,
+      "seed": 42
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 43 --device cuda:0",
+      "device": "cuda:0",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "lstm",
+      "order": 3,
+      "seed": 43
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 43 --device cuda:1",
+      "device": "cuda:1",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "transformer",
+      "order": 4,
+      "seed": 43
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 44 --device cuda:0",
+      "device": "cuda:0",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "lstm",
+      "order": 5,
+      "seed": 44
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 44 --device cuda:1",
+      "device": "cuda:1",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "transformer",
+      "order": 6,
+      "seed": 44
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 45 --device cuda:0",
+      "device": "cuda:0",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "lstm",
+      "order": 7,
+      "seed": 45
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 45 --device cuda:1",
+      "device": "cuda:1",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "transformer",
+      "order": 8,
+      "seed": 45
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model lstm --seed 46 --device cuda:0",
+      "device": "cuda:0",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "lstm",
+      "order": 9,
+      "seed": 46
+    },
+    {
+      "command": "python E7_BGL/code/e7_bgl_train_executor.py --run --model transformer --seed 46 --device cuda:1",
+      "device": "cuda:1",
+      "executor_sha256": "30a56978a9a0b5c77fcb2b362a0ebc7a7af3535756da9a9d26f326392d6273cb",
+      "input_sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578",
+      "model": "transformer",
+      "order": 10,
+      "seed": 46
+    }
+  ],
+  "shared_input": {
+    "path": "E7_BGL/materialized/E7_BGL_shared_sequences.npz",
+    "sha256": "27a43fa74249e281af591002cb2cf50e75bcc46a6d8b006b2a10f0827e633578"
+  },
+  "status": "FROZEN_PRE_VALIDATION_TRAINING"
+}

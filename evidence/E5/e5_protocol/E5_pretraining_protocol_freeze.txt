@@ -1,0 +1,76 @@
+E5 PRE-TRAINING PROTOCOL FREEZE
+===============================
+
+STATUS
+------
+Model training started: NO
+Test performance observed: NO
+Run manifest frozen: YES
+
+EXPERIMENT SIZE
+---------------
+Drive-level split seeds: 100-109 (10)
+Model seeds per split: 42-46 (5)
+Architectures: 2
+Total planned runs: 100
+
+E3-SELECTED CONFIGURATIONS
+--------------------------
+Specialized hardware model: LSTM_03
+Homogeneous control: TR_12
+
+CHECKPOINT SELECTION
+--------------------
+E4 frozen trailing-3 partial validation PR-AUC rule.
+Checkpoint improvement requires:
+    S_e > best_S + 1e-6
+Ties retain the earlier checkpoint.
+Early stopping uses the same smoothed score.
+Patience = 5.
+
+SCHEDULER
+---------
+ReduceLROnPlateau
+mode = max
+factor = 0.5
+patience = 2
+monitor = raw validation PR-AUC
+
+CLASS WEIGHTING
+---------------
+For each split:
+    pos_weight =
+    N_negative_training_sequences /
+    N_positive_training_sequences
+
+The same split-specific value is used for both architectures.
+
+THRESHOLD
+---------
+After restoring the selected checkpoint:
+validation-only F1 maximization over
+0.05 to 0.95 inclusive in 0.005 increments.
+
+TEST POLICY
+-----------
+Test predictions are permitted only after:
+1. training is complete for that run,
+2. the selected checkpoint is restored,
+3. the validation-derived threshold is frozen.
+
+Test data never selects:
+- architecture,
+- configuration,
+- preprocessing,
+- checkpoint,
+- threshold,
+- optimizer/scheduler,
+- rerun eligibility.
+
+100-RUN MANIFEST SHA256
+-----------------------
+596ecb4bfb0f839957eece208b657b0d20ab973f60bc49a962c9d2a771e3ad00
+
+PROTOCOL JSON SHA256
+--------------------
+1b3e9a12ba09ad78484c5a871189000c0b96b41051a91b6243faafd60b398fc8

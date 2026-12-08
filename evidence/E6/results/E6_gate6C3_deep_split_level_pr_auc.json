@@ -1,0 +1,263 @@
+{
+  "architectures": [
+    "lstm",
+    "transformer"
+  ],
+  "classical_comparison_performed": false,
+  "cross_split_descriptive_summary": {
+    "lstm": {
+      "max_split_mean": 0.09478256192020587,
+      "mean_pr_auc": 0.07633950415952415,
+      "min_split_mean": 0.05955659080242213,
+      "n_splits": 10,
+      "sd_across_splits": 0.010464256258259582
+    },
+    "transformer": {
+      "max_split_mean": 0.07192295349624193,
+      "mean_pr_auc": 0.05715918544317341,
+      "min_split_mean": 0.03810060705605332,
+      "n_splits": 10,
+      "sd_across_splits": 0.01055482284451747
+    }
+  },
+  "gate": "E6_GATE_6C3",
+  "metric_recomputed_from_predictions": false,
+  "model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "n_authoritative_runs": 100,
+  "prediction_performed": false,
+  "replication_unit": "frozen drive-level split",
+  "source_directory": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_test_evaluation/runs",
+  "source_type": "authoritative E5 held-out test_result.json",
+  "split_rows": [
+    {
+      "lstm_model_seed_values": [
+        0.09155950259609562,
+        0.08361941485732827,
+        0.08628615719981034,
+        0.09268858030471369,
+        0.08844000908586083
+      ],
+      "lstm_split_mean_pr_auc": 0.08851873280876174,
+      "lstm_within_split_sd": 0.0037292028874321677,
+      "split_seed": 100,
+      "transformer_model_seed_values": [
+        0.061324685554267566,
+        0.054529590082172674,
+        0.05054987276452194,
+        0.04238447219512872,
+        0.05201628127475243
+      ],
+      "transformer_split_mean_pr_auc": 0.052160980374168664,
+      "transformer_within_split_sd": 0.006851651667858829
+    },
+    {
+      "lstm_model_seed_values": [
+        0.06837361479358366,
+        0.06485529624269983,
+        0.07361332271808702,
+        0.07004399471922246,
+        0.07578922924932924
+      ],
+      "lstm_split_mean_pr_auc": 0.07053509154458444,
+      "lstm_within_split_sd": 0.004308558421509799,
+      "split_seed": 101,
+      "transformer_model_seed_values": [
+        0.035958892561751915,
+        0.04954064699032651,
+        0.05076865477066338,
+        0.05356570654630522,
+        0.05015018523496714
+      ],
+      "transformer_split_mean_pr_auc": 0.04799681722080283,
+      "transformer_within_split_sd": 0.006903398546752009
+    },
+    {
+      "lstm_model_seed_values": [
+        0.08089287217378194,
+        0.07421466106909194,
+        0.08390936576536889,
+        0.08061120233060722,
+        0.08008529127329694
+      ],
+      "lstm_split_mean_pr_auc": 0.0799426785224294,
+      "lstm_within_split_sd": 0.0035325246666838258,
+      "split_seed": 102,
+      "transformer_model_seed_values": [
+        0.06558886140516876,
+        0.06831323351232396,
+        0.06314217848410954,
+        0.07026693548230949,
+        0.0727985122548412
+      ],
+      "transformer_split_mean_pr_auc": 0.06802194422775058,
+      "transformer_within_split_sd": 0.0037971187442629763
+    },
+    {
+      "lstm_model_seed_values": [
+        0.0771503000888365,
+        0.06540828444400432,
+        0.06016255943426535,
+        0.07350239862205642,
+        0.05805985482052103
+      ],
+      "lstm_split_mean_pr_auc": 0.06685667948193671,
+      "lstm_within_split_sd": 0.0082827746499947,
+      "split_seed": 103,
+      "transformer_model_seed_values": [
+        0.06918173721904979,
+        0.07936450964014276,
+        0.07191942961048485,
+        0.07793206334133257,
+        0.06121702767019973
+      ],
+      "transformer_split_mean_pr_auc": 0.07192295349624193,
+      "transformer_within_split_sd": 0.007307826042367607
+    },
+    {
+      "lstm_model_seed_values": [
+        0.07080097750727357,
+        0.06733333392235971,
+        0.0690844076739478,
+        0.0630910605158747,
+        0.07181609623032657
+      ],
+      "lstm_split_mean_pr_auc": 0.06842517516995647,
+      "lstm_within_split_sd": 0.0034359229593671466,
+      "split_seed": 104,
+      "transformer_model_seed_values": [
+        0.04427161242065059,
+        0.06699077761127722,
+        0.04657483598372904,
+        0.02154378393498314,
+        0.061932970792050894
+      ],
+      "transformer_split_mean_pr_auc": 0.04826279614853818,
+      "transformer_within_split_sd": 0.017820601387079197
+    },
+    {
+      "lstm_model_seed_values": [
+        0.07241334049692175,
+        0.08379196762007585,
+        0.0767003073049007,
+        0.0832520557738839,
+        0.07736879211221846
+      ],
+      "lstm_split_mean_pr_auc": 0.07870529266160013,
+      "lstm_within_split_sd": 0.004794324221777404,
+      "split_seed": 105,
+      "transformer_model_seed_values": [
+        0.05816274636965726,
+        0.07403332755407137,
+        0.048539623275643956,
+        0.07057133528666473,
+        0.07150534519121968
+      ],
+      "transformer_split_mean_pr_auc": 0.0645624755354514,
+      "transformer_within_split_sd": 0.010859272540788242
+    },
+    {
+      "lstm_model_seed_values": [
+        0.09368038882606819,
+        0.09289486410024951,
+        0.08867901988357674,
+        0.10717051652064082,
+        0.09148802027049407
+      ],
+      "lstm_split_mean_pr_auc": 0.09478256192020587,
+      "lstm_within_split_sd": 0.007182388840872008,
+      "split_seed": 106,
+      "transformer_model_seed_values": [
+        0.054220045673741064,
+        0.06897672887742624,
+        0.050072240278501115,
+        0.05716076896936682,
+        0.061466980812123054
+      ],
+      "transformer_split_mean_pr_auc": 0.05837935292223166,
+      "transformer_within_split_sd": 0.007239315009642236
+    },
+    {
+      "lstm_model_seed_values": [
+        0.060397905361736434,
+        0.07989671925488462,
+        0.09397481368339992,
+        0.07825979228477442,
+        0.08537402809693274
+      ],
+      "lstm_split_mean_pr_auc": 0.07958065173634563,
+      "lstm_within_split_sd": 0.012354932564092551,
+      "split_seed": 107,
+      "transformer_model_seed_values": [
+        0.07096525416550255,
+        0.06697679357431643,
+        0.04402311283044035,
+        0.07838537363380575,
+        0.06386194793382552
+      ],
+      "transformer_split_mean_pr_auc": 0.06484249642757814,
+      "transformer_within_split_sd": 0.012843881017474999
+    },
+    {
+      "lstm_model_seed_values": [
+        0.08633543995166489,
+        0.07537444276489871,
+        0.0777083348311365,
+        0.06858204733274795,
+        0.07445766985454706
+      ],
+      "lstm_split_mean_pr_auc": 0.07649158694699902,
+      "lstm_within_split_sd": 0.006448402208357471,
+      "split_seed": 108,
+      "transformer_model_seed_values": [
+        0.051481917755058136,
+        0.06719260757437055,
+        0.062112901348961205,
+        0.05165373879228938,
+        0.054265989643907386
+      ],
+      "transformer_split_mean_pr_auc": 0.05734143102291733,
+      "transformer_within_split_sd": 0.006999190789700427
+    },
+    {
+      "lstm_model_seed_values": [
+        0.06015838321373069,
+        0.06133729922019695,
+        0.058982159879095206,
+        0.059240045057934274,
+        0.058065066641153504
+      ],
+      "lstm_split_mean_pr_auc": 0.05955659080242213,
+      "lstm_within_split_sd": 0.0012437737930506437,
+      "split_seed": 109,
+      "transformer_model_seed_values": [
+        0.037502134096155486,
+        0.03579683436436567,
+        0.039656995873358684,
+        0.03574951316984559,
+        0.04179755777654118
+      ],
+      "transformer_split_mean_pr_auc": 0.03810060705605332,
+      "transformer_within_split_sd": 0.0026116552098624578
+    }
+  ],
+  "split_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "status": "DEEP_SPLIT_LEVEL_SERIES_CONSTRUCTED",
+  "within_split_aggregation": "arithmetic mean of PR-AUC across model seeds 42-46 within each frozen drive-level split"
+}

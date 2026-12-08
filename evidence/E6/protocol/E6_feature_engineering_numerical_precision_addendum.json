@@ -1,0 +1,73 @@
+{
+  "gate": "E6_Gate_1D-R",
+  "status": "PASS",
+  "purpose": "Resolve the apparently large absolute scalar/vectorized difference reported by the original Gate 1D validation.",
+  "original_gate_1d_artifacts": {
+    "E6_feature_engineering_validation.csv": "c7f31c0283c26c4de3720b8fd5ba37a4ecd3b9f440e165a214dab0a440fad45a",
+    "E6_feature_engineering_validation.json": "aa7b057be3e77aa3e4275e6737bddb1adc5396953062266916b5c5d160d56f63",
+    "E6_feature_engineering_freeze.txt": "01f1112dee7019bfb81de13d7f2cbdded99f613cceef8e98469856ca06ba10ad"
+  },
+  "maximum_absolute_discrepancy": {
+    "raw_smart_feature": "smart_240_raw",
+    "statistic": "mean",
+    "scalar_float64": 145621479737636.56,
+    "production_float32": 145621486927872.0,
+    "absolute_error": 7190235.4375,
+    "relative_error": 4.937620089051773e-08
+  },
+  "maximum_relative_discrepancy": {
+    "raw_smart_feature": "smart_1_raw",
+    "statistic": "std",
+    "scalar_float64": 33756.20119840114,
+    "production_float32": 33756.203125,
+    "absolute_error": 0.0019265988594270311,
+    "relative_error": 5.707392393188734e-08
+  },
+  "global_float32_comparison": {
+    "maximum_absolute_error": 7190235.4375,
+    "maximum_relative_error": 5.707392393188734e-08,
+    "mean_absolute_error": 2129.2402815853525,
+    "mean_relative_error": 1.3564419816613388e-09,
+    "relative_error_p99": 3.324254490026e-08,
+    "relative_error_p999": 4.9434521862141926e-08
+  },
+  "float64_formula_comparison": {
+    "maximum_absolute_error": 0.015625,
+    "maximum_relative_error": 4.128886125966645e-16,
+    "formula_equivalence": "PASS"
+  },
+  "chunk_equivalence": {
+    "chunk_sizes": [
+      1,
+      7,
+      31,
+      257,
+      1024
+    ],
+    "bitwise_identical": true,
+    "maximum_difference": 0.0
+  },
+  "synthetic_slope_validation": {
+    "expected": [
+      0.0,
+      2.0,
+      -4.0,
+      1.0
+    ],
+    "observed": [
+      0.0,
+      2.0,
+      -4.0,
+      1.0
+    ],
+    "status": "PASS"
+  },
+  "interpretation": "The large absolute discrepancy is attributable to casting very large SMART-derived values to the prospectively frozen float32 representation. Independent scalar and vectorized float64 calculations agree to approximately machine precision. There is no evidence of a feature-formula discrepancy.",
+  "protocol_change_required": false,
+  "feature_formula_change_required": false,
+  "dtype_change_required": false,
+  "rf_training_performed": false,
+  "xgboost_training_performed": false,
+  "validation_performance_inspected": false,
+  "test_inference_performed": false
+}

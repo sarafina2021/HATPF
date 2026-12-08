@@ -1,0 +1,128 @@
+{
+  "run_id": "E5_S109_T44_TR_12",
+  "mode": "production",
+  "reportable": true,
+  "architecture": "transformer",
+  "config_id": "TR_12",
+  "split_seed": 109,
+  "model_seed": 44,
+  "train_sequences_used": 16281519,
+  "validation_sequences_used": 3499047,
+  "epochs_requested": 20,
+  "epochs_completed": 10,
+  "selected_epoch": 5,
+  "best_trailing3_score": 0.05460011626520541,
+  "raw_val_pr_auc_at_selected_epoch": 0.05753078118899703,
+  "restored_val_pr_auc": 0.05753078118899703,
+  "validation_threshold": 0.95,
+  "validation_metrics": {
+    "pr_auc": 0.05753078118899703,
+    "roc_auc": 0.8373977144400928,
+    "accuracy": 0.9994521365388919,
+    "precision": 0.17753623188405798,
+    "recall": 0.10629067245119306,
+    "f1": 0.13297150610583447,
+    "brier": 0.001963004469871521
+  },
+  "pos_weight": 2580.4997621690186,
+  "parameter_count": 68673,
+  "trainval_seconds": 3190.656359434128,
+  "peak_gpu_memory_gib": 0.04569578170776367,
+  "checkpoint_file": "/home/ndennis/FLCODES/anchor-1/E5_corrected_backblaze/e5_training/runs/E5_S109_T44_TR_12/selected_checkpoint.pt",
+  "checkpoint_sha256": "3d398d518980d36aacd48687e6717e08e543e7e6bd9a5d3066320c1bbb028aa7",
+  "test_loader_constructed": false,
+  "test_predictions_computed": false,
+  "test_metrics_computed": false,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.564317214531456,
+      "raw_val_pr_auc": 0.04667729878987871,
+      "trailing3_score": 0.04667729878987871,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 336.35226035118103
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.3125283689958223,
+      "raw_val_pr_auc": 0.04937606766342649,
+      "trailing3_score": 0.0480266832266526,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 346.7097396850586
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.307808573564181,
+      "raw_val_pr_auc": 0.052320909977434854,
+      "trailing3_score": 0.04945809214358002,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 347.1778428554535
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.3386458803687016,
+      "raw_val_pr_auc": 0.05394865762918432,
+      "trailing3_score": 0.05188187842334855,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 309.62767934799194
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.389848201016461,
+      "raw_val_pr_auc": 0.05753078118899703,
+      "trailing3_score": 0.05460011626520541,
+      "checkpoint_improved": true,
+      "learning_rate": 0.001,
+      "epoch_seconds": 302.51876974105835
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.4527229577786267,
+      "raw_val_pr_auc": 0.041886477581361346,
+      "trailing3_score": 0.0511219721331809,
+      "checkpoint_improved": false,
+      "learning_rate": 0.001,
+      "epoch_seconds": 299.3054826259613
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.461365377752824,
+      "raw_val_pr_auc": 0.0362782552387656,
+      "trailing3_score": 0.04523183800304132,
+      "checkpoint_improved": false,
+      "learning_rate": 0.001,
+      "epoch_seconds": 303.6476204395294
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.527387910386102,
+      "raw_val_pr_auc": 0.029732000672138152,
+      "trailing3_score": 0.03596557783075504,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 300.9192898273468
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.5193724762449694,
+      "raw_val_pr_auc": 0.03546739814672462,
+      "trailing3_score": 0.03382588468587613,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 303.3145089149475
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.58740539950173,
+      "raw_val_pr_auc": 0.03117008549901533,
+      "trailing3_score": 0.032123161439292704,
+      "checkpoint_improved": false,
+      "learning_rate": 0.0005,
+      "epoch_seconds": 301.8683342933655
+    }
+  ]
+}

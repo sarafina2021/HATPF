@@ -1,0 +1,51 @@
+E5 PRE-TEST FREEZE
+==================
+
+Status: PASS
+
+Production train/validation runs: 100 / 100
+LSTM runs: 50
+Transformer runs: 50
+
+Split seeds:
+100,101,102,103,104,105,106,107,108,109
+
+Model seeds:
+42,43,44,45,46
+
+Selected configurations:
+LSTM = LSTM_03
+Transformer = TR_12
+
+Checkpoint selection:
+Frozen E4 trailing 3-epoch mean validation PR-AUC rule.
+
+Threshold selection:
+Validation-only F1 grid, 0.05 to 0.95 inclusive, step 0.005.
+
+Test access before this freeze:
+Test loader constructed = NO
+Test predictions computed = NO
+Test metrics computed = NO
+
+Frozen manifest SHA256:
+596ecb4bfb0f839957eece208b657b0d20ab973f60bc49a962c9d2a771e3ad00
+
+Frozen production harness SHA256:
+8f32478fcb94ede913fb761329572e7e308fe1cc26c0949570f327cb8ad1eec2
+
+Frozen launcher SHA256:
+1ca0a61a19378f74013419b4f8d838003134b680a5f304e30c5b458630b4ee30
+
+Pre-test run audit SHA256:
+54a53339dfd006a096757449dbdbe828ae33f156b5343f2a23227a13a61fc946
+
+Pre-test inventory SHA256:
+3c17a4b9207d6d16e5d479460e8f2bd54fdbbd752ba40d3b8883f9321a4f60cf
+
+TEST SET STATUS:
+LOCKED AT TIME OF THIS FREEZE.
+
+No test result was used to select configuration, checkpoint,
+threshold, preprocessing, split, training seed, rerun eligibility,
+or any other modelling decision.

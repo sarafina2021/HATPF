@@ -1,0 +1,60 @@
+{
+  "gate": "E6_Gate_1E-B",
+  "status": "PASS",
+  "purpose": "Benchmark exact chunked disk-backed materialization without model fitting or metric inspection.",
+  "sample_seed": 20260915,
+  "sample_rows": 250000,
+  "split_used_for_benchmark": 100,
+  "output_dtype": "float32",
+  "feature_width": 161,
+  "reference_seconds": 1.512003661133349,
+  "chunk_benchmarks": [
+    {
+      "chunk_size": 4096,
+      "sample_rows": 250000,
+      "elapsed_seconds": 18.28139567002654,
+      "rows_per_second": 13675.104708219307,
+      "bitwise_equal_to_reference": true,
+      "max_abs_difference": 0.0,
+      "sample_file_bytes": 161000000,
+      "projected_full_matrix_seconds": 1700.1330151443801,
+      "projected_full_matrix_minutes": 28.335550252406335,
+      "projected_full_matrix_gib": 13.94439122453332
+    },
+    {
+      "chunk_size": 16384,
+      "sample_rows": 250000,
+      "elapsed_seconds": 18.106120663229376,
+      "rows_per_second": 13807.485581807143,
+      "bitwise_equal_to_reference": true,
+      "max_abs_difference": 0.0,
+      "sample_file_bytes": 161000000,
+      "projected_full_matrix_seconds": 1683.8327921655575,
+      "projected_full_matrix_minutes": 28.063879869425957,
+      "projected_full_matrix_gib": 13.94439122453332
+    },
+    {
+      "chunk_size": 65536,
+      "sample_rows": 250000,
+      "elapsed_seconds": 18.270149135030806,
+      "rows_per_second": 13683.522676925235,
+      "bitwise_equal_to_reference": true,
+      "max_abs_difference": 0.0,
+      "sample_file_bytes": 161000000,
+      "projected_full_matrix_seconds": 1699.0871100178053,
+      "projected_full_matrix_minutes": 28.318118500296755,
+      "projected_full_matrix_gib": 13.94439122453332
+    }
+  ],
+  "selected_chunk_size": 16384,
+  "selection_basis": "highest observed rows/second among configurations that are bitwise identical to the validated reference",
+  "projected_full_matrix_gib": 13.94439122453332,
+  "disk_free_gib": 739.4483108520508,
+  "peak_process_rss_gib": 56.622589111328125,
+  "scientific_changes": false,
+  "sequence_subsampling_for_final_training": false,
+  "rf_training_performed": false,
+  "xgboost_training_performed": false,
+  "validation_performance_inspected": false,
+  "test_inference_performed": false
+}

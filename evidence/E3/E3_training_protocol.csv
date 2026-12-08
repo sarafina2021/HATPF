@@ -1,0 +1,22 @@
+parameter,value
+config_sampling_seed,2026
+configs_per_architecture,12
+model_seeds,42;43;44
+training_proxy,all positives + 1:50 sampled negatives
+proxy_positive_count,6343
+proxy_negative_count,317150
+loss,BCEWithLogitsLoss
+pos_weight_formula,proxy_negatives/proxy_positives
+pos_weight,50.0
+pos_weight_multiplier_search,none
+optimizer,AdamW
+epoch_cap,20
+early_stop_patience,5
+scheduler,ReduceLROnPlateau
+scheduler_factor,0.5
+scheduler_patience,2
+gradient_clip_norm,1.0
+checkpoint_selection,validation_pr_auc
+operating_threshold_selection,validation_f1
+validation_distribution,full natural prevalence
+test_during_tuning,forbidden

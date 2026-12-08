@@ -1,0 +1,355 @@
+{
+  "gate": "E6_GATE_5B_PHASEC_SCALEOUT_PLAN",
+  "status": "DRY_RUN_ONLY_NO_EXECUTION",
+  "split_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "model_order_per_split": [
+    "rf",
+    "xgb"
+  ],
+  "materializer_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+  "materializer_sha256": "e4fdba98cef0e12055a345adeb70df03db4a972d6a1b775bbae86842ac62143b",
+  "evaluator_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+  "evaluator_sha256": "ca7966731959631f00e246ca6b8bb7238ced88a4332542b5a4356c9600844165",
+  "phaseB_freeze_file": "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_phaseB_global_test_unlock_freeze.json",
+  "phaseB_freeze_sha256": "e68139d21bd7cbc4e84883491165c1bcc305e82c4a78be8078ac7b3cf1d9c494",
+  "execution_order": "ascending_seed_then_rf_then_xgb",
+  "failure_policy": "stop_immediately_on_any_nonzero_exit;never_delete_or_overwrite_existing_outputs;never_metric_driven_rerun",
+  "large_test_features_retained": true,
+  "scientific_protocol_changed": false,
+  "commands": [
+    {
+      "step": "materialize_test",
+      "seed": 101,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "101"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 101,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "101",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 101,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "101",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 102,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "102"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 102,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "102",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 102,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "102",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 103,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "103"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 103,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "103",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 103,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "103",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 104,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "104"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 104,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "104",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 104,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "104",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 105,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "105"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 105,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "105",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 105,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "105",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 106,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "106"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 106,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "106",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 106,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "106",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 107,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "107"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 107,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "107",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 107,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "107",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 108,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "108"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 108,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "108",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 108,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "108",
+        "--model",
+        "xgb"
+      ]
+    },
+    {
+      "step": "materialize_test",
+      "seed": 109,
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/materialize_e6_phaseC_test.py",
+        "--seed",
+        "109"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 109,
+      "model": "rf",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "109",
+        "--model",
+        "rf"
+      ]
+    },
+    {
+      "step": "evaluate",
+      "seed": 109,
+      "model": "xgb",
+      "command": [
+        "/home/ndennis/miniconda3/bin/python",
+        "/home/ndennis/FLCODES/anchor-1/E6_classical_baselines/evaluate_e6_phaseC_test.py",
+        "--seed",
+        "109",
+        "--model",
+        "xgb"
+      ]
+    }
+  ]
+}

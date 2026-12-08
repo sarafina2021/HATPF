@@ -1,0 +1,89 @@
+{
+  "architecture": "lstm",
+  "config_id": "LSTM_08",
+  "seed": 43,
+  "epochs_requested": 20,
+  "epochs_completed": 7,
+  "best_epoch": 2,
+  "best_val_pr_auc": 0.059922845608153835,
+  "restored_val_pr_auc": 0.059922845608153835,
+  "selected_val_threshold": 0.95,
+  "selected_val_f1": 0.048580283105787755,
+  "parameter_count": 210817,
+  "training_proxy_sequences": 323493,
+  "training_proxy_positives": 6343,
+  "training_proxy_negatives": 317150,
+  "validation_sequences": 3481480,
+  "validation_positives": 1375,
+  "validation_negatives": 3480105,
+  "pos_weight": 50.0,
+  "test_access_during_tuning": false,
+  "test_loader_constructed": false,
+  "elapsed_seconds": 578.048978805542,
+  "max_gpu_memory_gib": 0.19159221649169922,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9794111484472925,
+      "val_pr_auc": 0.05901279152780494,
+      "learning_rate": 0.0003,
+      "validation_seconds": 44.38021683692932,
+      "epoch_seconds": 55.65020513534546,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9369274467800199,
+      "val_pr_auc": 0.059922845608153835,
+      "learning_rate": 0.0003,
+      "validation_seconds": 53.16940879821777,
+      "epoch_seconds": 58.3511917591095,
+      "checkpoint_improved": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9205667781877298,
+      "val_pr_auc": 0.05776878516798065,
+      "learning_rate": 0.0003,
+      "validation_seconds": 61.03565859794617,
+      "epoch_seconds": 71.86201906204224,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9154902645235078,
+      "val_pr_auc": 0.05550828968339844,
+      "learning_rate": 0.0003,
+      "validation_seconds": 60.62008595466614,
+      "epoch_seconds": 71.37037873268127,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9071546485583214,
+      "val_pr_auc": 0.055590613635631586,
+      "learning_rate": 0.00015,
+      "validation_seconds": 64.08380675315857,
+      "epoch_seconds": 75.32233190536499,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8948326584846135,
+      "val_pr_auc": 0.057028609618200984,
+      "learning_rate": 0.00015,
+      "validation_seconds": 63.81685709953308,
+      "epoch_seconds": 73.79231429100037,
+      "checkpoint_improved": false
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.89246458146255,
+      "val_pr_auc": 0.05813770806262968,
+      "learning_rate": 0.00015,
+      "validation_seconds": 59.703885555267334,
+      "epoch_seconds": 70.51794600486755,
+      "checkpoint_improved": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+metric,value
+proxy_sampling_seed,42.0
+negative_to_positive_ratio,50.0
+training_population_sequences,16290424.0
+training_population_positives,6343.0
+training_population_negatives,16284081.0
+proxy_total_sequences,323493.0
+proxy_positive_sequences,6343.0
+proxy_negative_sequences,317150.0
+proxy_positive_rate,0.0196078431372549
+proxy_unique_drives,53704.0
+positive_proxy_unique_drives,918.0
+negative_proxy_unique_drives,53547.0
+validation_indices_in_proxy,0.0
+test_indices_in_proxy,0.0

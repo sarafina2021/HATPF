@@ -1,0 +1,68 @@
+{
+  "authoritative_parent_hashes": {
+    "bgl_analysis_protocol": "ba12fd218bd09ff74e390b9614e74543289a33ed07b660684bbe226872dd3ce9",
+    "bgl_statistical_result": "bcc84d6d68220807f02be093b70e832a10c02a7dbedf7902b1c059cb3bacbbe6",
+    "hdfs_equivalence_protocol": "29d17898424e58b47eaa431f9200fd1bc6f93b8810c015993a20cdebab7aa948",
+    "hdfs_equivalence_result": "8cef1bd6bbccbfad1e6c8f72cf98ab2d6dbe2332c79e81ead5f193959e602b84"
+  },
+  "bgl": {
+    "bootstrap_sensitivity_95_percentile_interval": [
+      0.15482626807575822,
+      0.35099836788734434
+    ],
+    "interpretation": "Under the frozen BGL protocol, Transformer achieved higher held-out PR-AUC than LSTM in all five paired initialization seeds, with a substantial mean paired difference. The exact Wilcoxon p-value is constrained by the five-pair design; the analysis characterizes initialization sensitivity on one common chronological test partition rather than independent-dataset inference.",
+    "lstm_mean": 0.5111542211381914,
+    "lstm_sample_sd": 0.02684995297893879,
+    "number_of_seeds": 5,
+    "paired_difference_sample_sd": 0.13250404078328348,
+    "primary_metric": "PR-AUC",
+    "role": "non-saturated software-log benchmark",
+    "transformer_higher_seeds": 5,
+    "transformer_mean": 0.7833461825150974,
+    "transformer_minus_lstm_mean": 0.27219196137690604,
+    "transformer_sample_sd": 0.14868205275028218,
+    "wilcoxon_exact_two_sided_p": 0.0625
+  },
+  "combined_conclusion": {
+    "does_not_support": [
+      "universal Transformer superiority",
+      "universal LSTM-Transformer equivalence",
+      "independent-dataset population inference from five seeds",
+      "same-server multimodal fusion validation",
+      "validated P(Y|H,S)"
+    ],
+    "supports_category_specific_model_data_alignment": true,
+    "thesis_safe_statement": "Software-log architecture conclusions are benchmark-dependent. On the non-saturated BGL benchmark, the Transformer and LSTM separated substantially in held-out PR-AUC under the frozen protocol, whereas the historical HDFS comparison operated near the performance ceiling and satisfied a post hoc \u00b10.01 PR-AUC equivalence criterion. Thus, the absence of a meaningful architecture difference on HDFS should not be interpreted as evidence that architecture choice is generally irrelevant for software-log anomaly prediction."
+  },
+  "experiment": "E7",
+  "hdfs": {
+    "equivalence_decision": true,
+    "equivalence_margin_absolute_pr_auc": 0.01,
+    "equivalence_margin_timing": "post hoc; specified after historical HDFS results had already been observed",
+    "interpretation": "Under the documented HDFS protocol, the evaluated LogBERT-LSTM and homogeneous Transformer pipelines are statistically equivalent within the explicitly post hoc \u00b10.01 absolute PR-AUC margin. This conclusion is restricted to these pipelines and this HDFS setting.",
+    "logbert_lstm_mean": 0.9970171207731408,
+    "logbert_lstm_minus_transformer_mean": -7.900614352440716e-05,
+    "logbert_lstm_sample_sd": 0.0018200133788523819,
+    "paired_90_percent_t_ci": [
+      -0.002893265787325494,
+      0.00273525350027668
+    ],
+    "paired_difference_sample_sd": 0.0029518424636494293,
+    "primary_metric": "PR-AUC",
+    "role": "historical near-ceiling software-log benchmark",
+    "tost_lower_p": 0.0008389456885539939,
+    "tost_upper_p": 0.0007902758626664283,
+    "transformer_mean": 0.9970961269166653,
+    "transformer_sample_sd": 0.0017161119673610205
+  },
+  "limitations_to_preserve": [
+    "BGL and HDFS are different datasets and the cross-dataset contrast is explanatory rather than a controlled within-dataset causal test.",
+    "Both architecture comparisons use five initialization seeds rather than independent dataset replications.",
+    "BGL exhibits substantial chronological vocabulary drift and high validation/test UNK rates under the frozen train-only vocabulary.",
+    "The BGL Transformer implementation emitted a CUDA memory-efficient-attention nondeterminism warning under the frozen warn-only deterministic setting.",
+    "The HDFS equivalence margin was specified after historical HDFS results had already been observed and must therefore always be described as post hoc.",
+    "Near-ceiling HDFS performance limits its ability to expose architecture differentiation."
+  ],
+  "purpose": "Evaluate whether software-log architecture conclusions depend on benchmark saturation by contrasting a non-saturated BGL experiment with the historical near-ceiling HDFS experiment.",
+  "status": "FINAL_EVIDENCE_FROZEN"
+}

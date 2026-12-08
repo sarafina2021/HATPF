@@ -1,0 +1,91 @@
+{
+  "experiment": "E7",
+  "gate": "E7-B4",
+  "status": "FROZEN",
+  "parent_protocol": {
+    "file": "E7_BGL_PROTOCOL_FREEZE.json",
+    "sha256": "bfd780bbb4364965e5d2a78b04a7d09112e6937f2fa45249ee8f81ceb632a15b"
+  },
+  "window_population": {
+    "total_nonempty_windows": 824,
+    "positive_windows": 482,
+    "negative_windows": 342,
+    "window_hours": 6,
+    "ordering": "ascending frozen window_id"
+  },
+  "split": {
+    "type": "chronological",
+    "ratio": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "shuffle": false,
+    "index_semantics": "Python half-open indices over the 824 non-empty windows sorted by ascending window_id",
+    "train": {
+      "indices": [
+        0,
+        576
+      ],
+      "windows": 576,
+      "positive": 351,
+      "negative": 225,
+      "positive_prevalence": 0.609375,
+      "records": 3689422,
+      "alert_records": 302323,
+      "start_utc": "2005-06-03T18:00:00+00:00",
+      "end_utc_exclusive": "2005-11-02T06:00:00+00:00"
+    },
+    "validation": {
+      "indices": [
+        576,
+        700
+      ],
+      "windows": 124,
+      "positive": 85,
+      "negative": 39,
+      "positive_prevalence": 0.6854838709677419,
+      "records": 912972,
+      "alert_records": 31335,
+      "start_utc": "2005-11-02T06:00:00+00:00",
+      "end_utc_exclusive": "2005-12-03T18:00:00+00:00"
+    },
+    "test": {
+      "indices": [
+        700,
+        824
+      ],
+      "windows": 124,
+      "positive": 46,
+      "negative": 78,
+      "positive_prevalence": 0.3709677419354839,
+      "records": 145569,
+      "alert_records": 15040,
+      "start_utc": "2005-12-03T18:00:00+00:00",
+      "end_utc_exclusive": "2006-01-04T18:00:00+00:00"
+    }
+  },
+  "selection_audit": {
+    "candidate_ratios_examined_before_models": [
+      "70/15/15",
+      "70/10/20",
+      "60/20/20"
+    ],
+    "all_candidates_contained_both_classes": true,
+    "selected": "70/15/15",
+    "rationale": "The predeclared default 70/15/15 chronological split was retained because all partitions contain usable positive and negative support while preserving the largest training period among the audited candidates. No model performance was available when the split was selected.",
+    "temporal_shift_note": "Class prevalence changes over chronology. The final test period has lower positive prevalence than training and validation; this naturally occurring temporal shift is preserved rather than corrected by reshuffling or label-stratified splitting."
+  },
+  "restrictions": {
+    "reshuffling": false,
+    "stratified_repartitioning": false,
+    "test_driven_tuning": false,
+    "test_driven_feature_selection": false,
+    "split_change_after_model_results": false
+  },
+  "model_state_at_freeze": {
+    "features_created": false,
+    "models_executed": false,
+    "performance_metrics_observed": false
+  }
+}

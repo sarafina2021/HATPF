@@ -1,0 +1,41 @@
+E7 FINAL EVIDENCE PACKAGE
+============================================================================
+
+PURPOSE
+Compact archival evidence package for the E7 software-log validation:
+non-saturated BGL architecture comparison plus historical HDFS equivalence
+analysis.
+
+INCLUDED
+- Frozen BGL protocols.
+- BGL model/training/threshold/test implementation scripts.
+- BGL validation results and validation-selected thresholds.
+- BGL held-out test results.
+- BGL paired statistical evidence.
+- BGL materialization manifest.
+- HDFS historical Transformer implementation and run results.
+- HDFS historical LogBERT-LSTM implementation and run results.
+- HDFS audit evidence.
+- Frozen post-hoc HDFS equivalence protocol and TOST result.
+- Final combined E7 evidence freeze.
+
+INTENTIONALLY EXCLUDED
+- BGL raw bgl2.gz corpus.
+- BGL validation checkpoints (.pt).
+- Materialized BGL sequence NPZ.
+- Full BGL vocabulary JSON payload.
+- LogHub .git repository.
+- Python __pycache__ files.
+
+RATIONALE
+Large/reconstructable payloads are excluded from the portable evidence
+package. Their identities are preserved by the included frozen protocols,
+materialization manifest and experiment hashes.
+
+IMPORTANT HDFS INTERPRETATION
+The ±0.01 absolute PR-AUC equivalence margin was specified after the
+historical HDFS results had already been observed. The HDFS equivalence
+analysis is explicitly post hoc.
+
+AUTHORITATIVE FINAL E7 JSON SHA-256
+b41778860edb3d570c584849af7970b15c65bcbfff6691afad920fad2d5f5f4a

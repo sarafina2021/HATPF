@@ -1,0 +1,47 @@
+E6 PHASE B — GLOBAL MODEL AND THRESHOLD FREEZE
+================================================
+
+STATUS
+------
+FROZEN_TEST_UNLOCK_AUTHORIZED
+
+SCOPE
+-----
+Split seeds: 100-109
+Random Forest models: 10
+XGBoost models: 10
+Total fitted models: 20
+Frozen validation thresholds: 20
+
+PRE-UNLOCK INTEGRITY
+--------------------
+All recorded artifact hashes reverified: YES
+All 20 model fits complete: YES
+All 20 validation thresholds frozen: YES
+Test predictions generated before unlock: NO
+Test metrics computed before unlock: NO
+Scientific protocol changed: NO
+
+PHASE C CONSTRAINTS
+-------------------
+Model changes after unlock: PROHIBITED
+Threshold changes after unlock: PROHIBITED
+Metric-driven reruns: PROHIBITED
+Dropping split seeds: PROHIBITED
+
+Required held-out test metrics:
+PR-AUC
+ROC-AUC
+precision
+recall
+F1
+accuracy
+
+GLOBAL FREEZE JSON
+------------------
+File: /home/ndennis/FLCODES/anchor-1/E6_classical_baselines/E6_phaseB_global_test_unlock_freeze.json
+SHA256: e68139d21bd7cbc4e84883491165c1bcc305e82c4a78be8078ac7b3cf1d9c494
+
+This artifact authorizes held-out test evaluation under the
+previously frozen E6 execution architecture. It does not itself
+perform test inference or compute test metrics.

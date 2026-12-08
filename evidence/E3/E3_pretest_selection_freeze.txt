@@ -1,0 +1,94 @@
+E3 PRE-TEST CONFIGURATION SELECTION FREEZE
+==========================================
+
+Purpose
+-------
+This record freezes the E3 architecture-specific configuration selections
+before any test-partition evaluation.
+
+Selection protocol
+------------------
+Each architecture was evaluated using 12 prospectively frozen configurations.
+Each configuration was trained with model seeds 42, 43, and 44.
+
+Configuration score:
+Arithmetic mean of the best-checkpoint natural-prevalence validation PR-AUC
+across the three model seeds.
+
+Primary selection criterion:
+Highest mean validation PR-AUC.
+
+Frozen tie rule:
+If configuration means differ by no more than 1e-6:
+1. lower validation PR-AUC standard deviation;
+2. fewer model parameters;
+3. lexicographically smaller config_id.
+
+Validation-F1 threshold did not select the configuration or checkpoint.
+
+The test partition was not accessed during tuning or configuration selection.
+
+Selected LSTM configuration
+---------------------------
+config_id: LSTM_03
+mean validation PR-AUC: 0.0779338829
+SD validation PR-AUC:   0.0031383074
+parameter count:         78721
+
+Seed-specific validation PR-AUC:
+seed 42: 0.078349
+seed 43: 0.080844
+seed 44: 0.074609
+
+Selected Transformer configuration
+----------------------------------
+config_id: TR_12
+mean validation PR-AUC: 0.0550262471
+SD validation PR-AUC:   0.0030441137
+parameter count:         68673
+
+Seed-specific validation PR-AUC:
+seed 42: 0.056666
+seed 43: 0.051514
+seed 44: 0.056899
+
+Selection outcome
+-----------------
+No tie-breaker was invoked.
+
+LSTM:
+LSTM_03 exceeded runner-up LSTM_09 by approximately 0.000987
+mean validation PR-AUC.
+
+Transformer:
+TR_12 exceeded runner-up TR_08 by approximately 0.000962
+mean validation PR-AUC.
+
+Frozen artifact hashes
+----------------------
+E3_selection_rule.txt
+SHA256:
+060e8d3899440c0a15aee58525210628f108eabb141a6a9752a9af4beeedfaed
+
+E3_tuning_results_audit.csv
+SHA256:
+cf882dd048cf96ca7aa0d04d999b5b08070827515e0f26b821981d13a14a695b
+
+tuning_results.csv
+SHA256:
+900f7b22fa3d9be845bda131a414c4757e8dd1fb0dd0348340ce1ae459bbfcc9
+
+E3_selected_configs.csv
+SHA256:
+7e602e92ef64c9103bf9545db667c6dce8fcded252dcb7c621ce687d0b5c59df
+
+TEST STATUS AT FREEZE
+---------------------
+Test partition accessed during tuning: NO
+Test partition used for configuration selection: NO
+Selected configurations before test access:
+  LSTM:        LSTM_03
+  Transformer: TR_12
+
+The selected configuration identities are frozen and must not be changed
+in response to subsequent test-set results.

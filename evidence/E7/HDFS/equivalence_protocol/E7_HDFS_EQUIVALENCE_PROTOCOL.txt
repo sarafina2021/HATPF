@@ -1,0 +1,46 @@
+E7 HDFS EQUIVALENCE PROTOCOL
+==============================================================================
+
+STATUS:
+POST_HOC_EQUIVALENCE_PROTOCOL_FROZEN_BEFORE_TOST_COMPUTATION
+
+IMPORTANT TIMING DISCLOSURE:
+The underlying HDFS test results had already been observed before this equivalence margin and analysis protocol were specified. The equivalence analysis is therefore explicitly post hoc and must not be described as preregistered.
+
+Primary metric: PR-AUC
+Paired seeds: 42,43,44,45,46
+Pairs: 5
+
+Difference:
+LogBERT-LSTM - homogeneous Transformer
+
+Equivalence margin:
+Delta = 0.0100000000 absolute PR-AUC
+Bounds = [-0.0100000000, +0.0100000000]
+
+Margin interpretation:
+An absolute expected held-out PR-AUC difference smaller than 0.01 in either direction is treated as practically equivalent for this HDFS architecture comparison.
+
+Margin justification:
+The margin is a study-defined practical tolerance of one absolute percentage point on the bounded PR-AUC scale. It is not claimed to be a universal standard, clinical threshold, or externally established minimum important difference.
+
+Hypotheses:
+H0: mu_D <= -0.01 OR mu_D >= +0.01
+H1: -0.01 < mu_D < +0.01
+
+Primary test:
+Paired parametric TOST on five seed-level PR-AUC differences.
+Each one-sided test alpha = 0.05.
+Equivalent CI formulation = 90% t confidence interval.
+
+Decision rule:
+Declare statistical equivalence under the specified post hoc margin only if BOTH one-sided null hypotheses are rejected at alpha=0.05. Equivalently, the 90% t confidence interval for the mean paired difference must lie wholly inside [-0.01,+0.01].
+
+Interpretation constraints:
+- Post hoc equivalence analysis.
+- Five initialization seeds only.
+- Same HDFS test partition for all runs.
+- Seeds are not independent dataset replications.
+- No population-general architecture-equivalence claim.
+- Scope is these two pipelines under this HDFS protocol.
+- Nonsignificance alone is not evidence of equivalence.

@@ -1,0 +1,9 @@
+metric,value
+total_sequence_population,23249497
+training_sequences_used_for_scaler,16290424
+window_length,14
+flattened_training_rows_seen,228065936
+feature_count,23
+nan_values_imputed_before_scaling,848755432
+scaler_fit_scope,training sequences only
+imputation_fit_scope,raw observations from training drives only
